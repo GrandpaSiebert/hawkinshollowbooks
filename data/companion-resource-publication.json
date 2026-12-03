@@ -1,0 +1,752 @@
+{
+  "version": 1,
+  "purpose": "Restore access to existing public free companion PDFs without changing editorial status or publishing new files.",
+  "verifiedAt": "2026-12-03T05:55:19.285Z",
+  "resources": [
+    {
+      "resourceId": "HH-A-0001-ACT-SCAV",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-SCAV-Find-Three-Brave-Plan-Objects-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-scav-find-three-brave-plan-objects-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-DISCUSS",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-DISCUSS-Kind-New-Friend-Cards-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-discuss-kind-new-friend-cards-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-MATCH",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-MATCH-Match-the-Brave-Step-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-match-match-the-brave-step-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-COLOR",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-COLOR-One-Small-Brave-Step-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-color-one-small-brave-step-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-PACE",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-PACE-Slow-Fast-and-Just-Right-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-pace-slow-fast-and-just-right-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-SEQ",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-SEQ-Small-Steps-Grow-a-Friend-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-seq-small-steps-grow-a-friend-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-BP3",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-BP3-Spencers-Brave-Plan-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-bp3-spencers-brave-plan-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-VOCAB",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-VOCAB-Story-Word-Cards-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-vocab-story-word-cards-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-OBJECT",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-OBJECT-Three-Pebbles-Sorting-Page-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-object-three-pebbles-sorting-page-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0001-ACT-RECOG",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0001 Spencer's First Friend/Companion Resources/HH-A-0001-ACT-RECOG-Who-Helps-Here-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0001-spencer-s-first-friend/companion-resources/hh-a-0001-act-recog-who-helps-here-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0002-ACT-COLOR-BRANDON-FINDS-THE-PERFECT-ACORN-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0002 The Sharing Acorn/Companion Resources/HH-A-0002-ACT-COLOR-Brandon-Finds-the-Perfect-Acorn-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0002-the-sharing-acorn/companion-resources/hh-a-0002-act-color-brandon-finds-the-perfect-acorn-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0002-ACT-MATCH-WHICH-SHARE-LOOKS-FAIR-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0002 The Sharing Acorn/Companion Resources/HH-A-0002-ACT-MATCH-Which-Share-Looks-Fair-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0002-the-sharing-acorn/companion-resources/hh-a-0002-act-match-which-share-looks-fair-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0002-ACT-OBJECT-WHOLE-ACORN-TO-TWO-HALVES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0002 The Sharing Acorn/Companion Resources/HH-A-0002-ACT-OBJECT-Whole-Acorn-to-Two-Halves-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0002-the-sharing-acorn/companion-resources/hh-a-0002-act-object-whole-acorn-to-two-halves-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0002-ACT-RECOG-WHO-HELPS-HERE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0002 The Sharing Acorn/Companion Resources/HH-A-0002-ACT-RECOG-Who-Helps-Here-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0002-the-sharing-acorn/companion-resources/hh-a-0002-act-recog-who-helps-here-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0002-ACT-SEQ-FAIR-FEELS-BETTER-INSIDE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0002 The Sharing Acorn/Companion Resources/HH-A-0002-ACT-SEQ-Fair-Feels-Better-Inside-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0002-the-sharing-acorn/companion-resources/hh-a-0002-act-seq-fair-feels-better-inside-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0002-ACT-SH3-SHARE-HEART-3-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0002 The Sharing Acorn/Companion Resources/HH-A-0002-ACT-SH3-Share-Heart-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0002-the-sharing-acorn/companion-resources/hh-a-0002-act-sh3-share-heart-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-CARDS-CHARACTER-AND-PLACE-RECOGNITION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-CARDS-Character-and-Place-Recognition-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-cards-character-and-place-recognition-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-CHOICE-TRUTH-AND-REPAIR-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-CHOICE-Truth-and-Repair-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-choice-truth-and-repair-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-COLOR-HONEST-CONVERSATION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-COLOR-Honest-Conversation-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-color-honest-conversation-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-COLOR-INCLUDE-ALL-THREE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-COLOR-Include-All-Three-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-color-include-all-three-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-COLOR-MISSING-FRIEND-REALIZATION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-COLOR-Missing-Friend-Realization-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-color-missing-friend-realization-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-COLOR-ROOM-FOR-ALL-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-COLOR-Room-for-All-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-color-room-for-all-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-COLOR-WALKING-BACK-TOGETHER-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-COLOR-Walking-Back-Together-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-color-walking-back-together-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-MATCH-PARTY-OBJECTS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-MATCH-Party-Objects-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-match-party-objects-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-NOTICE-SOFT-LIGHT-BELONGING-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-NOTICE-Soft-Light-Belonging-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-notice-soft-light-belonging-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-NOTICE-WELCOME-READY-PARTY-ROOM-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-NOTICE-Welcome-Ready-Party-Room-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-notice-welcome-ready-party-room-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-NOTICE-WHO-IS-MISSING-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-NOTICE-Who-Is-Missing-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-notice-who-is-missing-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-PATH-ALICES-REPAIR-ROUTE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-PATH-Alices-Repair-Route-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-path-alices-repair-route-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-REFLECT-BELONGING-ENDING-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-REFLECT-Belonging-Ending-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-reflect-belonging-ending-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-SEQUENCE-INCLUDE-ALL-THREE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-SEQUENCE-Include-All-Three-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-sequence-include-all-three-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0003-ACT-TOOL-CHECK-THE-CIRCLE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0003 Alice's Underground Party/Companion Resources/HH-A-0003-ACT-TOOL-Check-the-Circle-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0003-alice-s-underground-party/companion-resources/hh-a-0003-act-tool-check-the-circle-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-CARDS-CHARACTER-AND-PLACE-RECOGNITION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-CARDS-Character-and-Place-Recognition-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-cards-character-and-place-recognition-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-CHOICE-ASK-FIRST-OR-SURPRISE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-CHOICE-Ask-First-or-Surprise-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-choice-ask-first-or-surprise-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-CHOICE-SAFE-JOKE-CHOICES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-CHOICE-Safe-Joke-Choices-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-choice-safe-joke-choices-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-COLOR-ASK-TO-FIX-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-COLOR-Ask-to-Fix-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-color-ask-to-fix-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-COLOR-FLOATING-FEATHER-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-COLOR-Floating-Feather-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-color-floating-feather-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-COLOR-SINCERE-SORRY-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-COLOR-Sincere-Sorry-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-color-sincere-sorry-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-COLOR-STEADY-FRIENDSHIP-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-COLOR-Steady-Friendship-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-color-steady-friendship-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-COLOR-SURPRISE-SPLASH-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-COLOR-Surprise-Splash-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-color-surprise-splash-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-COLOR-THREE-PEBBLES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-COLOR-Three-Pebbles-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-color-three-pebbles-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-MATCH-CHANGED-BEHAVIOR-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-MATCH-Changed-Behavior-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-match-changed-behavior-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-MATCH-STORY-OBJECTS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-MATCH-Story-Objects-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-match-story-objects-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-MATCH-WHAT-HAPPENED-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-MATCH-What-Happened-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-match-what-happened-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-NOTICE-GIVE-SPACE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-NOTICE-Give-Space-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-notice-give-space-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-REFLECT-REPAIR-ENDING-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-REFLECT-Repair-Ending-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-reflect-repair-ending-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-SEQUENCE-REAL-SORRY-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-SEQUENCE-Real-Sorry-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-sequence-real-sorry-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0004-ACT-TOOL-REAL-SORRY-THREE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0004 When Callen Said Sorry/Companion Resources/HH-A-0004-ACT-TOOL-Real-Sorry-Three-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0004-when-callen-said-sorry/companion-resources/hh-a-0004-act-tool-real-sorry-three-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-CARDS-CHARACTER-AND-PLACE-RECOGNITION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-CARDS-Character-and-Place-Recognition-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-cards-character-and-place-recognition-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-CHOICE-SOFT-HELLO-CHOICES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-CHOICE-Soft-Hello-Choices-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-choice-soft-hello-choices-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-ACCESSIBLE-PATH-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-Accessible-Path-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-accessible-path-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-ASHER-IS-WELCOMED-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-Asher-Is-Welcomed-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-asher-is-welcomed-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-BELONGING-STUMP-NOOK-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-Belonging-Stump-Nook-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-belonging-stump-nook-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-FIRST-SIGHT-NEW-FRIENDS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-First-Sight-New-Friends-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-first-sight-new-friends-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-GIVE-SPACE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-Give-Space-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-give-space-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-RHYTHM-WALK-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-Rhythm-Walk-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-rhythm-walk-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-SOFT-HELLO-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-Soft-Hello-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-soft-hello-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-COLOR-WELCOME-PLAN-SETUP-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-COLOR-Welcome-Plan-Setup-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-color-welcome-plan-setup-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-MATCH-COMMUNICATION-COUNTS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-MATCH-Communication-Counts-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-match-communication-counts-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-MATCH-WELCOME-OBJECTS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-MATCH-Welcome-Objects-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-match-welcome-objects-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-NOTICE-GIVE-SPACE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-NOTICE-Give-Space-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-notice-give-space-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-NOTICE-WHICH-PATH-WELCOMES-WHEELS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-NOTICE-Which-Path-Welcomes-Wheels-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-notice-which-path-welcomes-wheels-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-REFLECT-A-WELCOME-THAT-FITS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-REFLECT-A-Welcome-That-Fits-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-reflect-a-welcome-that-fits-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-RHYTHM-SOFT-AND-STEADY-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-RHYTHM-Soft-and-Steady-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-rhythm-soft-and-steady-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-SEQUENCE-WELCOME-PLAN-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-SEQUENCE-Welcome-Plan-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-sequence-welcome-plan-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0005-ACT-TOOL-WELCOME-PLAN-THREE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0005 The New Animals in the Hollow/Companion Resources/HH-A-0005-ACT-TOOL-Welcome-Plan-Three-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0005-the-new-animals-in-the-hollow/companion-resources/hh-a-0005-act-tool-welcome-plan-three-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-COLOR-RULES-WE-CAN-SEE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-COLOR-Rules-We-Can-See-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-color-rules-we-can-see-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-DISCUSS-KIND-SWITCH-CARDS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-DISCUSS-Kind-Switch-Cards-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-discuss-kind-switch-cards-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-MATCH-WHOSE-TURN-STONE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-MATCH-Whose-Turn-Stone-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-match-whose-turn-stone-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-OBJECT-THREE-TURN-STONES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-OBJECT-Three-Turn-Stones-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-object-three-turn-stones-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-RETELL-BEGINNING-BUZZY-FAIR-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-RETELL-Beginning-Buzzy-Fair-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-retell-beginning-buzzy-fair-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-SAFE-GIVE-THE-POND-EDGE-SPACE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-SAFE-Give-the-Pond-Edge-Space-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-safe-give-the-pond-edge-space-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-SCAV-FIND-THREE-TURN-HOLDERS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-SCAV-Find-Three-Turn-Holders-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-scav-find-three-turn-holders-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-SEQUENCE-TURN-STONE-3-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-SEQUENCE-Turn-Stone-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-sequence-turn-stone-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-VOCAB-STORY-WORD-CARDS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-VOCAB-Story-Word-Cards-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-vocab-story-word-cards-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0006-ACT-WAIT-WAITING-JOBS-AT-THE-POND-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0006 Taking Turns at the Pond/Companion Resources/HH-A-0006-ACT-WAIT-Waiting-Jobs-at-the-Pond-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0006-taking-turns-at-the-pond/companion-resources/hh-a-0006-act-wait-waiting-jobs-at-the-pond-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-CHOICE-SLOW-BODY-CHOICES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-CHOICE-Slow-Body-Choices-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-choice-slow-body-choices-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-CHOICE-TINY-HELPER-JOBS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-CHOICE-Tiny-Helper-Jobs-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-choice-tiny-helper-jobs-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-BENTLEY-IS-HERE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Bentley-Is-Here-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-bentley-is-here-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-GENTLE-FITS-A-BABY-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Gentle-Fits-a-Baby-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-gentle-fits-a-baby-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-PAUSE-AND-PROTECT-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Pause-and-Protect-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-pause-and-protect-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-SLOW-BODIES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Slow-Bodies-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-slow-bodies-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-THREE-SOFT-FEATHERS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Three-Soft-Feathers-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-three-soft-feathers-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-TINY-HELPING-TURNS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Tiny-Helping-Turns-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-tiny-helping-turns-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-WELCOME-TOO-BIG-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Welcome-Too-Big-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-welcome-too-big-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-COLOR-WHISPER-WELCOME-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-COLOR-Whisper-Welcome-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-color-whisper-welcome-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-MATCH-GENTLE-OBJECTS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-MATCH-Gentle-Objects-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-match-gentle-objects-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-MATCH-TAKE-TURNS-HELPING-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-MATCH-Take-Turns-Helping-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-match-take-turns-helping-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-NOTICE-WHISPER-OR-TOO-LOUD-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-NOTICE-Whisper-or-Too-Loud-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-notice-whisper-or-too-loud-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-RECOGNITION-CHARACTER-AND-PLACE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-RECOGNITION-Character-and-Place-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-recognition-character-and-place-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-REFLECT-BIG-LOVE-GENTLE-SHAPE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-REFLECT-Big-Love-Gentle-Shape-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-reflect-big-love-gentle-shape-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-SAFE-ROOM-AROUND-THE-NEST-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-SAFE-Room-Around-the-Nest-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-safe-room-around-the-nest-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-SEQUENCE-GENTLE-HELPER-3-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-SEQUENCE-Gentle-Helper-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-sequence-gentle-helper-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0007-ACT-TOOL-GENTLE-HELPER-3-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0007 Callen's New Baby Brother/Companion Resources/HH-A-0007-ACT-TOOL-Gentle-Helper-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0007-callen-s-new-baby-brother/companion-resources/hh-a-0007-act-tool-gentle-helper-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-CHOICE-DISTRACTION-AND-PRIORITY-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-CHOICE-Distraction-and-Priority-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-choice-distraction-and-priority-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-CHOICE-WHAT-COMES-FIRST-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-CHOICE-What-Comes-First-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-choice-what-comes-first-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-ARALYNN-RETURNS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Aralynn-Returns-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-aralynn-returns-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-CLEAR-PROMISE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Clear-Promise-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-clear-promise-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-DO-IT-FIRST-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Do-It-First-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-do-it-first-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-PROMISE-FIRST-CHOICE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Promise-First-Choice-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-promise-first-choice-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-SAY-DONE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Say-Done-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-say-done-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-SHINY-DISTRACTION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Shiny-Distraction-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-shiny-distraction-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-THREE-SEEDS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Three-Seeds-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-three-seeds-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-COLOR-TRUST-SHINES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-COLOR-Trust-Shines-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-color-trust-shines-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-LANGUAGE-IF-THE-PLAN-MUST-CHANGE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-LANGUAGE-If-the-Plan-Must-Change-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-language-if-the-plan-must-change-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-MATCH-SNACK-SPOT-OBJECTS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-MATCH-Snack-Spot-Objects-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-match-snack-spot-objects-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-PATH-ARALYNNS-PROMISE-ROUTE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-PATH-Aralynns-Promise-Route-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-path-aralynns-promise-route-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-RECOGNITION-CHARACTER-AND-PLACE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-RECOGNITION-Character-and-Place-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-recognition-character-and-place-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-REFLECT-TRUST-SHINES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-REFLECT-Trust-Shines-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-reflect-trust-shines-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-SORT-PROMISE-OR-HOPEFUL-PLAN-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-SORT-Promise-or-Hopeful-Plan-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-sort-promise-or-hopeful-plan-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0008-ACT-TOOL-PROMISE-FIRST-3-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0008 Aralynn Fox's Promise/Companion Resources/HH-A-0008-ACT-TOOL-Promise-First-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0008-aralynn-fox-s-promise/companion-resources/hh-a-0008-act-tool-promise-first-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-BUILDING-THE-TRAIL-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Building-the-Trail-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-building-the-trail-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-GRATITUDE-RETURNED-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Gratitude-Returned-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-gratitude-returned-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-THANKING-ALICE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Thanking-Alice-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-thanking-alice-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-THANKING-ARALYNN-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Thanking-Aralynn-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-thanking-aralynn-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-THANKING-AUSTIN-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Thanking-Austin-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-thanking-austin-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-THANKING-KAYDENCE-AND-ASHER-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Thanking-Kaydence-and-Asher-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-thanking-kaydence-and-asher-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-THANKING-SPENCER-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Thanking-Spencer-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-thanking-spencer-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-THREE-PEBBLES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Three-Pebbles-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-three-pebbles-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COLOR-WARM-AND-GLOWY-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COLOR-Warm-and-Glowy-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-color-warm-and-glowy-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-COMM-COMMUNICATION-COUNTS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-COMM-Communication-Counts-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-comm-communication-counts-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-LANGUAGE-THANK-YOU-WORDS-THAT-FIT-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-LANGUAGE-Thank-You-Words-That-Fit-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-language-thank-you-words-that-fit-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-MAP-WHOLE-HOLLOW-KINDNESS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-MAP-Whole-Hollow-Kindness-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-map-whole-hollow-kindness-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-MATCH-PEBBLE-MEMORY-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-MATCH-Pebble-Memory-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-match-pebble-memory-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-MATCH-SPECIFIC-THANKS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-MATCH-Specific-Thanks-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-match-specific-thanks-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-MATCH-WHO-HELPED-HERE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-MATCH-Who-Helped-Here-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-match-who-helped-here-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-PATH-LEXS-GRATITUDE-ROUTE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-PATH-Lexs-Gratitude-Route-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-path-lexs-gratitude-route-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-RECOGNITION-CHARACTER-AND-PLACE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-RECOGNITION-Character-and-Place-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-recognition-character-and-place-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-SEQUENCE-THANK-YOU-TRAIL-3-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-SEQUENCE-Thank-You-Trail-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-sequence-thank-you-trail-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0009-ACT-TOOL-THANK-YOU-TRAIL-3-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0009 The Thank You Trail/Companion Resources/HH-A-0009-ACT-TOOL-Thank-You-Trail-3-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0009-the-thank-you-trail/companion-resources/hh-a-0009-act-tool-thank-you-trail-3-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-ACCESSIBLE-ROUTE-WORKS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-ACCESSIBLE-ROUTE-Works-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-accessible-route-works-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-CHARACTER-PLACE-RECOGNITION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-CHARACTER-PLACE-Recognition-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-character-place-recognition-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-CHECK-IT-WORKS-SEQUENCE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-CHECK-IT-WORKS-Sequence-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-check-it-works-sequence-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-ACCESSIBLE-TEAM-WALK-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Accessible-Team-Walk-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-accessible-team-walk-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-EVERYONE-TALKS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Everyone-Talks-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-everyone-talks-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-HELPER-BEGINS-WORKING-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Helper-Begins-Working-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-helper-begins-working-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-MYSTERY-FENCE-LINE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Mystery-Fence-Line-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-mystery-fence-line-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-ONE-JOB-EACH-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-One-Job-Each-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-one-job-each-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-RUSHED-PLAN-FALLS-APART-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Rushed-Plan-Falls-Apart-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-rushed-plan-falls-apart-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-SHARED-REALIZATION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Shared-Realization-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-shared-realization-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-STOP-LOOK-LISTEN-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Stop-Look-Listen-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-stop-look-listen-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-TEAM-PLAN-THREE-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Team-Plan-Three-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-team-plan-three-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-COLOR-TOGETHER-ENDING-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-COLOR-Together-Ending-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-color-together-ending-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-HELPER-OBJECT-MATCH-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-HELPER-OBJECT-Match-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-helper-object-match-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-ONE-JOB-MATCH-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-ONE-JOB-Match-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-one-job-match-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-ONE-VOICE-CHOICES-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-ONE-VOICE-Choices-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-one-voice-choices-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-SAFETY-VOICE-MATTERS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-SAFETY-VOICE-Matters-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-safety-voice-matters-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-TEAMPLAN3-RECALL-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-TEAMPLAN3-Recall-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-teamplan3-recall-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-TEAMPLAN3-SEQUENCE-CARDS-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-TEAMPLAN3-Sequence-Cards-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-teamplan3-sequence-cards-v001-working.pdf"
+    },
+    {
+      "resourceId": "HH-A-0010-ACT-TOGETHER-TEAM-REFLECTION-V001-WORKING",
+      "sourceFile": "Books/HH-A Storybooks/HH-A-0001-0010/HH-A-0010 Aralynn Fox Feels Left  Out/Companion Resources/HH-A-0010-ACT-TOGETHER-TEAM-Reflection-V001-WORKING.pdf",
+      "publicUrl": "https://pub-d3308832301d4b6387c9e30504f86c7d.r2.dev/books/hh-a-storybooks/hh-a-0001-0010/hh-a-0010-aralynn-fox-feels-left-out/companion-resources/hh-a-0010-act-together-team-reflection-v001-working.pdf"
+    }
+  ]
+}

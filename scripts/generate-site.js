@@ -5768,8 +5768,37 @@ function buildCanonicalResourceUrlFromSourcePath(sourcePath, indexContext) {
   return `${baseUrl}/${objectKey}`;
 }
 
+let verifiedCompanionPublications;
+
+function getVerifiedCompanionPublication(resource) {
+  if (!verifiedCompanionPublications) {
+    const publication = readJsonIfExists('data/companion-resource-publication.json');
+    verifiedCompanionPublications = new Map(
+      (publication && publication.version === 1 && Array.isArray(publication.resources)
+        ? publication.resources : []).map(item => [item.resourceId, item])
+    );
+  }
+  const publication = verifiedCompanionPublications.get(resource && resource.resourceId);
+  const sourcePath = normalizeCompanionResourceSourcePath(resource && resource.sourceFile);
+  if (!publication || !sourcePath ||
+      normalizeCompanionResourceSourcePath(publication.sourceFile) !== sourcePath) {
+    return '';
+  }
+  const index = getCompanionResourcePublishedUrlIndex();
+  const mapped = index.bySourcePath.get(sourcePath);
+  if (!mapped || !isHttpUrl(publication.publicUrl)) {
+    return '';
+  }
+  const expected = index.baseUrlSource === 'configured'
+    ? `${index.baseUrl}${new URL(mapped).pathname}` : String(mapped).trim();
+  return publication.publicUrl === expected ? publication.publicUrl : '';
+}
+
 function getCompanionResourcePublishedUrl(resource) {
   const status = getCompanionResourceStatus(resource).trim().toLowerCase();
+  if (status === 'working') {
+    return getVerifiedCompanionPublication(resource);
+  }
   if (!['published', 'public', 'live'].includes(status)) {
     return '';
   }
