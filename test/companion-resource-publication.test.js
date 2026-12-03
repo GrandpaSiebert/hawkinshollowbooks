@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const { withoutVerifiedCompanionHrefs } = require('./helpers/verified-companion-links');
 
 const root = path.join(__dirname, '..');
 const source = fs.readFileSync(path.join(root, 'scripts/generate-site.js'), 'utf8');
@@ -51,4 +52,14 @@ test('verified entries cannot introduce another origin, insecure delivery, or co
   }
   const normalized = resource.sourceFile.replace(/\\/g, '/').toLowerCase();
   assert.equal(resolver(publications, new Map([[normalized, 'https://example.com/different.pdf']]))(resource), '');
+});
+
+test('privacy checks exempt exact verified download anchors and retain all other destinations', () => {
+  const url = publications.resources[0].publicUrl;
+  assert.equal(withoutVerifiedCompanionHrefs(`<a href="${url}">Open resource</a>`), '<a href="#verified-free-resource">Open resource</a>');
+  for (const html of [`<meta content="${url}">`, `<img src="${url}">`,
+    `<a href="${url}?secret=1">download</a>`, '<a href="https://unknown.r2.dev/books/private.pdf">private</a>',
+    '<p>Books/Private/Manuscript.docx</p>']) {
+    assert.equal(withoutVerifiedCompanionHrefs(html), html);
+  }
 });

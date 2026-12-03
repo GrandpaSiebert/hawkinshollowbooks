@@ -2,6 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
+const { withoutVerifiedCompanionHrefs } = require('./helpers/verified-companion-links');
 const { execFileSync } = require('child_process');
 const {
   getEntityMetaDescription,
@@ -185,7 +186,7 @@ test('generated metadata is canonical-aligned, visitor-safe, and leaves Stage 4A
       assert.doesNotMatch(relative, /(?:Freebies\/Title Art\/|(?:HH-[SR]-\d{4})).*\.webp$/i);
       if (!file.endsWith('.html')) continue;
       const html = fs.readFileSync(file, 'utf8');
-      assert.doesNotMatch(html, /(?:href|src|content)="https?:\/\/[^" ]*r2\.dev/i);
+      assert.doesNotMatch(withoutVerifiedCompanionHrefs(html), /(?:href|src|content)="https?:\/\/[^" ]*r2\.dev/i);
       const scan = html.replace(/(<script\b[^>]*>)[\s\S]*?<\/script>/gi, '$1</script>');
       if (tree === 'build-recovery' && /^(characters\/|entities\/(environment|landmark)\/)/.test(relative)) {
         associationCards += (scan.match(/data-freebie-association\b/g) || []).length;

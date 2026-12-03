@@ -2,6 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
+const { withoutVerifiedCompanionHrefs } = require('./helpers/verified-companion-links');
 const { execFileSync } = require('child_process');
 const {
   createCanonicalBookRouteRegistry,
@@ -106,7 +107,7 @@ test('generator omits non-Live and unroutable series records without rewriting t
   assert.doesNotMatch(sitemap, /the-porch-light\.html/);
 
   const generatedHtml = getHtmlFiles(buildRoot);
-  assert.equal(generatedHtml.filter((filePath) => fs.readFileSync(filePath, 'utf8').includes('pub-d3308832301d4b6387c9e30504f86c7d.r2.dev')).length, 0);
+  assert.equal(generatedHtml.filter((filePath) => withoutVerifiedCompanionHrefs(fs.readFileSync(filePath, 'utf8')).includes('pub-d3308832301d4b6387c9e30504f86c7d.r2.dev')).length, 0);
 });
 
 test('Book-character pages canonicalize to their generated path and return to indexed detail routes', () => {

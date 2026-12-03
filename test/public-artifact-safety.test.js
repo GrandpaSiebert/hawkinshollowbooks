@@ -2,6 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { withoutVerifiedCompanionHrefs } = require('./helpers/verified-companion-links');
 
 const root = path.join(__dirname, '..');
 const output = path.join(root, 'build-recovery');
@@ -80,7 +81,7 @@ test('public pages do not embed developer provenance or source document paths', 
   for (const filePath of htmlFiles) {
     const html = fs.readFileSync(filePath, 'utf8');
     assert.doesNotMatch(html, /Developer Provenance Panel|Developer Mode:|sourceDocuments?:|sourceArtifact:/i, path.relative(output, filePath));
-    assert.doesNotMatch(html, /(?:Books|Characters|Relationships|Environments|Landmarks|Freebies)[\\/][^"'<>\s]*\.(?:docx|pdf|xlsx)/i, path.relative(output, filePath));
+    assert.doesNotMatch(withoutVerifiedCompanionHrefs(html), /(?:Books|Characters|Relationships|Environments|Landmarks|Freebies)[\\/][^"'<>\s]*\.(?:docx|pdf|xlsx)/i, path.relative(output, filePath));
   }
 });
 
