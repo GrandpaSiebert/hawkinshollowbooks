@@ -5786,8 +5786,21 @@ function getVerifiedCompanionPublication(resource) {
   }
   const index = getCompanionResourcePublishedUrlIndex();
   const mapped = index.bySourcePath.get(sourcePath);
-  if (!mapped || !isHttpUrl(publication.publicUrl)) {
+  if (!isHttpUrl(publication.publicUrl)) {
     return '';
+  }
+  const publishedUrl = new URL(publication.publicUrl);
+  if (publishedUrl.protocol !== 'https:' ||
+      publishedUrl.origin !== new URL(index.baseUrl).origin ||
+      publishedUrl.username || publishedUrl.password || publishedUrl.search || publishedUrl.hash ||
+      !publishedUrl.pathname.startsWith('/books/') ||
+      !publishedUrl.pathname.includes('/companion-resources/') ||
+      !publishedUrl.pathname.endsWith('.pdf')) {
+    return '';
+  }
+  // The verified list is shipped with the site; a local publishing manifest is optional.
+  if (!mapped) {
+    return index.baseUrlSource === 'configured' ? publication.publicUrl : '';
   }
   const expected = index.baseUrlSource === 'configured'
     ? `${index.baseUrl}${new URL(mapped).pathname}` : String(mapped).trim();
