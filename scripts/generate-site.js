@@ -3151,6 +3151,12 @@ function renderLayout(title, description, content, site, nav, canonicalUrl, conf
     throw new Error(`Unknown primary heading owner: ${headingOwner}`);
   }
   const themePage = new URL(canonicalUrl).pathname.replace(/^\//, '');
+  const freeLibraryNotice = themePage === ''
+    ? `<section class="free-library-announcement" aria-label="Free reading library">
+      <p><strong>Free stories for every family.</strong> Read, listen, and enjoy activities together. No account or payment needed.</p>
+      <a class="button" href="https://read.hawkinshollowbooks.com/library">Read &amp; Listen Free</a>
+    </section>`
+    : '';
   const themeSection = themePage === 'community.html' ? renderCommunityTheme() : renderThemeSection(themePage, { previewBase: process.env.HH_THEME_SONG_PREVIEW_BASE || '' });
   const bannerTitleTag = headingOwner === 'body' ? 'span' : 'h1';
   const metadataTitle = metadata.title || title;
@@ -3211,7 +3217,7 @@ function renderLayout(title, description, content, site, nav, canonicalUrl, conf
       <nav class="site-nav" aria-label="Primary navigation">
         ${nav.items.map((item) => `<a href="${pathPrefix}${item.href}">${item.label}</a>`).join('')}
       </nav>
-    </header>
+    </header>${freeLibraryNotice ? `\n    ${freeLibraryNotice}` : ''}
 
     <main class="page-shell">
       ${bannerTitle ? `<section class="page-banner"${bannerSectionIdAttr}>${bannerImage}<div class="page-banner-copy"><${bannerTitleTag}>${bannerTitle}</${bannerTitleTag}>${bannerSubtitle ? `<p>${bannerSubtitle}</p>` : ''}</div></section>` : ''}

@@ -52,6 +52,23 @@ body {
   color: var(--accent);
 }
 
+.free-library-announcement {
+  padding: 1rem 1.25rem;
+  text-align: center;
+  background: var(--accent-2);
+  color: #fff;
+}
+
+.free-library-announcement p {
+  margin: 0 0 0.5rem;
+}
+
+.free-library-announcement .button {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+}
+
 .page-shell {
   max-width: 900px;
   margin: 0 auto;
