@@ -63,10 +63,22 @@ body {
   margin: 0 0 0.5rem;
 }
 
-.free-library-announcement .button {
+.free-library-announcement h2 {
+  margin: 0 0 0.5rem;
+}
+
+.free-library-link {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
   margin: 0;
   background: #fff;
   color: var(--ink);
+  font-weight: bold;
+}
+
+.free-library-announcement .free-library-assurance {
+  margin: 0.5rem 0 0;
 }
 
 .page-shell {

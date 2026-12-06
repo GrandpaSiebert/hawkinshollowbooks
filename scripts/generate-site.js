@@ -3153,8 +3153,10 @@ function renderLayout(title, description, content, site, nav, canonicalUrl, conf
   const themePage = new URL(canonicalUrl).pathname.replace(/^\//, '');
   const freeLibraryNotice = themePage === ''
     ? `<section class="free-library-announcement" aria-label="Free reading library">
-      <p><strong>Free stories for every family.</strong> Read, listen, and enjoy activities together. No account or payment needed.</p>
-      <a class="button" href="https://read.hawkinshollowbooks.com/library">Read &amp; Listen Free</a>
+      <h2>A Season of Stories</h2>
+      <p>Enjoy our free holiday stories and Free Story of the Week. Read along, listen together and discover activities for the whole family.</p>
+      <a class="free-library-link" href="https://read.hawkinshollowbooks.com/library">Explore Our Free Story Library</a>
+      <p class="free-library-assurance">No membership or registration required.</p>
     </section>`
     : '';
   const themeSection = themePage === 'community.html' ? renderCommunityTheme() : renderThemeSection(themePage, { previewBase: process.env.HH_THEME_SONG_PREVIEW_BASE || '' });
@@ -3216,6 +3218,7 @@ function renderLayout(title, description, content, site, nav, canonicalUrl, conf
       <div class="brand">${site.siteName}</div>
       <nav class="site-nav" aria-label="Primary navigation">
         ${nav.items.map((item) => `<a href="${pathPrefix}${item.href}">${item.label}</a>`).join('')}
+        <a href="https://read.hawkinshollowbooks.com/library">Read &amp; Listen Free</a>
       </nav>
     </header>${freeLibraryNotice ? `\n    ${freeLibraryNotice}` : ''}
 
