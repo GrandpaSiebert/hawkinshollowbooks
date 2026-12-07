@@ -16,6 +16,22 @@ function homepage() {
   return parse5.parse(fs.readFileSync(path.join(output, 'index.html'), 'utf8'));
 }
 
+test('free season banner precedes the original welcome and optional membership follows the literary discovery sections', () => {
+  const document = homepage();
+  const sections = elements(document, 'section');
+  const free = sections.find(node => attr(node, 'class').split(' ').includes('free-library-announcement'));
+  const main = elements(document, 'main')[0];
+  const mainSections = main.childNodes.filter(node => node.tagName === 'section');
+  assert.ok(free);
+  assert.ok(attr(mainSections[0], 'class').split(' ').includes('page-banner'), 'original welcome art is first in main');
+  const invitation = mainSections.findIndex(node => attr(node, 'aria-labelledby') === 'membership-invitation-heading');
+  assert.ok(invitation > mainSections.findIndex(node => attr(node, 'aria-labelledby') === 'act-three'));
+  assert.equal(attr(mainSections[invitation + 1], 'aria-labelledby'), 'act-four', 'membership sits immediately above the existing Books section');
+  assert.match(text(mainSections[invitation]), /physical children's books/);
+  assert.match(text(mainSections[invitation]), /narrated digital stories/);
+  assert.match(text(mainSections[invitation]), /remain permanently free/);
+});
+
 test('homepage keeps six discovery links, nine series paths, both free resources and the original welcome art', () => {
   const document = homepage();
   const anchors = elements(document, 'a');
