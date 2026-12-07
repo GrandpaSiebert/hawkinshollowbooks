@@ -3160,6 +3160,29 @@ function renderLayout(title, description, content, site, nav, canonicalUrl, conf
     </section>`
     : '';
   const themeSection = themePage === 'community.html' ? renderCommunityTheme() : renderThemeSection(themePage, { previewBase: process.env.HH_THEME_SONG_PREVIEW_BASE || '' });
+  const membershipInvitation = themePage === ''
+    ? `<section class="membership-invitation content-card" aria-labelledby="membership-invitation-heading">
+      <p class="eyebrow">Optional narrated-library membership</p>
+      <h2 id="membership-invitation-heading">Become Part of Hawkins Hollow</h2>
+      <p>Enjoy our growing library of narrated children's books. Read along, listen together and share meaningful stories with the children in your life.</p>
+      <p><strong>Celebrate our opening with an inaugural annual membership starting at just $30.</strong> Sponsored-family memberships are also available, with special introductory rates.</p>
+      <div class="membership-invitation-actions">
+        <a class="button" href="https://read.hawkinshollowbooks.com/pricing">Explore Membership Options</a>
+        <a href="https://read.hawkinshollowbooks.com/sign-in">Already a Member? Sign In</a>
+      </div>
+      <p>Individual membership is $4 a month or $36 a year at standard pricing. Each adult has their own account. Children listening alongside an adult need no additional membership.</p>
+      <p>Create and verify your free adult account to view your available membership offer. Inaugural pricing is available for purchases completed before <time datetime="2026-12-26T00:01:00-06:00">December 26, 2026, at 12:01 a.m. Central Standard Time</time>. Your inaugural renewal rate remains locked while your membership continues.</p>
+      <details class="membership-price-details"><summary>Compare all individual and sponsored-family annual packages</summary>
+        <div class="membership-price-scroll" tabindex="0" role="region" aria-label="Standard and inaugural annual membership prices">
+          <table><caption>Annual prices in U.S. dollars for purchased adult seats</caption><thead><tr><th scope="col">Adults</th><th scope="col">Standard / year</th><th scope="col">Inaugural / year</th></tr></thead>
+          <tbody>${[[36,30],[69,57],[99,82],[126,104],[150,124],[171,142],[190,158],[207,172],[222,184],[235,195]].map(([standard,inaugural],i)=>`<tr><th scope="row">${i+1}</th><td>$${standard}</td><td>$${inaugural}</td></tr>`).join('')}</tbody></table>
+        </div>
+        <p>Full successful first-year payment earns the original exact per-adult annual rate while the sponsorship remains continuously active, including after the offer ends. You pay for all purchased adult seats, including seats saved for later. Review the current terms and selected price before paying.</p>
+      </details>
+      <p><a href="https://read.hawkinshollowbooks.com/pricing">Compare individual and sponsored-family prices</a> · <a href="https://read.hawkinshollowbooks.com/register">Create an adult account</a></p>
+      <p class="membership-free-assurance"><strong>And everything we've always offered for free remains free.</strong> Membership is optional. Our companion activities, free songs and nursery rhymes remain permanently free. The Free Story of the Week and seasonal free collection are available without membership or registration.</p>
+    </section>`
+    : '';
   const bannerTitleTag = headingOwner === 'body' ? 'span' : 'h1';
   const metadataTitle = metadata.title || title;
   const pageTitle = `${metadataTitle} | ${site.siteName}`;
@@ -3219,10 +3242,13 @@ function renderLayout(title, description, content, site, nav, canonicalUrl, conf
       <nav class="site-nav" aria-label="Primary navigation">
         ${nav.items.map((item) => `<a href="${pathPrefix}${item.href}">${item.label}</a>`).join('')}
         <a href="https://read.hawkinshollowbooks.com/library">Read &amp; Listen Free</a>
+        <a href="https://read.hawkinshollowbooks.com/pricing">Memberships</a>
+        <a href="https://read.hawkinshollowbooks.com/sign-in">Member Sign In</a>
       </nav>
     </header>${freeLibraryNotice ? `\n    ${freeLibraryNotice}` : ''}
 
     <main class="page-shell">
+      ${membershipInvitation}
       ${bannerTitle ? `<section class="page-banner"${bannerSectionIdAttr}>${bannerImage}<div class="page-banner-copy"><${bannerTitleTag}>${bannerTitle}</${bannerTitleTag}>${bannerSubtitle ? `<p>${bannerSubtitle}</p>` : ''}</div></section>` : ''}
       ${themeSection}${content}
     </main>

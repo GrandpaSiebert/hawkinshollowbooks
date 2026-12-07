@@ -32,17 +32,25 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
+  gap: 1rem 2rem;
+  flex-wrap: wrap;
 }
 
 .brand {
+  flex-shrink: 0;
   font-size: 1.3rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--domain);
 }
 
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
 .site-nav a {
-  margin-left: 1rem;
   color: var(--ink);
   text-decoration: none;
   white-space: nowrap;
@@ -86,6 +94,50 @@ body {
   max-width: 900px;
   margin: 0 auto;
   padding: 2rem 1.25rem 3rem;
+}
+
+.membership-invitation {
+  border-top: 4px solid var(--accent-2);
+  margin-bottom: 2rem;
+}
+
+.membership-invitation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.membership-invitation-actions a {
+  overflow-wrap: anywhere;
+}
+
+.membership-free-assurance {
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+.membership-price-details summary {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 0.5rem 0;
+}
+
+.membership-price-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.membership-price-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.membership-price-scroll th,
+.membership-price-scroll td {
+  padding: 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
 }
 
 .hero-card,

@@ -70,12 +70,20 @@ test('checked-in tracking baseline preserves the deployed 1392-URL Stage 4D seed
     .filter((record) => String(record.status || '').trim().toLowerCase() === 'live')
     .map((record) => String(record.id || '').trim().toUpperCase()));
   assert.ok(localUrls.has(`${ORIGIN}/theme-songs.html`), 'the approved Theme Songs canonical route is present');
+  // The existing character continuation generator also emits Mimi's people
+  // page from her canonical character/relationship records. Keep the historic
+  // seed immutable while permitting this exact continuation, not arbitrary URLs.
+  const mimiPeople = `${ORIGIN}/characters/mimi-hawkins-people.html`;
+  const characters = JSON.parse(fs.readFileSync(path.join(root, 'data', 'characters.json'), 'utf8'));
+  assert.ok(characters.characters.some(character => character.slug === 'mimi-hawkins'
+    && character.identity.canonicalId === 'HH-CHR-0023'));
+  assert.ok(deployedUrls.has(`${ORIGIN}/characters/mimi-hawkins-relationships.html`));
   for (const url of addedRoutes) {
     const route = decodeURIComponent(new URL(url).pathname);
     const bookId = /\/books\/(HH-[A-Z+-]+-\d{4})(?:-|\.html|\/|$)/i.exec(route);
     assert.ok(
-      (bookId && liveBookIds.has(bookId[1].toUpperCase())) || url === `${ORIGIN}/theme-songs.html`,
-      `${route}: only a newly Live Book route or the authorized Theme Songs page may be added`
+      (bookId && liveBookIds.has(bookId[1].toUpperCase())) || url === `${ORIGIN}/theme-songs.html` || url === mimiPeople,
+      `${route}: only a newly Live Book route, Theme Songs or the exact canonical Mimi continuation may be added`
     );
   }
   assert.ok(withdrawnRoutes.length > 0, 'local build removes routes for non-Live Books before deployment');
