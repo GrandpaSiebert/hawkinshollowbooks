@@ -1028,3 +1028,14 @@ h2 {
 .theme-library-list li { padding:1rem 0; border-top:1px solid #dec8b6; display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; }
 .theme-library-list li[hidden] { display:none; }
 .theme-library-list button { white-space:normal; max-width:100%; text-align:left; }
+:root { --book-availability-color: #405d3b; }
+.book-availability-label { color: var(--book-availability-color); font-weight: 700; }
+.shelf-filters { margin-block: 1rem; }
+.shelf-filters select { max-width: 100%; padding: .6rem; font: inherit; }
+.shelf-filter-status { min-height: 1.5em; }
+.storybook-card[hidden] { display: none !important; }
+.book-format-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.book-theme audio { width: min(100%, 32rem); }
+.book-theme, .book-availability { min-width: 0; }
+.content-card li a { overflow-wrap: anywhere; }
+.book-availability a, .book-theme a { overflow-wrap: anywhere; }

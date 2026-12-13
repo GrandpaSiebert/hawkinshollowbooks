@@ -183,6 +183,7 @@ function createPublicDiscoveryIndex(
         series: metadata.series || '',
         seriesSlug: metadata.seriesSlug || '',
         readingGuidance: metadata.readingGuidance || '',
+        availability: metadata.availability || null,
         image: String(image || '').replace(/\\/g, '/'),
         tags: Array.from(new Map(tags.map((tag) => [`${tag.kind}:${tag.label.toLowerCase()}`, tag])).values()),
         related

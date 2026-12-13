@@ -1,7 +1,9 @@
 const escape = value => String(value || '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const {renderAvailability} = require('./book-availability');
 const asset = (url, prefix = '') => /^https?:/.test(url || '') ? url : prefix + String(url || '').replace(/^\//, '');
 function card(record, prefix = '') {
-  return '<article class="discovery-card">' + (record.image ? '<a tabindex="-1" aria-hidden="true" href="' + escape(prefix + record.href) + '"><img src="' + escape(asset(record.image, prefix)) + '" alt="" loading="lazy" width="240" height="180"></a>' : '') + '<div><p class="eyebrow">' + escape(record.series || record.type) + '</p><h3><a href="' + escape(prefix + record.href) + '">' + escape(record.title) + '</a></h3>' + (record.summary ? '<p>' + escape(record.summary) + '</p>' : '') + (record.readingGuidance ? '<p class="discovery-guidance"><strong>Reading together:</strong> ' + escape(record.readingGuidance) + '</p>' : '') + '</div></article>';
+  const availability = record.availability ? renderAvailability(record.availability,true) : '';
+  return '<article class="discovery-card">' + (record.image ? '<a tabindex="-1" aria-hidden="true" href="' + escape(prefix + record.href) + '"><img src="' + escape(asset(record.image, prefix)) + '" alt="" loading="lazy" width="240" height="180"></a>' : '') + '<div><p class="eyebrow">' + escape(record.series || record.type) + '</p><h3><a href="' + escape(prefix + record.href) + '">' + escape(record.title) + '</a></h3>' + availability + (record.summary ? '<p>' + escape(record.summary) + '</p>' : '') + (record.readingGuidance ? '<p class="discovery-guidance"><strong>Reading together:</strong> ' + escape(record.readingGuidance) + '</p>' : '') + '</div></article>';
 }
 function matchesDiscovery(record, choices, omitKind = '') {
   return classifyDiscovery(record,choices,omitKind) === 'match';

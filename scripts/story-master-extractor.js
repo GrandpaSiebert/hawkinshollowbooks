@@ -6,6 +6,8 @@ const FIELD_SCHEMAS = [
   { key: 'seriesUnderUmbrella', labels: ['Series under umbrella'], shape: 'scalar', tier: 1 },
   { key: 'mode', labels: ['Mode'], shape: 'scalar', tier: 1 },
   { key: 'title', labels: ['Title'], shape: 'scalar', tier: 1 },
+  { key: 'author', labels: ['Author', 'Byline'], shape: 'scalar', tier: 1 },
+  { key: 'accessibility', labels: ['Accessibility', 'Accessibility Notes'], shape: 'scalar', tier: 1 },
   { key: 'subtitle', labels: ['Subtitle'], shape: 'scalar', tier: 1 },
   { key: 'mainCharacters', labels: ['Main Characters', 'Visible Cast', 'Cast of Characters'], shape: 'list', tier: 1, resolutionType: 'character' },
   { key: 'featuredCharacters', labels: ['Featured Characters'], shape: 'list', tier: 1, resolutionType: 'character' },
@@ -100,7 +102,7 @@ function extractStoryMaster(docxPath, sourceDocument) {
   let pendingSectionValue = null;
   for (let index = 0; index < paragraphs.length; index += 1) {
     const paragraph = paragraphs[index];
-    if (isSectionHeading(paragraph)) {
+    if (isSectionHeading(paragraph) && !labelMap.has(normalizeLabel(paragraph))) {
       currentSection = paragraph.replace(/^\d+\.\s+/, '').replace(/:$/, '');
       pendingSectionValue = sectionValueMap.get(normalizeLabel(currentSection)) || null;
       continue;
@@ -133,7 +135,8 @@ function extractStoryMaster(docxPath, sourceDocument) {
     if (!rawValue) {
       const lines = [];
       for (let next = index + 1; next < paragraphs.length; next += 1) {
-        if (isSectionHeading(paragraphs[next]) || /^([^:]{2,80}):\s*/.test(paragraphs[next])) {
+        const nextLabel = /^([^:]{2,80}):\s*/.exec(paragraphs[next]);
+        if (isSectionHeading(paragraphs[next]) || (nextLabel && (labelMap.has(normalizeLabel(nextLabel[1])) || nextLabel[1].length <= 40))) {
           break;
         }
         lines.push(paragraphs[next]);

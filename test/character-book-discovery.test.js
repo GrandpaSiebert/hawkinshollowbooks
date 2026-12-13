@@ -133,7 +133,8 @@ test('character profiles show eligible canonical Book previews without duplicati
     assert.ok(continuationRoutes.every((route) => eligibleBookRoutes.has(route)), `${character.slug}: ineligible Books stay out`);
   }
 
-  assert.equal(profilesWithBooks, 18);
+  const expectedProfiles = characters.filter(character => (associationByCharacter.get(character.identity.canonicalId.toUpperCase()) || []).some(book=>eligibleBookRoutes.has(book.bookHref))).length;
+  assert.equal(profilesWithBooks, expectedProfiles);
   assert.ok(eligibleAssociationCount > 0, 'eligible Character-to-Book associations remain discoverable');
 
   const aralynn = parsePage('characters/aralynn-fox.html');

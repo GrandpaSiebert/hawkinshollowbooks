@@ -18,10 +18,10 @@ const expectedEmptyRoutes = [
   'bentley-crow-relationships', 'blain-turtle-stories', 'garrett-hedgehog-stories',
   'grandpa-people', 'grandpa-stories', 'harlie-mouse-stories',
   'haylee-prairie-dog-places', 'kayla-rabbit-stories', 'lillian-squirrel-places',
-  'mimi-hawkins-people', 'mimi-hawkins-stories', 'pop-pop-farmer-hawkins-people',
+  'pop-pop-farmer-hawkins-people',
   'pop-pop-farmer-hawkins-places', 'pop-pop-farmer-hawkins-relationships',
   'pop-pop-farmer-hawkins-stories', 'skylin-crow-places', 'skylin-crow-stories',
-  'spencer-field-mouse-places', 'trinity-egret-stories', 'zylar-squirrel-places'
+  'spencer-field-mouse-places', 'zylar-squirrel-places'
 ].map((slug) => `characters/${slug}.html`).sort();
 
 function elements(node, tag, result = []) {
@@ -104,6 +104,9 @@ test('approved public surfaces are classified precisely without losing primary s
   }
   const libraryBookIds = new Set(JSON.parse(fs.readFileSync(path.join(root, 'generated/library-index.json'), 'utf8')).books
     .map((book) => String(book.id || '').toUpperCase()));
+  // Verified releases can be projected from the canonical catalog on Pages
+  // without copying workstation-only production folders into the raw index.
+  for (const book of JSON.parse(fs.readFileSync(path.join(root,'generated/public-book-catalog-report.json'),'utf8')).records) libraryBookIds.add(book.id);
   for (const book of entities.byType.books) {
     assert.ok(libraryBookIds.has(String(book.id || '').toUpperCase()), `internal Book identity ${book.id} must remain`);
   }
@@ -111,7 +114,7 @@ test('approved public surfaces are classified precisely without losing primary s
   assert.ok(entities.byType.resources.some((entity) => entity.id === 'reading-order'));
   const liveBookIds = new Set(JSON.parse(fs.readFileSync(path.join(root, 'generated/amazon-index.json'), 'utf8')).records
     .filter((record) => String(record.status || '').trim().toLowerCase() === 'live')
-    .map((record) => String(record.id || '').trim().toUpperCase()));
+    .map((record) => String(record.id || '').trim().toUpperCase()).concat(JSON.parse(fs.readFileSync(path.join(root,'data/books.json'),'utf8')).books.filter(b=>b.availability?.subscription?.state==='released').map(b=>b.identity.canonicalId)));
   assert.equal(search.summary.byType.books, liveBookIds.size);
   assert.equal(search.summary.byType.characters, 27);
   for (const entity of entities.byType.characters) {

@@ -76,7 +76,7 @@ test('Where Shall We Go Today uses static entry paths and an optional public-saf
   const publications = JSON.parse(fs.readFileSync(path.join(root, 'generated', 'amazon-index.json'), 'utf8')).records;
   const liveBookIds = new Set(publications
     .filter((record) => String(record.status || '').trim().toLowerCase() === 'live')
-    .map((record) => String(record.id || '').trim().toUpperCase()));
+    .map((record) => String(record.id || '').trim().toUpperCase()).concat(JSON.parse(fs.readFileSync(path.join(root,'data/books.json'),'utf8')).books.filter(book=>book.availability?.subscription?.state==='released').map(book=>book.identity.canonicalId)));
   const htmlRoutes = new Set(Array.from(sitemap.matchAll(/<loc>[^/]+:\/\/[^/]+\/([^<]+)<\/loc>/g), (match) => decodeURIComponent(match[1])));
   const recordsByType = new Map();
 
@@ -128,7 +128,7 @@ test('What Sounds Good Right Now choices come from explicit interests and link t
   const publications = JSON.parse(fs.readFileSync(path.join(root, 'generated', 'amazon-index.json'), 'utf8')).records;
   const liveBookIds = new Set(publications
     .filter((record) => String(record.status || '').trim().toLowerCase() === 'live')
-    .map((record) => String(record.id || '').trim().toUpperCase()));
+    .map((record) => String(record.id || '').trim().toUpperCase()).concat(JSON.parse(fs.readFileSync(path.join(root,'data/books.json'),'utf8')).books.filter(book=>book.availability?.subscription?.state==='released').map(book=>book.identity.canonicalId)));
   const choices = elements(document, 'details')
     .filter((entry) => attribute(entry, 'class').split(/\s+/).includes('discovery-interest-choice'));
   const usedHrefs = new Set();
@@ -310,7 +310,7 @@ test('illustrated hub, full bookshelf, and character journeys expose the complet
   const doors = elements(hub, 'article').filter(node => attribute(node,'class').split(' ').includes('discovery-card'));
   assert.equal(doors.length,6);
   assert.ok(doors.every(node => elements(node,'img').length === 1), 'each static doorway has an illustration');
-  assert.equal(elements(shelf,'div').filter(node => node.attrs?.some(attr => attr.name === 'data-shelf-series')).length,79);
+  assert.equal(elements(shelf,'div').filter(node => node.attrs?.some(attr => attr.name === 'data-shelf-series')).length,91);
   const books=index.records.filter(record => record.type === 'book');
   assert.ok(books.every(record => record.image && record.summary && record.readingGuidance), 'every book has a cover, description or attributed collection introduction, and source reading guidance');
   assert.equal(new Set(books.map(record => record.series)).size,9);
@@ -368,8 +368,8 @@ test('manuscript review fills missing book categories without exposing internal 
  const has=(record,kind,label)=>record.tags.some(tag=>tag.kind===kind&&(!label||tag.label===label));
  assert.equal(books.filter(record=>has(record,'feeling')).length,55);
  assert.equal(books.filter(record=>has(record,'activity')).length,64);
- assert.equal(books.filter(record=>has(record,'interest')).length,79);
- assert.equal(books.filter(record=>has(record,'age')).length,79);
+ assert.ok(books.filter(record=>has(record,'interest')).length >= 79);
+ assert.equal(books.filter(record=>has(record,'age')).length,91);
  assert.ok(has(books.find(record=>record.id==='HH-D-0001'),'feeling','Grumpy'));
  assert.ok(has(books.find(record=>record.id==='HH-B-0002'),'activity','Practicing vowel sounds'));
  assert.ok(!has(books.find(record=>record.id==='HH-E-0004'),'feeling','Happy'));

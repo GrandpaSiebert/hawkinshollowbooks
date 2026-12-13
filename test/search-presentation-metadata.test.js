@@ -102,7 +102,7 @@ test('generated metadata is canonical-aligned, visitor-safe, and leaves Stage 4A
   execFileSync(process.execPath, [path.join(repoRoot, 'scripts/generate-site.js')], { cwd: repoRoot, stdio: 'pipe' });
   const urls = indexedCanonicals(output);
   assert.deepEqual(urls, beforeUrls, 'metadata must not change sitemap canonical routes');
-  assert.equal(urls.length, 1394);
+  assert.equal(urls.length, 1421);
   assert.ok(urls.includes('https://hawkinshollowbooks.com/theme-songs.html'));
   assert.equal(new Set(urls).size, urls.length);
 
@@ -169,7 +169,7 @@ test('generated metadata is canonical-aligned, visitor-safe, and leaves Stage 4A
       }
     }
   }
-  assert.deepEqual(schemaCounts, { Book: 79, CreativeWork: 1000 });
+  assert.deepEqual(schemaCounts, { Book: 91, CreativeWork: 1000 });
   const search = JSON.parse(fs.readFileSync(path.join(repoRoot, 'generated/search-index.json'), 'utf8'));
   assert.deepEqual(search.records, beforeSearch.records, 'metadata must not change Stage 2 search data');
   assert.ok(search.records.some((record) => record.id === 'HH-S-0001' && record.href.startsWith('songs/')));

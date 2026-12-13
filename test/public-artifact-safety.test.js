@@ -47,10 +47,10 @@ test('public generated output contains only visitor-facing allowlisted indexes',
   const entities = JSON.parse(fs.readFileSync(path.join(generatedDir, 'entity-index.json'), 'utf8'));
   const graph = JSON.parse(fs.readFileSync(path.join(generatedDir, 'entity-graph.json'), 'utf8'));
   const discovery = JSON.parse(fs.readFileSync(path.join(generatedDir, 'public-discovery-index.json'), 'utf8'));
-  assert.equal(search.summary.byType.books, 79);
+  assert.equal(search.summary.byType.books, 91);
   assert.equal(search.summary.byType.songs, 500);
   assert.equal(search.summary.byType.nurseryRhymes, 500);
-  assert.equal(search.records.filter((record) => record.type === 'book').length, 79);
+  assert.equal(search.records.filter((record) => record.type === 'book').length, 91);
   assert.equal(search.records.filter((record) => record.type === 'song').length, 500);
   assert.equal(search.records.filter((record) => record.type === 'rhyme').length, 500);
   assert.ok(entities.byType.environments.length > 0);

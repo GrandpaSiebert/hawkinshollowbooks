@@ -49,3 +49,6 @@ Primary focus shifts to content and family experience:
 - New companion packs
 - Character and world expansion
 - Ongoing quality observations from real readers
+# Unified public book availability
+
+Public shelf eligibility now comes from verified print editions **or** a successfully released narrated-library edition. The permanent HH book ID and pinned public page remain independent of ISBNs, ASINs, retailers and formats. Follow [the catalog release workflow](docs/unified-public-book-catalog.md) when completing either release path. Update the existing canonical record when adding another edition; do not create a duplicate book or a separate owner-maintained library catalog. The existing Pages review, build and publication safeguards still apply.

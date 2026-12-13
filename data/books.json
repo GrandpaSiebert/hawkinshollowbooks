@@ -25,7 +25,21 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0001-spencer-s-first-friend.html"
     },
     {
       "slug": "the-sharing-acorn",
@@ -51,7 +65,8 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "publicPagePath": "books/HH-A-0002-the-sharing-acorn.html"
     },
     {
       "slug": "alices-underground-party",
@@ -78,7 +93,21 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0003-alice-s-underground-party.html"
     },
     {
       "slug": "when-callen-said-sorry",
@@ -105,7 +134,21 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 4
+      "sortOrder": 4,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0004/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0004-when-callen-said-sorry.html"
     },
     {
       "slug": "the-new-animals-in-the-hollow",
@@ -122,7 +165,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 5
+      "sortOrder": 5,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0005/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0005-the-new-animals-in-the-hollow.html"
     },
     {
       "slug": "taking-turns-at-the-pond",
@@ -139,7 +196,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 6
+      "sortOrder": 6,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0006/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0006-taking-turns-at-the-pond.html"
     },
     {
       "slug": "callens-new-baby-brother",
@@ -156,7 +227,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 7
+      "sortOrder": 7,
+      "publicPagePath": "books/HH-A-0007-callen-s-new-baby-brother.html"
     },
     {
       "slug": "aralynn-foxs-promise",
@@ -173,7 +245,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 8
+      "sortOrder": 8,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0008/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0008-aralynn-fox-s-promise.html"
     },
     {
       "slug": "the-thank-you-trail",
@@ -190,7 +276,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 9
+      "sortOrder": 9,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0009/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0009-the-thank-you-trail.html"
     },
     {
       "slug": "aralynn-fox-feels-left-out",
@@ -207,7 +307,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 10
+      "sortOrder": 10,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-A-0010/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-A-0010-aralynn-fox-feels-left-out.html"
     },
     {
       "slug": "brandons-listening-ears",
@@ -234,7 +348,8 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 11
+      "sortOrder": 11,
+      "publicPagePath": "books/HH-A-0011-brandons-listening-ears.html"
     },
     {
       "slug": "the-forgiveness-garden",
@@ -251,7 +366,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 12
+      "sortOrder": 12,
+      "publicPagePath": "books/HH-A-0012-the-forgiveness-garden.html"
     },
     {
       "slug": "standing-up-for-spencer",
@@ -281,7 +397,8 @@
         "HH-E-0001"
       ],
       "published": false,
-      "sortOrder": 13
+      "sortOrder": 13,
+      "publicPagePath": "books/HH-A-0013-standing-up-for-spencer.html"
     },
     {
       "slug": "the-compliment-chain",
@@ -298,7 +415,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 14
+      "sortOrder": 14,
+      "publicPagePath": "books/HH-A-0014-the-compliment-chain.html"
     },
     {
       "slug": "austins-quiet-day",
@@ -325,7 +443,8 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 15
+      "sortOrder": 15,
+      "publicPagePath": "books/HH-A-0015-austin-s-quiet-day.html"
     },
     {
       "slug": "when-aralynn-fox-told-the-truth",
@@ -342,7 +461,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 16
+      "sortOrder": 16,
+      "publicPagePath": "books/HH-A-0016-when-aralynn-fox-told-the-truth.html"
     },
     {
       "slug": "lex-learns-to-wait",
@@ -359,7 +479,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 17
+      "sortOrder": 17,
+      "publicPagePath": "books/HH-A-0017-lex-learns-to-wait.html"
     },
     {
       "slug": "the-secret-keeper",
@@ -376,7 +497,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 18
+      "sortOrder": 18,
+      "publicPagePath": "books/HH-A-0018-the-secret-keeper.html"
     },
     {
       "slug": "playing-fair-at-the-fair",
@@ -393,7 +515,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 19
+      "sortOrder": 19,
+      "publicPagePath": "books/HH-A-0019-playing-fair-at-the-fair.html"
     },
     {
       "slug": "the-helping-paws-club",
@@ -410,7 +533,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 20
+      "sortOrder": 20,
+      "publicPagePath": "books/HH-A-0020-the-helping-paws-club.html"
     },
     {
       "slug": "the-berry-basket-truth",
@@ -427,7 +551,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 21
+      "sortOrder": 21,
+      "publicPagePath": "books/HH-A-0021-the-berry-basket-truth.html"
     },
     {
       "slug": "the-kindness-competition",
@@ -444,7 +569,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 22
+      "sortOrder": 22,
+      "publicPagePath": "books/HH-A-0022-the-kindness-competition.html"
     },
     {
       "slug": "callens-gossip-problem",
@@ -461,7 +587,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 23
+      "sortOrder": 23,
+      "publicPagePath": "books/HH-A-0023-callen-s-gossip-problem.html"
     },
     {
       "slug": "the-buddy-system",
@@ -478,7 +605,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 24
+      "sortOrder": 24,
+      "publicPagePath": "books/HH-A-0024-the-buddy-system.html"
     },
     {
       "slug": "respecting-differences",
@@ -495,7 +623,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 25
+      "sortOrder": 25,
+      "publicPagePath": "books/HH-A-0025-respecting-differences.html"
     },
     {
       "slug": "the-friendship-recipe",
@@ -512,7 +641,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 26
+      "sortOrder": 26,
+      "publicPagePath": "books/HH-A-0026-the-friendship-recipe.html"
     },
     {
       "slug": "spencers-big-feelings",
@@ -529,7 +659,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 27
+      "sortOrder": 27,
+      "publicPagePath": "books/HH-A-0027-spencer-s-big-feelings.html"
     },
     {
       "slug": "the-angry-hedgehog",
@@ -546,7 +677,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 28
+      "sortOrder": 28,
+      "publicPagePath": "books/HH-A-0028-the-angry-hedgehog.html"
     },
     {
       "slug": "brandons-wiggly-worries",
@@ -563,7 +695,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 29
+      "sortOrder": 29,
+      "publicPagePath": "books/HH-A-0029-brandon-s-wiggly-worries.html"
     },
     {
       "slug": "callens-jealous-feathers",
@@ -580,7 +713,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 30
+      "sortOrder": 30,
+      "publicPagePath": "books/HH-A-0030-callen-s-jealous-feathers.html"
     },
     {
       "slug": "the-sad-day",
@@ -597,7 +731,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 31
+      "sortOrder": 31,
+      "publicPagePath": "books/HH-A-0031-the-sad-day.html"
     },
     {
       "slug": "alice-mole-feels-left-out",
@@ -624,7 +759,8 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 32
+      "sortOrder": 32,
+      "publicPagePath": "books/HH-A-0032-alice-mole-feels-left-out.html"
     },
     {
       "slug": "the-excitement-overflow",
@@ -641,7 +777,8 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 33
+      "sortOrder": 33,
+      "publicPagePath": "books/HH-A-0033-the-excitement-overflow.html"
     },
     {
       "slug": "spencers-sound-trail",
@@ -666,7 +803,21 @@
         "ENV-0010"
       ],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-B-0001-spencer-s-sound-trail.html"
     },
     {
       "slug": "the-vowel-mystery",
@@ -683,7 +834,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-B-0002-the-vowel-mystery.html"
     },
     {
       "slug": "austin-turtle-and-the-sight-word-challenge",
@@ -700,7 +865,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-B-0003-austin-turtle-and-the-sight-word-challenge.html"
     },
     {
       "slug": "the-hollow-rhyme-day",
@@ -717,7 +896,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 4
+      "sortOrder": 4,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0004/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-B-0004-the-hollow-rhyme-day.html"
     },
     {
       "slug": "aralynn-foxs-word-family-discovery",
@@ -734,7 +927,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 5
+      "sortOrder": 5,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0005/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-B-0005-aralynn-fox-s-word-family-discovery.html"
     },
     {
       "slug": "the-summary-mystery",
@@ -751,7 +958,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C-0001-the-summary-mystery.html"
     },
     {
       "slug": "aralynn-foxs-five-minute-clock-discovery",
@@ -768,7 +989,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C-0002-aralynn-fox-s-five-minute-clock-discovery.html"
     },
     {
       "slug": "austin-turtles-alphabetical-trail",
@@ -785,7 +1020,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C-0003-austin-turtle-s-alphabetical-trail.html"
     },
     {
       "slug": "spencer-and-the-peace-talk-challenge",
@@ -802,7 +1051,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 4
+      "sortOrder": 4,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0004/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C-0004-spencer-and-the-peace-talk-challenge.html"
     },
     {
       "slug": "aralynn-foxs-rights-trail",
@@ -819,7 +1082,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 5
+      "sortOrder": 5,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0005/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C-0005-aralynn-fox-s-rights-trail.html"
     },
     {
       "slug": "bentleys-first-week-in-the-nest",
@@ -836,7 +1113,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 6
+      "sortOrder": 6,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0006/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C-0006-bentley-s-first-week-in-the-nest.html"
     },
     {
       "slug": "the-healthy-heart-walk",
@@ -853,7 +1144,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C+-0001-the-healthy-heart-walk.html"
     },
     {
       "slug": "brandon-rabbits-make-believe-farm",
@@ -870,7 +1175,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C+-0002-brandon-rabbit-s-make-believe-farm.html"
     },
     {
       "slug": "callen-crows-leadership",
@@ -887,7 +1206,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C+-0003-callen-crow-s-leadership.html"
     },
     {
       "slug": "the-birthday-surprise",
@@ -904,7 +1237,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 4
+      "sortOrder": 4,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0004/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C+-0004-the-birthday-surprise.html"
     },
     {
       "slug": "brandon-rabbits-garden-helpers",
@@ -921,7 +1268,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 5
+      "sortOrder": 5,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0005/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C+-0005-brandon-rabbit-s-garden-helpers.html"
     },
     {
       "slug": "the-community-garden",
@@ -938,7 +1299,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 6
+      "sortOrder": 6,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0006/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C+-0006-the-community-garden.html"
     },
     {
       "slug": "spencers-grumpy-wake-up",
@@ -953,7 +1328,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-D-0001-spencer-s-grumpy-wake-up.html"
     },
     {
       "slug": "lexs-trying-again-after-a-mistake",
@@ -968,7 +1357,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-D-0002-lex-s-trying-again-after-a-mistake.html"
     },
     {
       "slug": "spencers-not-wanting-to-share-the-lead",
@@ -983,7 +1386,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-D-0003-spencer-s-not-wanting-to-share-the-lead.html"
     },
     {
       "slug": "aralynn-foxs-my-body-belongs-to-me",
@@ -998,7 +1415,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 4
+      "sortOrder": 4,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0004/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-D-0004-aralynn-fox-s-my-body-belongs-to-me.html"
     },
     {
       "slug": "callen-crows-first-train-ride-dream",
@@ -1013,7 +1444,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 5
+      "sortOrder": 5,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0005/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-D-0005-callen-crow-s-first-train-ride-dream.html"
     },
     {
       "slug": "lexs-first-drop-off-tears",
@@ -1028,7 +1473,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 6
+      "sortOrder": 6,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0006/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-D-0006-lex-s-first-drop-off-tears.html"
     },
     {
       "slug": "callen-crows-lost-feather",
@@ -1045,7 +1504,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 7
+      "sortOrder": 7,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0007/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-C+-0007-callen-crow-s-lost-feather.html"
     },
     {
       "slug": "alice-mole-and-the-anniversary-star-wish",
@@ -1072,7 +1545,21 @@
       ],
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-E-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-E-0001-alice-mole-and-the-anniversary-star-wish.html"
     },
     {
       "slug": "callen-crow-and-the-night-of-many-feelings",
@@ -1089,7 +1576,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-E-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-E-0002-callen-crow-and-the-night-of-many-feelings.html"
     },
     {
       "slug": "alice-mole-and-the-new-family-picnic",
@@ -1106,7 +1607,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-E-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-E-0003-alice-mole-and-the-new-family-picnic.html"
     },
     {
       "slug": "baby-bentley-and-the-small-invitation",
@@ -1123,7 +1638,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 4
+      "sortOrder": 4,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-E-0004/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-E-0004-baby-bentley-and-the-small-invitation.html"
     },
     {
       "slug": "brandon-rabbit-and-the-long-goodbye-lantern",
@@ -1140,7 +1669,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 5
+      "sortOrder": 5,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-E-0005/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-E-0005-brandon-rabbit-and-the-long-goodbye-lantern.html"
     },
     {
       "slug": "aralynn-fox-and-the-hard-news-raincloud",
@@ -1157,7 +1700,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 6
+      "sortOrder": 6,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-E-0006/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-E-0006-aralynn-fox-and-the-hard-news-raincloud.html"
     },
     {
       "slug": "asher-and-the-goodbye-song",
@@ -1174,7 +1731,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 7
+      "sortOrder": 7,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-E-0007/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-E-0007-asher-and-the-goodbye-song.html"
     },
     {
       "slug": "austin-turtles-independence-day-quilt-square",
@@ -1189,7 +1760,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0001-austin-turtle-s-independence-day-quilt-square.html"
     },
     {
       "slug": "aleeas-independence-day-paper-star",
@@ -1204,7 +1789,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0002-aleea-s-independence-day-paper-star.html"
     },
     {
       "slug": "baby-bentleys-friendship-day-painted-pebble",
@@ -1219,7 +1818,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0003-baby-bentley-s-friendship-day-painted-pebble.html"
     },
     {
       "slug": "aralynn-foxs-friendship-day-kindness-circle",
@@ -1234,7 +1847,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 4
+      "sortOrder": 4,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0004/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0004-aralynn-fox-s-friendship-day-kindness-circle.html"
     },
     {
       "slug": "callen-crows-labor-day-helping-hands-morning",
@@ -1249,7 +1876,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 5
+      "sortOrder": 5,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0005/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0005-callen-crow-s-labor-day-helping-hands-morning.html"
     },
     {
       "slug": "aydins-labor-day-worker-thank-you",
@@ -1264,7 +1905,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 6
+      "sortOrder": 6,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0006/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0006-aydin-s-labor-day-worker-thank-you.html"
     },
     {
       "slug": "aleeas-grandparents-day-story-chair-welcome-sign",
@@ -1279,7 +1934,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 7
+      "sortOrder": 7,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0007/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0007-aleea-s-grandparents-day-story-chair-welcome-sign.html"
     },
     {
       "slug": "alice-moles-grandparents-day-memory-walk",
@@ -1294,7 +1963,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 8
+      "sortOrder": 8,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0008/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0008-alice-mole-s-grandparents-day-memory-walk.html"
     },
     {
       "slug": "aralynn-foxs-patriot-day-quiet-helper-plan-painted-stone",
@@ -1305,11 +1988,25 @@
       "title": "Aralynn Fox’s Patriot Day Quiet Helper Plan Painted Stone",
       "seriesSlug": "holiday-story-poems",
       "coverImage": "/assets/covers/Holiday Story Poems/HH-F-0009 Aralynn Fox’s Patriot Day Quiet Helper Plan Painted Stone Cover.png",
-      "description": "",
-      "summary": "",
+      "description": "Aralynn Fox turns a simple painted stone into a quiet Patriot Day act of remembrance, service, and care.",
+      "summary": "On Patriot Day, Aralynn Fox finds one painted stone beside the Cobb Farm orchard path. Its quiet colors lead her to think about a hard day remembered by many families and about the helpers who answered fear with care. With Brandon Rabbit, Aydin Caracara, Aleea Caracara, and Haylee Prairie Dog, Aralynn moves gently from home spaces into orchard community spaces, listening first and choosing one child-sized act of service: a quiet helper basket by a safe, familiar doorway.",
       "characters": [],
       "published": false,
-      "sortOrder": 9
+      "sortOrder": 9,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0009/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-F-0009-aralynn-fox-s-patriot-day-quiet-helper-plan-painted-stone.html"
     },
     {
       "slug": "spencer-washes-up-before-snack",
@@ -1326,7 +2023,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-G-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-G-0001-spencer-washes-up-before-snack.html"
     },
     {
       "slug": "lex-and-the-waiting-coat-hook",
@@ -1343,7 +2054,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-G-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-G-0002-lex-and-the-waiting-coat-hook.html"
     },
     {
       "slug": "brandons-muddy-boots",
@@ -1360,7 +2085,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-G-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-G-0003-brandon-s-muddy-boots.html"
     },
     {
       "slug": "spencers-grumpy-wake-up",
@@ -1479,7 +2218,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 1
+      "sortOrder": 1,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-HR-0001/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-HR-0001-aydin-and-albert-einstein-s-map.html"
     },
     {
       "slug": "emmitt-and-martin-luther-king-jrs-promise",
@@ -1496,7 +2249,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 2
+      "sortOrder": 2,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-HR-0002/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-HR-0002-emmitt-and-martin-luther-king-jr-s-promise.html"
     },
     {
       "slug": "aydin-and-davy-crocketts-map",
@@ -1513,7 +2280,21 @@
       "summary": "",
       "characters": [],
       "published": false,
-      "sortOrder": 3
+      "sortOrder": 3,
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-HR-0003/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicPagePath": "books/HH-HR-0003-aydin-and-davy-crockett-s-map.html"
     },
     {
       "slug": "austin-turtles-independence-day-quilt-square",
@@ -1633,6 +2414,1661 @@
       "characters": [],
       "published": false,
       "sortOrder": 7
+    },
+    {
+      "slug": "spencer-s-hanukkah-small-light-painted-stone",
+      "identity": {
+        "canonicalId": "HH-F-0033",
+        "legacyAliases": []
+      },
+      "title": "Spencer's Hanukkah Small Light Painted stone",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0033.jpg",
+      "description": "A painted flame on a stone, a question carried on the wind, and a place on the blanket: a gentle Hanukkah story poem about making room to listen.",
+      "summary": "A painted flame, a question in the wind, and a place on the blanket. In this illustrated Hanukkah story told in verse, Spencer Field Mouse carries a painted stone from the festival tents at Cobb Farm Orchard to a quiet willow reading circle. There, the Jewish tradition of a little oil lasting eight days gives Spencer a story he wants to share. When Brandon misses the words, Spencer discovers what can happen when he invites him to sit close and listens to what he wants to know. A gentle read-aloud and holiday gift for families who celebrate Hanukkah and families listening to the story for the first time.",
+      "themes": [
+        "Making room to listen",
+        "sharing a Hanukkah story",
+        "inclusion through a practical invitation"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0005",
+        "HH-CHR-0006",
+        "HH-CHR-0013",
+        "HH-CHR-0019"
+      ],
+      "sortOrder": 33,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0033 Spencer's Hanukkah Small Light Painted Stone/HH-F-0033  Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0033 Spencer's Hanukkah Small Light Painted Stone/HH-F-0033 Spencer's Hanukkah Small Light Painted Stone Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Aydin Caracara",
+          "Aleea Caracara",
+          "Brandon Rabbit",
+          "Haylee Prairie Dog"
+        ],
+        "readingSkills": "Retell the orchard route and the story within the story; connect the canvas snap to the invitation .",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0033/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0033-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "dfe371c063b023a90aadaa6435e84f28a411f44419dea0d37510dfee61630ad9",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-ASK-A-Question-for-the-Circle-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-ASK-A-Question-for-the-Circle-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "33f6b0802d5d807fa03890d47399a45fa3f58be885805e0ce79f4a31c5a1994e",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-COLOR-Beneath-the-Willow-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-COLOR-Beneath-the-Willow-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "d58f952ba39e6dc7712891283c78c89339eed9d8156e586517c49279d1ee3605",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-COLOR-Come-Sit-by-Me-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-COLOR-Come-Sit-by-Me-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "42e28d7f6bc7ed46e6eaf625212d29faa62564acc6b0090780495dad20e43202",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-COLOR-The-Stone-on-the-Bench-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-COLOR-The-Stone-on-the-Bench-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "60ce39dd9b687de64fb9d89a31c3caa25a74b7a2622cabc6ff4117a5b0a2ff6b",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-COMPARE-A-Place-Beside-Spencer-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-COMPARE-A-Place-Beside-Spencer-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "b1277fbfe38046c4667cbaed2ff06133f361582a5148813a7f951e1615ef1edd",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-KEY-Printable-Answer-Key-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-KEY-Printable-Answer-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "eb7d8d0230f31874abcba79082a6adda5b8441ab5010288307beeb92312f46f8",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-NOTICE-The-Tent-Still-Snapped-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-NOTICE-The-Tent-Still-Snapped-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "cb43c963cec2437333472a7e155f6d32973abc1eb495f6baf9ddbc87712a543b",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-SEQ-Bench-Paws-Blanket-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-SEQ-Bench-Paws-Blanket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4d87d7347605bf1573e3fb5204053c64cbe0d67ab8f14872e826e5bbdf5c23ae",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-SORT-Orchard-or-Retelling-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-SORT-Orchard-or-Retelling-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "0c16fcd4180bc4031b9483569473feaafbd710640f4fe62dbbc5bde30f92bb25",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-ACT-VERSE-Words-That-Make-Pictures-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-ACT-VERSE-Words-That-Make-Pictures-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "0882b5f789fd70e230e439e61e84c94157db94f902ac97bb1fdfe3f072be0ca4",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3a7eb06bfc354d54d2ac7f5a2414d2359548e15d2abbb9ec86911f09c31f8d10",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "a5eb1d95c754cbb39399d31cff80b7c843c4f0947dfbbca56ad3e900db1f90f4",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0033-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0033/HH-F-0033-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "a2f60b754dd1642a5e8dc69580eebe80c97e4a4bc9bdc5f66687c9802822513d",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0033-spencer-s-hanukkah-small-light-painted-stone.html"
+    },
+    {
+      "slug": "austin-turtle-s-hanukkah-patient-candle",
+      "identity": {
+        "canonicalId": "HH-F-0034",
+        "legacyAliases": []
+      },
+      "title": "Austin Turtle's Hanukkah Patient Candle",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0034.jpg",
+      "description": "On a mild winter walk, Austin Turtle asks Spencer Field Mouse about Hanukkah’s lights and discovers how much he can hear when he gives his friend time to answer.",
+      "summary": "Austin Turtle can picture a little lamp shining through the dark. What he can’t quite picture is how to ask his next question. On a mild North Texas winter morning, he and Spencer Field Mouse leave the reading room and follow a familiar path past bare garden rows and weathered barn boards. Spencer shares what he has read about Hanukkah. By the time they reach the willows near the Stone Footbridge, Austin has found the words he wants to say—and a reason not to hurry what comes next. Told in two-line stanzas and illustrated in watercolor and ink, this Hawkins Hollow Holiday Story Poem is a quiet seasonal read-aloud for families to share. It honors a living Jewish tradition while making room for a child’s honest questions.",
+      "themes": [
+        "Patient listening, courage to ask, and curiosity about Hanukkah"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0007"
+      ],
+      "sortOrder": 34,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0034 Austin Turtle’s Hanukkah Patient Candle/HH-F-0034 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0034 Austin Turtle’s Hanukkah Patient Candle/HH-F-0034 Austin Turtle’s Hanukkah Patient Candle Cover.png",
+        "ageRange": "4–8 years",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Austin Turtle"
+        ],
+        "readingSkills": "Retelling a sequence; tracking speakers across stanzas; noticing how light imagery connects scenes.",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0034/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0034-ACT-COLOR-Reading-Room-Light-V001-WORKING.png",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-ACT-COLOR-Reading-Room-Light-V001-WORKING.png",
+          "contentType": "image/png",
+          "sha256": "a52bc3b22545ca1a711a159428fd57e0248a5a215d2968d0ded854f4a5146174",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-ACT-COLOR-Under-the-Willows-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-ACT-COLOR-Under-the-Willows-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "2dd91f0ae3625c3114bd1f7e357efdef930d272a50acabdb55791ffdc5df99d4",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-ACT-COMPARE-A-Question-by-the-Barn-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-ACT-COMPARE-A-Question-by-the-Barn-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4db6a64a97cac3771686259b598a851ee09299224024bbb2d587505643518982",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-ACT-NOTICE-Light-Along-the-Way-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-ACT-NOTICE-Light-Along-the-Way-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "795d29270d31412b9ffb9ddb808891f30ff054705f698084c02368ecadfb03b8",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-ACT-NOTICE-Winter-Leaf-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-ACT-NOTICE-Winter-Leaf-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "949919d6cc7a9aa4bae61df99c65d4eeab3540d3657896d2b6b6acf56263cd79",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-ACT-SEQ-Four-Places-One-Walk-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-ACT-SEQ-Four-Places-One-Walk-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3e4d9aeabf37349e7a9750cdc768e2a70b554050759c30837869b2e9ddb26b33",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "c41a6c9128ccfa3a368d002925837a3e20ab8911ffe234048ef63bd137933f89",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4dc6ec869fca84d748fa0a4e6b9d93d18048d8ce0db9e4513213979604afbcf2",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-KEY-Caregiver-Activity-Key-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-KEY-Caregiver-Activity-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4b217577366874b4bf0118f9bb384462173c0924bf178b6031007eb8f0980f2f",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0034-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0034/HH-F-0034-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "c6b63543f1a5754281786fcc25543414d9162003a5aee9924b93300f8985f241",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0034-austin-turtle-s-hanukkah-patient-candle.html"
+    },
+    {
+      "slug": "baby-bentley-s-las-posadas-welcome-door-welcome-sign",
+      "identity": {
+        "canonicalId": "HH-F-0035",
+        "legacyAliases": []
+      },
+      "title": "Baby Bentley's Las Posadas Welcome Door Welcome sign",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0035.jpg",
+      "description": "On a breezy Las Posadas walk, Baby Bentley’s glance at a wooden sign gets Haylee wondering how to make someone feel welcome before they reach the door.",
+      "summary": "A patch of sunlight catches Baby Bentley’s eye, and Haylee Prairie Dog follows his gaze to a little wooden sign. When the December breeze turns the board in her paws, she wonders whether anyone coming up the path could see the word on it. She takes the sign along past the mailbox and through the clover, trying out different ways to hold it as she walks with Trinity and Bentley. On Firefly Hill, a sung question and answer recall Mary and Joseph’s search for a place to stay. By the time Haylee heads home, she knows where to put the sign and what to say at the open door. This illustrated story in verse is a warm read-aloud for families who share Las Posadas or are discovering the tradition together.",
+      "themes": [
+        "Hospitality, perspective-taking, and the remembrance at the heart of Las Posadas"
+      ],
+      "characters": [
+        "HH-CHR-0008",
+        "HH-CHR-0019",
+        "HH-CHR-0026"
+      ],
+      "sortOrder": 35,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0035 Baby Bentley's Las Posadas Welcome Door Welcome Sign/HH-F-0035  Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0035 Baby Bentley's Las Posadas Welcome Door Welcome Sign/HH-F-0035  Story Master - Baby Bentley's Las Posadas Welcome Door Welcome Sign Cover.png",
+        "ageRange": "4–8 years",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Bentley Crow",
+          "Haylee Prairie Dog",
+          "Trinity Egret"
+        ],
+        "readingSkills": "Retell the route, identify speakers in the sung exchange, and connect the opening and closing porch scenes.",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0035/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0035-ACT-COLOR-Bentley-Notices-the-Light-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-ACT-COLOR-Bentley-Notices-the-Light-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4d05998ac4c00d3fc01d79cb0625f84de469ea6c05de0f8769d5c1cd74dfdfe3",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-ACT-COLOR-Hold-On-Haylee-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-ACT-COLOR-Hold-On-Haylee-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "69a064b5dd1518791150597b04dc5e8e665953ddb31f1cbba16bcb1d75a09f4d",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-ACT-COMPARE-Near-the-Stone-Farther-Back-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-ACT-COMPARE-Near-the-Stone-Farther-Back-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3fa937516014671b43475a677de06621e58cf7c09060bebbc1788262f03b61e6",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e52178c86dc407c1c3f04bbf0ce51f93b28e0314b143600bb2f10df79bdb1f7e",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-ACT-SEQ-The-Signs-Three-Stops-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-ACT-SEQ-The-Signs-Three-Stops-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "f826b440adf2ac99f8574684f4693a40742a3a5d72197cd04cac625636e530b3",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-ACT-TALK-A-Question-and-an-Answer-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-ACT-TALK-A-Question-and-an-Answer-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "f450efe6ca2a0ae28ff5f28bda61570052f35a596612ad67fd202a57f556d997",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-ACT-TALK-Make-Room-at-the-Door-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-ACT-TALK-Make-Room-at-the-Door-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4f27b0768393e115d8360fd84ba7fee5f51c7d7c06c393f030914c992f95e39a",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "217f5df106f29e20d03317588d440afb2636c327b529abfacce79ecc78e40d4e",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "2c6b9299bd7aa7047a7b7fe5d9ca6d0d0fb4e6ede136d8ffb0a93d2abd2fb861",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0035-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0035/HH-F-0035-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "66853cda948d4af3201fbf87497de7c58d08c961edabca396834bf1e8e009863",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0035-baby-bentley-s-las-posadas-welcome-door-welcome-sign.html"
+    },
+    {
+      "slug": "aralynn-fox-s-las-posadas-room-for-travelers",
+      "identity": {
+        "canonicalId": "HH-F-0036",
+        "legacyAliases": []
+      },
+      "title": "Aralynn Fox's Las Posadas Room for Travelers",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0036.jpg",
+      "description": "When Aralynn Fox hears what Las Posadas remembers, she wonders how it would feel to ask for a place to rest. A walk with Spencer and a visit from their neighbor Zylar give her a chance to make someone feel welcome.",
+      "summary": "On a warm December afternoon, Mimi Hawkins tells Aralynn Fox about Las Posadas, a Christmas tradition that remembers Mary and Joseph’s search for a place to stay. Aralynn thinks she’d be too shy to knock. She’s still thinking about those travelers as she walks with Spencer Field Mouse past the garden and along Blackberry Lane to Old Stump School. When Zylar Squirrel comes up the lane, Aralynn is ready to wave him over. But before she tells him where to sit, she stops to listen. Told in two-line stanzas, this complete holiday picture-book story is made to share aloud with family in December.",
+      "themes": [
+        "Hospitality",
+        "listening before helping",
+        "making room on another person’s terms"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0010",
+        "HH-CHR-0023",
+        "HH-CHR-0027"
+      ],
+      "sortOrder": 36,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0036 Aralynn Fox's Las Posadas Room for Travelers/HH-F-0036 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0036 Aralynn Fox's Las Posadas Room for Travelers/HH-F-0036 Aralynn Fox's Las Posadas Room for Travelers Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Aralynn Fox",
+          "Mimi Hawkins",
+          "Zylar Squirrel"
+        ],
+        "readingSkills": "Retelling the route and events; linking dialogue and gesture; inferring feelings from actions and noticing recurring imagery .",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0036/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0036-ACT-COLOR-Porch-Moment-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-ACT-COLOR-Porch-Moment-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3b1624b9ea7adba91661a04cb4fb5ca6ab198c850e81da6d2060238702bdc40c",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-ACT-COLOR-Zylar-at-the-Clearing-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-ACT-COLOR-Zylar-at-the-Clearing-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "7b69957927bd40e9db72770369cb01cda18ed3435a131f525e9cd5a289ad3cf2",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-ACT-COMPARE-Room-Beside-the-Bench-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-ACT-COMPARE-Room-Beside-the-Bench-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "6baba64d5fbe2ae02422ffc82e26b329fb5d1e15f337a6dae78823593a281042",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "5608bac34e00d78744b94fbe9b6d4c262282300f49d22954d7f7b8f0c51d331b",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-ACT-SEQ-Pictures-From-the-Walk-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-ACT-SEQ-Pictures-From-the-Walk-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "20781ef6452ae0b89eb9c7bd92119484d07ef57cbba466e115d5c412d6df9d34",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-ACT-TALK-A-Pause-for-Zylar-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-ACT-TALK-A-Pause-for-Zylar-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "d2a63fa7e2ebf0c17d9102b3828d97c4dd78325d06338fb0daac80d5db3a0453",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-ACT-TALK-What-Did-You-Hear-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-ACT-TALK-What-Did-You-Hear-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "fefc4bf4aef4a3378c946ae38a1b510ba2e92ffe0d5937fddd605c77bdddb0f5",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "23ceb1d0418a98b815ca7475bf1a50b83b64c3500735d922e1ba2556bf742582",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "2575b1a6adf41755963a78361a33149dd4ed34367734f25649931a8b3bf19d0c",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0036-READ-SUPPORT-Reading-Support.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0036/HH-F-0036-READ-SUPPORT-Reading-Support.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e052d089128214ae6fd7bd90d1c98e6b943478de1435dffa4e2e30c72b53771f",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0036-aralynn-fox-s-las-posadas-room-for-travelers.html"
+    },
+    {
+      "slug": "austin-turtle-s-winter-solstice-longest-night-comfort-painted-stone",
+      "identity": {
+        "canonicalId": "HH-F-0037",
+        "legacyAliases": []
+      },
+      "title": "Austin Turtle's Winter Solstice Longest Night Comfort Painted stone",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0037.jpg",
+      "description": "On the longest night of the year, a stone with a painted amber window reminds Austin Turtle of home. When Brandon Rabbit doesn’t want to wait for dark alone, Austin offers to stay beside him. An illustrated Winter Solstice story poem for reading aloud.",
+      "summary": "On the Winter Solstice, Austin Turtle finds a stone with a little amber window painted on it. It reminds him of the light at home around suppertime. He carries it along the orchard path, across the creek bridge, and past the pasture fence as the afternoon fades. At the red barn gate, Brandon Rabbit wants to see the window light up, but he doesn’t want to wait alone. Told in two-line stanzas across 32 illustrated story pages, this Hawkins Hollow Holiday Story Poem follows two friends from silver mist into blue-gray dusk. It’s a quiet seasonal read-aloud about how much it can mean to have someone stay beside you.",
+      "themes": [
+        "Friendship, companionship on the longest night and comfort through presence"
+      ],
+      "characters": [
+        "HH-CHR-0005",
+        "HH-CHR-0006",
+        "HH-CHR-0007",
+        "HH-CHR-0013",
+        "HH-CHR-0019"
+      ],
+      "sortOrder": 37,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0037 Austin Turtle's Winter Solstice Longest Night Comfort Painted Stone/HH-F-0037 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0037 Austin Turtle's Winter Solstice Longest Night Comfort Painted Stone/HH-F-0037—Austin Turtle's Winter Solstice Longest Night Comfort Painted Stone Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Aydin Caracara",
+          "Aleea Caracara",
+          "Austin Turtle",
+          "Brandon Rabbit",
+          "Haylee Prairie Dog"
+        ],
+        "readingSkills": "Retell the route in order; infer feelings from Brandon’s ears, shadows and shoulders; compare the opening and closing stone images .",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0037/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0037-ACT-COLOR-A-Stone-by-the-Gatepost-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-COLOR-A-Stone-by-the-Gatepost-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "c1e7ea4f09cc60a2fca35559e953edf725d8458ae913716f73feb6d086e57726",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-ACT-COLOR-Aydin-Checks-the-Bridge-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-COLOR-Aydin-Checks-the-Bridge-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3489a7c6eeccb23cd27cc4e9f13e6076475b5468fd4219cc14a5cf9b06db09cc",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-ACT-COLOR-Haylee-Makes-Room-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-COLOR-Haylee-Makes-Room-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "538757cbfa4e73697c42e6bda35bc00c5888110f59a690927d96c7f50d8ac562",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-ACT-COLOR-Side-by-Side-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-COLOR-Side-by-Side-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "991347c9cb37d8a025ecad7b6e7a64d8f47c95e8544a74ba89aa1bbea40d87aa",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-ACT-COLOR-Window-by-the-Root-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-COLOR-Window-by-the-Root-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "31bb9a1084541ffde68cdded75f455aeb7552e802b571463f84c9e9693e276b2",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-ACT-COMPARE-Two-Little-Windows-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-COMPARE-Two-Little-Windows-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "66023883f9727c8552f029f5d516f0353182324df16e5cc9e8bb802bea8fcf84",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-ACT-SEQ-Four-Places-in-the-Poem-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-SEQ-Four-Places-in-the-Poem-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e2fef862e99e96ef3769cc50364cd1534e27db124dde6fe1503c1aa4460804d4",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-ACT-TALK-Waiting-Together-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-ACT-TALK-Waiting-Together-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "0b36918b7f84c27b83131e0c82400504618a414254375fa50686d4d235d9b14d",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-CARE-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-CARE-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4ee200f17db90a74cd2b64866530a8d40eca8ecf6f120191f7c2643cfe25fc07",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "bced01cfcdbcf6398236652a489bc20edc1a87bdf0bd85abd00db12f8c57ad5f",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "2c2819c8a356624a8ab792e3489bf940f6985a94ca4d7f11dd5f87343dee5bfa",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0037-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0037/HH-F-0037-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "37a50b59efc061e3bfa54983833ea4fe33650bedb1f63c5e8487496ebf1e1256",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0037-austin-turtle-s-winter-solstice-longest-night-comfort-painted-stone.html"
+    },
+    {
+      "slug": "aleea-s-winter-solstice-returning-light",
+      "identity": {
+        "canonicalId": "HH-F-0038",
+        "legacyAliases": []
+      },
+      "title": "Aleea's Winter Solstice Returning Light",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0038.jpg",
+      "description": "On the winter solstice, Aleea Caracara and Spencer Field Mouse walk to Hollow Hilltop to watch the last of the daylight. When Spencer tells her why the dark feels different to him, Aleea pauses long enough to hear him out. An illustrated story poem for reading aloud on a winter evening.",
+      "summary": "What should two friends look for on the longest night? Aleea Caracara and Spencer Field Mouse set out from Old Stump School, past mist-beaded blackberry canes, over a stone footbridge, and beside a pond that holds a little sky. Aleea loves the hush before dark but wishes the light would stay. For Spencer, it’s the sound of branches scratching the roof that makes a long night feel longer. Aleea nearly tells him not to mind. Instead, she lets him finish. By the time they reach Hollow Hilltop, there’s only a thread of light in the west. Should they keep talking or just watch the sky? Told in 32 two-line stanzas with watercolor-and-ink illustrations, this Hawkins Hollow Holiday Story Poem is a quiet winter read-aloud about listening before offering an answer.",
+      "themes": [
+        "Listening before answering",
+        "different experiences of the same night",
+        "friendship that respects choice"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0006"
+      ],
+      "sortOrder": 38,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0038 Aleea's Winter Solstice Returning Light/HH-F-0038  Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0038 Aleea's Winter Solstice Returning Light/HH-F-0038 Aleea's Winter Solstice Returning Light Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Aleea Caracara"
+        ],
+        "readingSkills": "Sequence the route, infer intention from dialogue and gesture, and compare the two friends’ perspectives .",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0038/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0038-ACT-COLOR-Down-the-Hill-in-Twilight-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-COLOR-Down-the-Hill-in-Twilight-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "0ed2a49837da1674362a2e6cd33e7d4c5739b80d5512da7310d8e1359f627086",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-ACT-COLOR-Drop-Meets-a-Leaf-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-COLOR-Drop-Meets-a-Leaf-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "03d02cdf058c4f9b75c3df6fde469e3a52960254c41a2cd0762f533f51982798",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-ACT-COLOR-Drop-on-the-Grass-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-COLOR-Drop-on-the-Grass-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "50fd6cae8b51863debbce68c0fc1fe9b37ebbb58ec43358cad29b09c2b3b0534",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-ACT-COLOR-Pause-at-the-Stone-Bridge-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-COLOR-Pause-at-the-Stone-Bridge-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "2e81592d4eb41376fc2b17452645b4c2a1e76995879b245331c3e139c4e96799",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-ACT-COLOR-Room-to-See-the-Sky-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-COLOR-Room-to-See-the-Sky-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "7d34e2f839cc33f3177cc5d2450f61704ab9f2d912db0ffbe65e39dc7de52dd5",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-ACT-COMPARE-Ripple-in-the-Skys-Reflection-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-COMPARE-Ripple-in-the-Skys-Reflection-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "bca27edeee42d08858df8580a4fb05193f696d430a328c848be93098a7c8dc6e",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-ACT-SEQ-Five-Places-in-the-Poem-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-SEQ-Five-Places-in-the-Poem-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "d431b59ace9a0cc0b071989f6e199d7fd51c2c4918ff8f493e7cc8253592aa46",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-ACT-TALK-Time-to-Listen-Room-to-Choose-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-ACT-TALK-Time-to-Listen-Room-to-Choose-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "ed005ec06905e981085efa08a621072a47c8dc0dec5340ef4110b0c953004430",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-CARE-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-CARE-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "c364ffed82099aa38573004edffbaaba130a611ae4a3a50f7f1c9cc2a0003c78",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "9f7040054e1f0e252420f04972eeb38e14ffaa4430eefd5ce1c8e311c9f8d5d5",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "c9e556df351e73c0539e4514b2e02c402975c4c35ddb8d8cb782cda7828e0907",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0038-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0038/HH-F-0038-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "dba5c95d91d783035fc458860e5dc92a02a4c7fe3ccd91ff24cc200bbcdb75ab",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0038-aleea-s-winter-solstice-returning-light.html"
+    },
+    {
+      "slug": "a-gift-on-the-wrong-day",
+      "identity": {
+        "canonicalId": "HH-F-0039",
+        "legacyAliases": []
+      },
+      "title": "A Gift on the Wrong Day",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0039.jpg",
+      "description": "In this illustrated Christmas story in verse, Kaydence Chipmunk plans a big surprise for Brandon Rabbit, who asks to open his handmade gift the next evening with no one watching.",
+      "summary": "Kaydence Chipmunk has sewn a sky-blue bookmark for Brandon Rabbit, and she knows just how she wants to give it to him: at the Reading Stump, with friends ready to clap. But when she finds Brandon by the pond on Christmas evening, he asks for something different. Could they meet at the stump tomorrow, when the sky turns pink, just the two of them?",
+      "themes": [
+        "Giving on the recipient’s terms",
+        "listening",
+        "friendship"
+      ],
+      "characters": [
+        "HH-CHR-0003",
+        "HH-CHR-0004",
+        "HH-CHR-0005",
+        "HH-CHR-0006",
+        "HH-CHR-0013",
+        "HH-CHR-0019"
+      ],
+      "sortOrder": 39,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0039 A Gift on the Wrong Day/HH-F-0039 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0039 A Gift on the Wrong Day/HH-F-0039 A Gift on the Wrong Day Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Asher Chipmunk",
+          "Kaydence Chipmunk",
+          "Aydin Caracara",
+          "Aleea Caracara",
+          "Brandon Rabbit",
+          "Haylee Prairie Dog"
+        ],
+        "readingSkills": "Retelling the two-day sequence; using dialogue and actions to infer feelings; noticing recurring images .",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0039/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0039-ACT-COLOR-A-Little-Blue-at-Dusk-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0039/HH-F-0039-ACT-COLOR-A-Little-Blue-at-Dusk-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "48599da6d682c54387d08be14420e07ff1f396523aad22823f7f9d3c1beac44d",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0039-ACT-COLOR-A-View-of-the-Book-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0039/HH-F-0039-ACT-COLOR-A-View-of-the-Book-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "de089fc4361f1e2f2129a4d1958c16f1fafbb625829dee36724dee45cb7eaa68",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0039-ACT-COLOR-Gift-Beneath-the-Oak-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0039/HH-F-0039-ACT-COLOR-Gift-Beneath-the-Oak-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "6ee3a3f2d92f10d04a32412a846d2e7d78e74641a166e05b2e1e3962d30f4b89",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0039-ACT-MATCH-Wrapped-Open-Tucked-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0039/HH-F-0039-ACT-MATCH-Wrapped-Open-Tucked-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "41457e48f3d210d7d1456c98759fc81a69517a7c23a48d883156398e6f582b26",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0039-ACT-NOTICE-The-Bend-in-the-Bookmark-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0039/HH-F-0039-ACT-NOTICE-The-Bend-in-the-Bookmark-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "0f3f037cc3bdc043ab536bc367f1fe1f2a4188a38e5828bc185eb843f37d2db4",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0039-ACT-TALK-Give-Him-Time-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0039/HH-F-0039-ACT-TALK-Give-Him-Time-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "8c0798d642e59720f35903db2247f6590dc257ca9d20e86899a5041b07f1a08c",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0039-a-gift-on-the-wrong-day.html"
+    },
+    {
+      "slug": "the-second-slice-of-quiet",
+      "identity": {
+        "canonicalId": "HH-F-0040",
+        "legacyAliases": []
+      },
+      "title": "The Second Slice of Quiet",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0040.jpg",
+      "description": "An illustrated Christmas story in verse about a field mouse who brings two slices of spice cake and learns to slow down and listen to his guest.",
+      "summary": "Spencer Field Mouse has two slices of spice cake and a whole string of games planned for Lillian Squirrel’s Christmas visit. But the clapping keeps drowning out what Lillian wants to say. By the creek bridge, things get quiet enough for her to show him the cedar sprig she brought. Then Zylar calls Spencer for his turn. Will Spencer join the next round or stay to hear the story behind Lillian’s sprig? Told in two-line stanzas across 32 illustrated story pages, The Second Slice of Quiet is a complete Christmas story in verse from Hawkins Hollow Holiday Story Poems. It’s a family read-aloud for a quiet December evening, about sharing a treat and giving a friend time to talk.",
+      "themes": [
+        "Attentive hospitality",
+        "listening",
+        "giving a guest time and choice"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0008",
+        "HH-CHR-0015",
+        "HH-CHR-0022",
+        "HH-CHR-0023",
+        "HH-CHR-0027"
+      ],
+      "sortOrder": 40,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0040 The Second Slice of Quiet/HH-F-0040 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0031-0040/HH-F-0040 The Second Slice of Quiet/HH-F-0040 The Second Slice of Quiet Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Bentley Crow",
+          "Emmitt Armadillo",
+          "Lillian Squirrel",
+          "Mimi Hawkins",
+          "Zylar Squirrel"
+        ],
+        "readingSkills": "Retell the four-stop route; follow cause and effect; infer feelings from gesture; hear the rhythm of two-line stanzas.",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0040/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "HH-F-0040-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "cd9ce2f23deeea7344edc844d06f52e358018850f0edd5d0664b56e4a42dfa77",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-ACT-COLOR-Creek-Leaf-V002-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACT-COLOR-Creek-Leaf-V002-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "a732c9ec863f96a083f987f4392d5f0fc5440a610cfcbff7cfebd7411006f375",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-ACT-COLOR-Quiet-at-the-Barn-Gate-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACT-COLOR-Quiet-at-the-Barn-Gate-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "305c8bfaff06d239d36df88fe3f8211174058b34b8aeec063f92e66d495f5e17",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "bda0714746b35387e1d1034b7d3d2cf22e0b6f90be78bf329598035b64c8e539",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-ACT-MATCH-What-Did-They-Bring-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACT-MATCH-What-Did-They-Bring-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "8d3514b02bb5cf38bf9e28f253e3480f831275c0852abfe368f35d6735759e54",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-ACT-NOTICE-Clap-or-Creek-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACT-NOTICE-Clap-or-Creek-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4fe20c4b4c219cdb0a3f2f3ac8624ea828258ef4c7bd36cbd31a5955675a4d20",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-ACT-SEQ-First-Pick-Second-Slice-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACT-SEQ-First-Pick-Second-Slice-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "b9c93aa6e02ad009de265149418dca999310213ae08de5c7f782de60eaf8929a",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-ACT-TALK-Room-on-the-Bench-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-ACT-TALK-Room-on-the-Bench-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "40eaadd3dde435722dc305fd844ae3858a35f2781ccd69c7629fd1e8b219b3f7",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "64761371584af9f8eb104df631f83cd7fdb69c6c5b71731fd7b9d69e886a1b77",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3ef1213afc26d1a9f0341807240fa35ee6d24d6ac38051d8225b72bd2fa872ac",
+          "permanentlyFree": true
+        },
+        {
+          "title": "HH-F-0040-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0040/HH-F-0040-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3a169c74ddabd1999e75a0a963ad50e4721407559e6d553abb3530a1f263a808",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0040-the-second-slice-of-quiet.html"
+    },
+    {
+      "slug": "the-unity-we-had-to-practice",
+      "identity": {
+        "canonicalId": "HH-F-0041",
+        "legacyAliases": []
+      },
+      "title": "The Unity We Had to Practice",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0041.jpg",
+      "description": "In this illustrated Kwanzaa story in verse, Aleea wants her friends to agree on one activity. A harvest story, a squash in a reed basket, and a hand-tapped rhythm help her discover how two ideas can belong in one celebration.",
+      "summary": "On Kwanzaa’s day of creativity, Aleea Caracara wants everyone to choose one activity. She and Haylee have a harvest story to tell, but Aydin and Brandon have a rhythm they’ve practiced. When the breeze sweeps their taps away on Barn Lane, the friends head for the shelter of Willow Circle. There, Aleea listens for a way to make room for both ideas.",
+      "themes": [
+        "Umoja (Unity) through distinct contributions",
+        "Kuumba (Creativity) through a new way to combine them"
+      ],
+      "characters": [
+        "HH-CHR-0005",
+        "HH-CHR-0006",
+        "HH-CHR-0013",
+        "HH-CHR-0019"
+      ],
+      "sortOrder": 41,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0041 The Unity We Had to Practice/HH-F-0041 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0041 The Unity We Had to Practice/HH-F-0041 The Unity We Had to Practice Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Aydin Caracara",
+          "Aleea Caracara",
+          "Brandon Rabbit",
+          "Haylee Prairie Dog"
+        ],
+        "readingSkills": "Retell the four-stop route; distinguish the present gathering from the remembered fall harvest; identify how the solution changes.",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0041/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "251e4ab835f08821069a43eaf499bb05892d89aa1667465db44369c168501644",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Squash for the Basket",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ACT-COLOR-A-Squash-for-the-Basket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "1ecc526731b9d2d998ef1748b3a9bc7e5830e2acf2d848ced4c801b21879a676",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Winter Sun on the Basket",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ACT-COLOR-Winter-Sun-on-the-Basket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3ac409aa424c1002ab347910b9906dbbc4de493e9b6c9cc0e1b57d86ec37893f",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Wind and Willow Shelter",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ACT-COMPARE-Wind-and-Willow-Shelter-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "496c54508b27d8e72b7b1cf2dcaed6854bb4bd9574e943a33d8f0ce7e6f83025",
+          "permanentlyFree": true
+        },
+        {
+          "title": "One Tap Two Back",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ACT-RHYTHM-One-Tap-Two-Back-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4e4ae82c0db2bdc785091ba24d239b51e6d4bd7a219e0f6b0034ec3b6bd3cc66",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Follow the Basket",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ACT-SEQ-Follow-the-Basket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e4cbf2f74cdf92b8f9eeea392971b2835a710c4deb8c2cebe404dfcef75302d9",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Two Ideas to Share",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ACT-TALK-Two-Ideas-to-Share-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "b109db03eb81bd885fda57be7cf7a9bb6f1763fe406326e9af13ab22272c0c9c",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-ADULT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "11e0c8e42f380d1082989b4e998d76db9390634ae9eab65766be0f5d68f5ac8c",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "540e08b3f3477701a3433d29f19f27b53903198058012c0e0bfacc52f7f00ac8",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "0c4108066ddebb2475a3e0094c151faf1ec36de4d1469d2db27cc89e0202cb2a",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/HH-F-0041-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "464c8faab49cd860bd00df56968545efbf4e41b61cdde510a26076e61ba1966a",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Unity We Had to Practice — Theme song (alternate)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/theme-alternate.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "49ac28a099bf40aa510246ea2602f10f47aebdc42a49177bab564c20dc245a83",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Unity We Had to Practice — Theme song (primary)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0041/theme-primary.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "ee79318c11c16b19b8ed38c547a38e122eaa3ce6efcd480fdd7af9e1dbd74164",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0041-the-unity-we-had-to-practice.html"
+    },
+    {
+      "slug": "a-stage-made-from-what-we-had",
+      "identity": {
+        "canonicalId": "HH-F-0042",
+        "legacyAliases": []
+      },
+      "title": "A Stage Made From What We Had",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0042.jpg",
+      "description": "When his plans for a Kwanzaa stage fall through, Callen Crow and Spencer Field Mouse turn a borrowed cloth, mat, and bench into a place to share family stories. An illustrated read-aloud poem about creativity and thanking the neighbors who helped.",
+      "summary": "Callen Crow has pictured the opening of the Kwanzaa creativity program right down to the sweep of the curtain. But he can’t get the boards or curtain cloth in time. With Spencer Field Mouse beside him, Callen takes stock of what the neighbors have lent: Lillian’s red cloth, Zylar’s woven mat, and Emmitt’s low wooden bench. When the wind carries off Spencer’s first words, Callen spots a sheltered place at the foot of Firefly Hill. Now he knows how he wants to open the program: by thanking the helpers by name.",
+      "themes": [
+        "Kuumba (Creativity)",
+        "making with what is available",
+        "gratitude expressed by name"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0014",
+        "HH-CHR-0015",
+        "HH-CHR-0022",
+        "HH-CHR-0027"
+      ],
+      "sortOrder": 42,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0042 A Stage Made From What We Had/HH-F-0042 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0042 A Stage Made From What We Had/HH-F-0042 A Stage Made From What We Had Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Callen Crow",
+          "Emmitt Armadillo",
+          "Lillian Squirrel",
+          "Zylar Squirrel"
+        ],
+        "readingSkills": "Follow the four-stop route, sequence the two trials, and compare Spencer’s rehearsal line with its return at the performance .",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0042/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACCESS-Accessibility-Notes-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "47379b1667450aa356536e3bffb6e7c3cfe7d95d9fa817e9435257ce718ff9e8",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Story at Dusk",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-COLOR-A-Story-at-Dusk-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "4f09889d665ee77c6435ea1426efee1d3d332385a5b21ac6399100abbfc266a6",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Callen Makes Room",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-COLOR-Callen-Makes-Room-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "3370e8a0ab72f58c6755aedcae88e70b7713766d49b2bbb08cde3fbea9912f01",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Callen Tries His Opening",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-COLOR-Callen-Tries-His-Opening-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "38f9f0976d5aaf8572a0210fe8bc9a538263a69c770c846210845656e665b9cf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Lillian Lends the Cloth",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-COLOR-Lillian-Lends-the-Cloth-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e3a27370859920fd8b97f30e039e46cb871f6f685218c28563303e17dd7c5111",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Wind Catches the Cloth",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-COLOR-The-Wind-Catches-the-Cloth-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "a38f5af3e7768ae8faf8765f22622a5733c2f98e75cea9aabf860e5e2a79f6af",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Three Things Make a Stage",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-COLOR-Three-Things-Make-a-Stage-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "b13688342560301c9a37c16e3ea905c2ea7d580959330f9d6276c2a272b385ed",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Where Could Callen Hear",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-COMPARE-Where-Could-Callen-Hear-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "cb1fda68d9dd8aa82bed99b446c173c3a8ab6cc6a577fd4cabc8cd70576d2adb",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Who Lent What",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-MATCH-Who-Lent-What-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "ff6758495540b5883504412a9cfb7b146d71f42f23f44b119a81a08107efdbd7",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Tell the Stage Story",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-ACT-SEQ-Tell-the-Stage-Story-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "31a60138a7e397cfad63161b40331467a26909fe93544e20a42a4f93dd1cff6c",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-CARE-KEY-Caregiver-Key-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "608dd976bac554f9716b495ff160bb33ca9f7e18b97504a33be2193cc0a38fb8",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-EDU-NOTES-Educator-and-Librarian-Notes-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e21f9405971cb5063527dd1bf49cdb9377cd2b1b6cede05236492db91ba0de72",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-FAM-GUIDE-Family-Guide-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "5b2e257db6d707a2ff7600f3b2e089bc2fca9ffd50a230f2415f0aa9725e4626",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/HH-F-0042-READ-SUPPORT-Reading-Support-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "sha256": "b7a5fb0de5c23f9a67c591d68f648c62c6c03a7fa8a4410d6c3b3cd2b53c4c53",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Stage Made From What We Had — Theme song (alternate)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/theme-alternate.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "e11d216551408bf515ff2b3833fccd503984bac26d1691e082fd33f0ed52b18c",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Stage Made From What We Had — Theme song (primary)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0042/theme-primary.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "c37908ea30e95778eab57e7826751caa177918a57f5249b9f36c41bd4c0ea819",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0042-a-stage-made-from-what-we-had.html"
+    },
+    {
+      "slug": "one-morning-not-the-whole-year",
+      "identity": {
+        "canonicalId": "HH-F-0043",
+        "legacyAliases": []
+      },
+      "title": "One Morning, Not the Whole Year",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0043.jpg",
+      "description": "On New Year’s Day, Asher Chipmunk has five plans before breakfast. When the morning starts to feel too full, he chooses two quiet minutes to watch the sunlight in this illustrated read-aloud story poem.",
+      "summary": "Asher Chipmunk wants to fit five good things into the first morning of the year. He listens to the oak leaves and watches sunlight scatter across the pond, but it’s hard to enjoy the sparkle when he’s already thinking about what’s next. With his friends giving him time to choose, Asher keeps just one square of his five-panel cloth showing: pond blue. A patch of sun on the Reading Stump gives him one small thing to enjoy at his own pace. One Morning, Not the Whole Year tells one complete story in verse across thirty-two illustrated pages. Set on a breezy New Year’s Day in the North Texas countryside, it’s a read-aloud for children and grown-ups to share when a fresh start feels like it has to be big.",
+      "themes": [
+        "Choosing one small New Year’s plan",
+        "slowing down enough to enjoy it"
+      ],
+      "characters": [
+        "HH-CHR-0003",
+        "HH-CHR-0005",
+        "HH-CHR-0006",
+        "HH-CHR-0013",
+        "HH-CHR-0019"
+      ],
+      "sortOrder": 43,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0043 One Morning, Not the Whole Year/HH-F-0043 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0043 One Morning, Not the Whole Year/HH-F-0043 One Morning, Not the Whole Year Cover.png",
+        "ageRange": "4–8 years",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Asher Chipmunk",
+          "Aydin Caracara",
+          "Aleea Caracara",
+          "Brandon Rabbit",
+          "Haylee Prairie Dog"
+        ],
+        "readingSkills": "Sequence the route and the change from five plans to one; infer feelings and choices from action and dialogue.",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0043/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "f861ce6ef1b603119bad0d0abe359643c580f5ebb26852753f11aaaad1836781",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Asher at the Stump",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-COLOR-Asher-at-the-Stump-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "9859ad2b90afc353fdc760488828b6be26455f217f869706ad81a24e8285d056",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Oak Listening",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-COLOR-Oak-Listening-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "bf9c4fc88fe43a52b67b4356667a984e206de6328d4f885df1c7449e0acc6700",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Pond Light",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-COLOR-Pond-Light-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "b3e727520d071aa8fbb80bc7419bf4cd0774a74ba2c6295dd1ffe8740ac4d2fb",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Sun on the Empty Stump",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-COLOR-Sun-on-the-Empty-Stump-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "6395307f3b31c6bc01b8749c2218b5ebac23a80cbb039848ec2227f03241dd99",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Five Squares One Showing",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-COMPARE-Five-Squares-One-Showing-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "994ed7ead5863013fea994be7c56a83f0899fa28f2cb2688a755e934c84138dd",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Two Places for Light",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-COMPARE-Two-Places-for-Light-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "53b3b6282b936588b85072afa74a7d416261ecdc3adb1f53963fa9ca16b401fa",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "a0c1788d242b6d34d063e01bb003b1b058cd56cf5b924925a87fc91b4bdf6770",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Pause with Haylee",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-NOTICE-A-Pause-with-Haylee-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e09d5ac0215eb6028d601446612f85d14b0ed811bad38f02ae7d918dddfb9bcc",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Sand Before and After",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-ACT-SEQUENCE-Sand-Before-and-After-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "a43819630524cdc464015f86c071d1f23f6c4782350983fc3a5621a4ea171067",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "f7b0741aeef9dd3c15320b4f8ae736fcb8ff25f27bbfb80ed85f4f8926cd73a3",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "313c11a94bdb5ac11d268fdc5025e219cafff3758311ba7d2840ca9fb967eb4d",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/HH-F-0043-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "cebc2f71c05e638e18efc688ef095c0e8da3671b81a649ead51a46776ce2cefe",
+          "permanentlyFree": true
+        },
+        {
+          "title": "One Morning, Not the Whole Year — Theme song (alternate)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/theme-alternate.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "3de6a22210acfaaf4ceaca7be0216aa6b62c2e539ec37ea0e748398b9b48c698",
+          "permanentlyFree": true
+        },
+        {
+          "title": "One Morning, Not the Whole Year — Theme song (primary)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0043/theme-primary.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "ac1f27f935e9477fbb2c3f42ac31e92907bbfcbc5e038b6edcc7c172e1f7f7ab",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0043-one-morning-not-the-whole-year.html"
+    },
+    {
+      "slug": "the-goal-i-didn-t-pick",
+      "identity": {
+        "canonicalId": "HH-F-0044",
+        "legacyAliases": []
+      },
+      "title": "The Goal I Didn't Pick",
+      "seriesSlug": "holiday-story-poems",
+      "coverImage": "/assets/covers/released-library/HH-F-0044.jpg",
+      "description": "On New Year’s Day, Callen Crow tries a mighty call at each stop on a walk with his friend Spencer. A rushing creek and a fluttering yellow ribbon help him find a goal of his own in this illustrated story poem.",
+      "summary": "Spencer Field Mouse has a big idea for their New Year’s Day walk: at every stop, Callen Crow will send out one mighty call. It sounds like fun until the rushing creek swallows a word. As the yellow ribbon in his wing-hand lifts and falls, Callen wonders what might happen if he waits for the wind to quiet down. From the orchard path to the red barn gate, this illustrated story poem follows two friends as a big challenge gives way to a small first step. Its gentle verse is made for reading aloud together and talking about what makes a New Year’s goal feel like your own.",
+      "themes": [
+        "Choosing a goal of your own",
+        "listening",
+        "small, meaningful first steps"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0014"
+      ],
+      "sortOrder": 44,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0044 The Goal I Didn't Pick/HH-F-0044 Story Master.docx",
+        "frontCover": "Books/HH-F Holiday Story Poems/HH-F-0041-0050/HH-F-0044 The Goal I Didn't Pick/HH-F-0044—The Goal I Didn't Pick Cover.png",
+        "ageRange": "4–8",
+        "gradeRange": "Preschool–Grade 3",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Callen Crow"
+        ],
+        "readingSkills": "Retelling the four stops; comparing the calls and replies; explaining how Callen’s choice changes.",
+        "accessibility": ""
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-F-0044/index.html",
+          "evidence": {
+            "releaseSha256": "21869be88d2fc550659be136f4e0045d658b8c55141fb089ea88d7708917fe14",
+            "artifactSha256": "85b76ec5d44b8d88333abbddcef7e76c5b8ac4df64f7addd0d02182dc228e155",
+            "backendCommit": "702090c4f252626435e67a7cd2b0d46bdc60619c",
+            "cloudflareVersionId": "4cdd182b-3232-4ecf-8b47-66d7a1469b8f",
+            "manifestSha256": "3c0e2eb12392302c6c0159547f087db0b80d0e3be206c58dee5d02b2ebec7da0"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "9dbe085ce6ceeca3ff06a0a8d06b7ba899c8cb893a15777638553ae1d49f2b89",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Across the Creek Bridge",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-COLOR-Across-the-Creek-Bridge-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "daba9c5115b37786a763a083ff76731bd31adbc7705d22fb920d0add40efa2a0",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Ribbon on the Orchard Path",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-COLOR-Ribbon-on-the-Orchard-Path-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "a17666f638c930ab656e85dad7ad2813271aaa72084a2d7f73682683ecba7fb6",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Two Shadows at the Gate",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-COLOR-Two-Shadows-at-the-Gate-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "34e850b270a3aaf62c5bf16a6745a03c0f8a531fd806f5c7a25d82f29b69a5c0",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Wind at the Pasture Fence",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-COLOR-Wind-at-the-Pasture-Fence-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "1be3da58b45c78a1f932d06df259bab4a56d695ce88c17042e32cea9406b8101",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Ribbon Up Ribbon Down",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-COMPARE-Ribbon-Up-Ribbon-Down-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "638845d49311980715c4d407bc28fb6aae59f3dd85f5f6ffc8aed8229c574b25",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "816c18ecb41193f377d908d51a2d80793bcf331fdbcfae6c1b28b98f316ab2d4",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Word Comes Back",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-NOTICE-A-Word-Comes-Back-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "95f646051e69a44920f4ee7f7ddb8da1911f7dc66b33b65e2ec0dcc82bdc1bc6",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Four Stops with Callen",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-ACT-RETELL-Four-Stops-with-Callen-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "45d6093c748d1f5d4998704b275df2e0a310af6b6925ee409d45baeb18d49e6f",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "2a7b9cb921bb0c95f49d37f95987d26e3fb10105f9f88256dcbe195e2b1c8a84",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "9ed568781e870be7734051f5b285670c310b726a04a048dfd76206b5f3561f59",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/HH-F-0044-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "sha256": "e32679f966e9c5549241ee9842a8d8d5cba629b780d73492387110ea99092386",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Goal I Didn't Pick — Theme song (alternate)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/theme-alternate.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "84bebe6a9e793608741783f05d36563a25c0a2d93a9ba4c11bba107362e8e006",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Goal I Didn't Pick — Theme song (primary)",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-F-0044/theme-primary.mp3",
+          "contentType": "audio/mpeg",
+          "sha256": "765fec2264ff0c2ae2c654b7a3503290ea3d43fe1e854e3cd8632592899be93f",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-F-0044-the-goal-i-didn-t-pick.html"
     }
   ]
 }

@@ -122,7 +122,7 @@ test('search-enabled routes have direct, shared, or navigational discovery', () 
 
   assert.equal(continuationGaps.length, 0, 'eligible continuation content must have its own search entry');
   assert.equal(profileGaps.length, 0, 'character profiles are directly searchable');
-  assert.equal(bookCharacterGaps.length, 69, 'book character lists share the searchable canonical Book result');
+  assert.equal(bookCharacterGaps.length, 81, 'book character lists share the searchable canonical Book result');
   assert.ok(bookCharacterGaps.every((surface) => searchRecords.some((record) => (
     record.type === 'book'
       && record.href === surface.route.replace(/-characters\.html$/, '.html')

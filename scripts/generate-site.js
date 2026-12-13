@@ -1,4 +1,6 @@
 const { renderThemeLibrary } = require('./theme-song-library');
+const { reconcileCatalog } = require('./public-book-catalog');
+const { renderAvailability, renderFilters, verifiedLink } = require('./book-availability');
 const { renderThemeSection, validateDestinations } = require('./page-themes');
 const { renderCommunityContent, renderCommunityTheme } = require('./community-page');
 const { renderDiscoveryHub, renderCompleteBookshelf, renderKeepExploring } = require('./visitor-discovery');
@@ -367,6 +369,7 @@ function toBookPageSlug(book) {
 }
 
 function getBookPageHref(book) {
+  if (book.publicPagePath) return book.publicPagePath;
   return `books/${toBookPageSlug(book)}.html`;
 }
 
@@ -425,16 +428,16 @@ function createBookPagePresentationModel(book, bookModel, storyMasterRecord, cha
   const canonicalId = getCanonicalBookId(book);
   const curatedDescription = String(bookModel && bookModel.description || '').trim();
   const websiteDescription = storyMasterRecord && storyMasterRecord.fields && storyMasterRecord.fields.websiteDescription;
-  const readingAge = storyMasterRecord && storyMasterRecord.fields && storyMasterRecord.fields.readingAge;
+  const readingAge = storyMasterRecord && storyMasterRecord.fields && (storyMasterRecord.fields.readingAge || storyMasterRecord.fields.ageRange);
   const storyMasterThemes = storyMasterRecord && storyMasterRecord.fields && storyMasterRecord.fields.themes;
   const curatedThemes = Array.isArray(bookModel && bookModel.themes) ? bookModel.themes.filter(Boolean) : [];
   const canUseStoryMasterWebsiteDescription = websiteDescription
     && String(websiteDescription.value || '').trim();
-  const canUseStoryMasterThemes = storyMasterThemes && Array.isArray(storyMasterThemes.value) && storyMasterThemes.value.length > 0;
+  const canUseStoryMasterThemes = !bookModel?.sourceMetadata && storyMasterThemes && Array.isArray(storyMasterThemes.value) && storyMasterThemes.value.length > 0;
   const resolvedParticipants = [];
   const unresolvedParticipants = [];
   const seenCharacterIds = new Set();
-  for (const fieldName of ['mainCharacters', 'featuredCharacters', 'characterDependencies']) {
+  for (const fieldName of bookModel?.sourceMetadata ? [] : ['mainCharacters', 'featuredCharacters', 'characterDependencies']) {
     const field = storyMasterRecord && storyMasterRecord.fields && storyMasterRecord.fields[fieldName];
     for (const resolution of (field && field.resolutions) || []) {
       const provenance = { sourceDocument: field.sourceDocument, sourceSection: field.sourceSection, sourceLabel: field.sourceLabel, extractionMethod: field.extractionMethod, sourceField: fieldName };
@@ -445,6 +448,16 @@ function createBookPagePresentationModel(book, bookModel, storyMasterRecord, cha
       } else if (!character) {
         unresolvedParticipants.push({ rawValue: resolution.rawValue, resolutionStatus: resolution.resolutionStatus, provenance });
       }
+    }
+  }
+  // Completed release imports retain their explicitly resolved cast in the
+  // canonical catalog; a clean runner need not hold the production Word file.
+  if (bookModel?.sourceMetadata && (bookModel.publicAvailability?.print || bookModel.publicAvailability?.subscription)) {
+    for (const id of bookModel.characters || []) {
+      const canonicalId = String(id).toUpperCase(), character = characterByCanonicalId.get(canonicalId);
+      const provenance = {sourceDocument:bookModel.sourceMetadata.storyMaster,sourceSection:'Verified release catalog',sourceLabel:'Imported canonical cast',extractionMethod:'verified-release-import',sourceField:'catalog.characters'};
+      if (character && !seenCharacterIds.has(canonicalId)) {seenCharacterIds.add(canonicalId);resolvedParticipants.push({canonicalId,character,provenance});}
+      else if (!character) unresolvedParticipants.push({rawValue:id,resolutionStatus:'unknown-canonical-character',provenance});
     }
   }
   const resources = getCompanionResourcesForBook(book, companionResourceRegistry);
@@ -953,7 +966,9 @@ function resolveCharacterExperienceAsset(character, charactersData, booksData, e
       const entryId = String(entry.identity && entry.identity.canonicalId || '').toUpperCase();
       if (!entryId) return false;
       // Check if any Story Master has both this character and the target character as resolved participants
-      return (storyMasterIndex && storyMasterIndex.records || []).some((record) => {
+      return (booksData.books || []).some(book => book.sourceMetadata && (book.publicAvailability?.print || book.publicAvailability?.subscription)
+        && (book.characters || []).includes(canonicalId) && (book.characters || []).includes(entryId))
+        || (storyMasterIndex && storyMasterIndex.records || []).some((record) => {
         const resolvedChars = [];
         for (const fieldName of ['mainCharacters', 'featuredCharacters', 'characterDependencies']) {
           const field = record.fields && record.fields[fieldName];
@@ -2825,14 +2840,16 @@ function getAmazonRecordForBook(book, amazonLookup) {
     return null;
   }
 
-  const id = String((book && book.id) || '').trim().toUpperCase();
-  if (id && amazonLookup.byId && amazonLookup.byId.has(id)) {
-    return amazonLookup.byId.get(id) || null;
+  const id = getCanonicalBookId(book).toUpperCase();
+  if (id) {
+    const record = amazonLookup.byId?.get(id);
+    return String(record?.status || '').toLowerCase() === 'live' ? record : null;
   }
 
   const titleKey = normalizeAmazonMatchKey(book && (book.title || book.name));
   if (titleKey && amazonLookup.byTitle && amazonLookup.byTitle.has(titleKey)) {
-    return amazonLookup.byTitle.get(titleKey) || null;
+    const record = amazonLookup.byTitle.get(titleKey);
+    return String(record?.status || '').toLowerCase() === 'live' ? record : null;
   }
 
   return null;
@@ -2913,6 +2930,7 @@ function renderIndexedBookDetailPage(book, site, nav, config, amazonLookup, expe
     seriesSlug: resolveSeriesSlug(book)
   };
   const amazon = getAmazonRecordForBook(book, amazonLookup);
+  const bookAvailability = book.publicAvailability;
   const bookModelByCanonicalId = experienceContext.bookModelByCanonicalId || new Map();
   const characterByCanonicalId = experienceContext.characterByCanonicalId || new Map();
   const environmentByCanonicalId = experienceContext.environmentByCanonicalId || new Map();
@@ -2926,11 +2944,9 @@ function renderIndexedBookDetailPage(book, site, nav, config, amazonLookup, expe
     && normalizeMetadataTitle(getBookPublicTitle(bannerBook)) === normalizeMetadataTitle(getBookPublicTitle(book))
     ? getBookCoverBanner(bannerBook)
     : null;
-  const isbnValues = amazon && amazon.identifiers
-    ? [amazon.identifiers.isbn13, amazon.identifiers.isbn10, amazon.identifiers.isbn].filter((value) => Boolean(value))
-    : [];
+  const isbnValues = [...new Set((bookAvailability?.printEditions || []).flatMap(e=>[e.identifiers?.isbn13,e.identifiers?.isbn10,e.identifiers?.isbn]).filter(Boolean))];
   const offers = [];
-  if (amazon && amazon.links) {
+  if (bookAvailability?.print && amazon && amazon.links) {
     if (amazon.links.paperback) {
       offers.push({
         '@type': 'Offer',
@@ -2968,6 +2984,8 @@ function renderIndexedBookDetailPage(book, site, nav, config, amazonLookup, expe
     identifier: getCanonicalBookId(book),
     url: `${site.domain}/${detailPath}`,
     inLanguage: 'en',
+    author: { '@type': 'Person', name: 'Grandpa Siebert (aka Uncle David)' },
+    workExample: bookAvailability?.printEditions.map(edition => ({ '@type':'Book', identifier:edition.editionId, bookFormat:edition.format, isbn:edition.identifiers?.isbn13 || edition.identifiers?.isbn10 || edition.identifiers?.isbn || undefined, offers:(edition.links || []).filter(verifiedLink).map(link=>({'@type':'Offer',url:link.url})) })),
     bookEdition: amazon && amazon.edition ? amazon.edition : undefined,
     isbn: isbnValues.length > 0 ? isbnValues : undefined,
     isPartOf: book.series
@@ -3116,7 +3134,7 @@ function renderIndexedBookDetailPage(book, site, nav, config, amazonLookup, expe
     ? 'View on Amazon'
     : 'Explore this series';
   const storyIntroCard = `<section class="content-card" aria-labelledby="story-intro-heading">
-      <p class="eyebrow">Storybook</p>
+      <p class="eyebrow">${escapeHtml(book.series || 'Hawkins Hollow')} · Story ${Number(canonicalId.slice(-4))}</p>
       <h2 id="story-intro-heading">${getBookPublicTitle(book) || canonicalId}</h2>
       <p class="story-intro-lead"><em>${storyIntroLead}</em></p>
       <p>${storyIntroBody}</p>
@@ -3124,16 +3142,16 @@ function renderIndexedBookDetailPage(book, site, nav, config, amazonLookup, expe
       ${readingAgeBlock}
       ${storyGuidanceBlock}
       <p>
-        <a class="button" href="${amazonReadHref}"${amazonReadAttrs}>${amazonReadLabel}</a>
+        ${bookAvailability ? '' : `<a class="button" href="${amazonReadHref}"${amazonReadAttrs}>${amazonReadLabel}</a>`}
         ${storyActionHref ? `<a class="button" href="${storyActionHref}">${storyActionLabel}</a>` : ''}
       </p>
     </section>`;
-  const companionResourceSection = renderBookCompanionResourcesSection(experienceBook || book, companionResourceRegistry);
+  const companionResourceSection = experienceBook?.publicResources?.length ? '' : renderBookCompanionResourcesSection(experienceBook || book, companionResourceRegistry);
 
   return renderLayout(
     `${getBookPublicTitle(book) || canonicalId}`,
     pageDescription,
-    `${experienceIntroCard}${storyIntroCard}${resourcePreview}${companionResourceSection}${renderKeepExploring(experienceContext.discoveryIndex, experienceContext.detailHref, "../")}${continuationCard}
+    `${experienceIntroCard}${storyIntroCard}${bookAvailability ? renderAvailability(bookAvailability) : ''}${renderCatalogMetadata(experienceBook, presentationModel)}${resourcePreview}${companionResourceSection}${renderKeepExploring(experienceContext.discoveryIndex, experienceContext.detailHref, "../")}${continuationCard}
     <script type="application/ld+json">${jsonLd}</script>`,
     site,
     nav,
@@ -3144,6 +3162,26 @@ function renderIndexedBookDetailPage(book, site, nav, config, amazonLookup, expe
     '',
     { socialImageBanner: routeOwnedSocialBanner }
   );
+}
+
+function catalogResourceLabel(value) {
+  return String(value || '').replace(/\.(?:pdf|mp3|png|jpe?g)$/i,'').replace(/^HH-[A-Z+]+-\d{4}[-— ]*/,'').replace(/^(?:(?:ACT|ACCESS|EDU|FAM|READ|PRIMARY|ALTERNATE|DISCUSS|COLOR|NOTES|GUIDE|SUPPORT|SEQ|VOCAB|MATCH|OBJECT|PACE|RECOG|SCAV|BP3)-)+/,'').replace(/-V\d+-.*$/i,'').replace(/[_-]+/g,' ').trim();
+}
+function renderCatalogMetadata(book, presentation) {
+  if (!book) return '';
+  const metadata = book.sourceMetadata || {};
+  const lines = [
+    ['Author', metadata.author || 'Grandpa Siebert (aka Uncle David)'],
+    ['Story number', String(Number(getCanonicalBookId(book).slice(-4)))],
+    ['Recommended age', metadata.ageRange], ['Reading / grade level',metadata.gradeRange],
+    ['Reading skills',metadata.readingSkills], ['Accessibility',metadata.accessibility]
+  ].filter(([,value]) => value);
+  const cast = (metadata.characterInformation || []).map(v=>`<li>${escapeHtml(v)}</li>`).join('');
+  const resources = book.publicResources || [];
+  const songs = resources.filter(r=>r.contentType === 'audio/mpeg');
+  const downloads = resources.filter(r=>r.contentType !== 'audio/mpeg');
+  return `<section class="content-card" aria-label="About this book"><h2>About this book</h2><dl>${lines.map(([key,value])=>`<dt>${escapeHtml(key)}</dt><dd>${escapeHtml(value)}</dd>`).join('')}</dl>${cast ? `<h3>Characters in this story</h3><ul>${cast}</ul>` : ''}${book.sourceMetadata ? '<h3>Accessibility and reading support</h3><p>The library edition provides read-along narration and labeled page controls. Read and listen at your own pace. Free reading-support downloads are listed below where available.</p>' : ''}</section>`
+    + (resources.length ? `<section class="content-card" aria-label="Free songs and companion resources"><h2>Free songs and companion resources</h2><p>These songs and activities remain free. No membership or registration is required.</p>${songs.map(r=>`<div class="book-theme"><h3>${escapeHtml(catalogResourceLabel(r.title))}</h3><audio controls preload="none" aria-label="${escapeHtml(catalogResourceLabel(r.title))}"><source src="${escapeHtml(r.url)}" type="audio/mpeg" /></audio><p><a href="${escapeHtml(r.url)}">Download theme song</a></p></div>`).join('')}${downloads.length ? `<ul>${downloads.map(r=>`<li><a href="${escapeHtml(r.url)}">${escapeHtml(catalogResourceLabel(r.title))}</a> (${r.contentType === "application/pdf" ? "PDF" : "Image"})</li>`).join('')}</ul>` : ''}</section>` : '');
 }
 
 function renderMembershipInvitation() {
@@ -5180,19 +5218,21 @@ function buildSeriesPreviewCards(booksData, series, amazonLookup, canonicalBookR
             (book) => {
               const detailHref = getCanonicalBookRoute(book, canonicalBookRouteRegistry);
               const amazon = getAmazonRecordForBook(book, amazonLookup);
-              const amazonHref = amazon && (amazon.url || (amazon.links && (amazon.links.paperback || amazon.links.kindle || amazon.links.hardcover)))
+              const amazonHref = book.publicAvailability?.print && amazon && (amazon.url || (amazon.links && (amazon.links.paperback || amazon.links.kindle || amazon.links.hardcover)))
                 ? (amazon.url || amazon.links.paperback || amazon.links.kindle || amazon.links.hardcover)
                 : '';
-              return `<article class="book-card storybook-card">
+              return `<article class="book-card storybook-card" data-book-availability="${book.publicAvailability?.state || 'neither'}">
               <div class="storybook-card-media">
                 <img src="${toOutputAssetPath(book.coverImage)}" alt="${imageAlt('cover', book.title)}" loading="lazy" />
               </div>
               <div class="storybook-card-copy">
                 <h3 class="story-card-title">${book.title}</h3>
+                ${book.publicAvailability ? renderAvailability(book.publicAvailability,true) : ''}
                 <p class="story-card-invitation">${getStorybookCardInvitation(book)}</p>
                 ${getStoryGuidanceLine(book, 3) ? `<p class="story-metadata-line">${getStoryGuidanceLine(book, 3)}</p>` : ''}
                 <div class="story-card-actions">
                   ${amazonHref ? `<a class="button" href="${amazonHref}" target="_blank" rel="noopener noreferrer">View on Amazon</a>` : ''}
+                  ${book.publicAvailability?.subscription ? `<a class="button" href="${escapeHtml(book.publicAvailability.readerUrl)}">Read in the library</a>` : ''}
                   <a class="button" href="${detailHref}">About this story and resources</a>
                 </div>
               </div>
@@ -5244,6 +5284,7 @@ function renderSeriesPage(page, site, nav, seriesData, booksData, config, banner
     <section class="content-card" aria-labelledby="${shelfHeadingId}">
       <h2 id="${shelfHeadingId}">Choose a Story</h2>
       <p>These stories can be read in any order. Begin with the one that feels right today.</p>
+      ${renderFilters()}
       <div class="storybook-shelf" aria-label="${series.title} stories to read in any order">
         ${buildSeriesPreviewCards(booksData, series, amazonLookup, canonicalBookRouteRegistry)}
       </div>
@@ -6515,10 +6556,11 @@ async function buildSite() {
   const amazonIndex = amazonArtifacts.summary.missingWorkbook
     ? { records: [] }
     : readJson('generated/amazon-index.json');
-  const liveBookIds = createKdpLiveBookIdSet(amazonIndex.records);
-  const indexedBooks = (libraryIndex.books || [])
-    .filter((libraryBook) => String(libraryBook.contentType || 'book') === 'book')
-    .filter((libraryBook) => isKdpLiveBook(libraryBook, liveBookIds))
+  const catalog = reconcileCatalog(booksData.books, libraryIndex.books, amazonIndex.records);
+  // Distribution-independent release gate; retain existing canonical route machinery.
+  const liveBookIds = catalog.releasedIds;
+  fs.writeFileSync(path.join(root,'generated','public-book-catalog-report.json'), JSON.stringify(catalog.report,null,2)+'\n');
+  const indexedBooks = catalog.indexedBooks
     .slice()
     .sort((a, b) => a.id.localeCompare(b.id));
   const publicLibraryIndex = {
@@ -6617,7 +6659,7 @@ async function buildSite() {
   });
   projectStoryMasters(null, 'full-corpus', false);
   const storyMasterIndex = readJsonIfExists('generated/story-master-index.json');
-  const libraryBookById = new Map((libraryIndex.books || []).map((book) => [String(book.id || '').toUpperCase(), book]));
+  const libraryBookById = new Map(indexedBooks.map((book) => [String(book.id || '').toUpperCase(), book]));
   const bookModelByDiscoveryId = new Map((booksData.books || []).map((book) => [getCanonicalBookId(book).toUpperCase(), book]));
   const storyMasterByDiscoveryId = new Map(
     ((storyMasterIndex && storyMasterIndex.records) || [])
@@ -6700,7 +6742,7 @@ async function buildSite() {
         series: libraryBook.series,
         coverImage: coverAligned ? String(bookModel.coverImage).replace(/^\//, '') : '',
         coverStatus: coverAligned ? 'aligned-book-model-cover' : 'withheld-unproven-cover',
-        description: storyMasterDescription
+        description: storyMasterDescription || bookModel?.description || ''
       };
     }).filter(Boolean).sort((first, second) => String(first.href).localeCompare(String(second.href)));
     return [canonicalCharacterId, books];
@@ -6713,8 +6755,8 @@ async function buildSite() {
     const aligned = normalizeCharacterNameKey(model.title) === normalizeCharacterNameKey(book.title);
     return [id, { series: book.series || '', seriesSlug: model.seriesSlug || '',
       summary: (presentation.storyMasterWebsiteDescription || presentation.storyMasterShortDescription || {}).value || model.description || (collection.description ? 'From the ' + book.series + ' collection: ' + collection.description : ''),
-      readingGuidance: (presentation.readingAge || {}).value || (collection.presentationAuthority || {}).audience || (collection.editorial || {}).audienceText || '',
-      image: aligned ? model.coverImage || '' : '', feelings: model.feelings || [] }];
+      readingGuidance: (presentation.readingAge || {}).value || model.sourceMetadata?.ageRange || (collection.presentationAuthority || {}).audience || (collection.editorial || {}).audienceText || '',
+      image: aligned ? model.coverImage || '' : '', feelings: model.feelings || [], availability: model.publicAvailability ? {state:model.publicAvailability.state,print:model.publicAvailability.print,subscription:model.publicAvailability.subscription,printEditions:[]} : null }];
   }));
   const discoveryBookThemes = new Map(indexedBooks.map(book => {
     const id = String(book.id || '').toUpperCase();

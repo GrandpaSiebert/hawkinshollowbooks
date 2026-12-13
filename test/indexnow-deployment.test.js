@@ -313,7 +313,7 @@ test('production artifact includes the Theme Songs page and preserves fingerprin
   const output = path.join(__dirname, '..', 'build-recovery');
   const first = snapshotFromBuild(output);
   const second = snapshotFromBuild(output);
-  assert.equal(first.pages.length, 1394);
+  assert.equal(first.pages.length, 1421);
   assert.ok(first.pages.some(page => page.url === `${ORIGIN}/theme-songs.html`));
   assert.equal(first.id, second.id);
   assert.equal(planDelta(second, state(first)).candidates.length, 0);

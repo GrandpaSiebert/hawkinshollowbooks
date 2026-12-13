@@ -113,3 +113,18 @@ test('continues rejecting unapproved Book routes', () => {
 
   assert.match(validate(fixture).errors.join('\n'), /unexpected book route: books\/HH-A-9999-unapproved\.html/);
 });
+
+test('validates verified catalog routes when a clean runner lacks a released production package', () => {
+  const fixture = createFixture();
+  const records = [
+    {id:'HH-A-0001',title:'A Story',seriesSlug:'storybooks',route:'books/HH-A-0001-a-story.html'},
+    {id:'HH-C+-0007',title:'Callen Crow’s Lost Feather',seriesSlug:'growing-together',route:'books/HH-C+-0007-callen-crow-s-lost-feather.html'},
+    {id:'HH-F-0044',title:'The Goal I Didn’t Pick',seriesSlug:'holiday-story-poems',route:'books/HH-F-0044-the-goal-i-didn-t-pick.html'}
+  ];
+  const books = records.map((b,i)=>({identity:{canonicalId:b.id},title:b.title,seriesSlug:b.seriesSlug,publicPagePath:b.route,coverImage:'/assets/cover.jpg',description:'Reviewed public book description.',...(i<2?{printEditions:[{editionId:'edition-'+b.id,format:'paperback',status:'released',links:[{url:'https://example.test/print/'+b.id,retailer:'Verified retailer',verified:true}]}]}:{availability:{subscription:{state:'released',readerUrl:'https://read.hawkinshollowbooks.com/readers/HH-F-0044/index.html',evidence:{releaseSha256:'a'.repeat(64)}}}})}));
+  fs.writeFileSync(path.join(fixture.root,'data/books.json'),JSON.stringify({books}));
+  const url='https://example.test/'+records[2].route;
+  fs.writeFileSync(path.join(fixture.buildDir,records[2].route),`<link rel="canonical" href="${url}" />\n"url": "${url}"`);
+  const sitemapPath=path.join(fixture.buildDir,'sitemap.xml');fs.writeFileSync(sitemapPath,fs.readFileSync(sitemapPath,'utf8').replace('</urlset>',`<url><loc>${url}</loc></url></urlset>`));
+  const result=validate(fixture);assert.deepEqual(result.errors,[]);assert.equal(result.summary.bookCount,3);
+});

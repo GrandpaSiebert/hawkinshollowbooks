@@ -100,14 +100,19 @@ function validatePublishedRoutes(options = {}) {
   const libraryRecords = readJson(libraryIndexPath).books || [];
   const libraryBooks = libraryRecords.filter((record) => String(record.contentType || 'book') === 'book');
   const publicationRecords = readJson(amazonIndexPath).records || [];
-  const liveBookIds = createKdpLiveBookIdSet(publicationRecords);
-  const libraryBookIds = new Set(libraryBooks.map((record) => getCanonicalBookId(record).toUpperCase()));
+  const catalogPath = path.join(rootDir, 'data', 'books.json');
+  const catalog = fs.existsSync(catalogPath) ? require('./public-book-catalog').reconcileCatalog(readJson(catalogPath).books, libraryRecords, publicationRecords) : null;
+  const liveBookIds = catalog
+    ? catalog.releasedIds
+    : createKdpLiveBookIdSet(publicationRecords);
+  const canonicalBooks = catalog ? catalog.indexedBooks : libraryBooks;
+  const libraryBookIds = new Set(canonicalBooks.map((record) => getCanonicalBookId(record).toUpperCase()));
   const missingLiveBooks = Array.from(liveBookIds).filter((id) => !libraryBookIds.has(id));
   const freebieRecords = (fs.existsSync(freebieIndexPath) ? readJson(freebieIndexPath).records || [] : [])
     .map((record) => ({ id: record.canonicalId, title: record.title, contentType: record.contentType }));
-  const expectedRoutes = libraryBooks
+  const expectedRoutes = canonicalBooks
     .filter((libraryBook) => liveBookIds.has(getCanonicalBookId(libraryBook).toUpperCase()))
-    .map((libraryBook) => `books/${toBookPageSlug(libraryBook)}.html`);
+    .map((libraryBook) => catalog?.indexedBooks.find(b=>b.id === libraryBook.id)?.publicPagePath || `books/${toBookPageSlug(libraryBook)}.html`);
   const freebieRouteDir = (record) => (String(record.contentType) === 'rhyme' ? 'nursery-rhymes' : 'songs');
   const expectedFreebieRoutes = freebieRecords.map((record) => `${freebieRouteDir(record)}/${toBookPageSlug(record)}.html`);
   const expectedStubRoutes = freebieRecords.map((record) => `books/${toBookPageSlug(record)}.html`);
