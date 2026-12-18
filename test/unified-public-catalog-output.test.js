@@ -10,14 +10,14 @@ const html=p=>fs.readFileSync(path.join(root,'build-recovery',p),'utf8');
 const nodes=(n,tag)=>[...(n.tagName===tag?[n]:[]),...(n.childNodes||[]).flatMap(c=>nodes(c,tag))];
 const attr=(n,key)=>n.attrs?.find(a=>a.name===key)?.value;
 test('current reconciled catalog has one page per released title, all four availability states retained',()=>{
-  const report=json('generated/public-book-catalog-report.json');assert.equal(report.total,91);assert.equal(report.printOnly,25);assert.equal(report.subscriptionOnly,12);assert.equal(report.both,54);
-  assert.equal(new Set(report.records.map(r=>r.id)).size,91);
+  const report=json('generated/public-book-catalog-report.json');assert.equal(report.total,96);assert.equal(report.printOnly,25);assert.equal(report.subscriptionOnly,17);assert.equal(report.both,54);
+  assert.equal(new Set(report.records.map(r=>r.id)).size,96);
   const sitemap=html('sitemap.xml');
   for(const book of report.records){const page=html(book.publicPagePath);assert.ok(page.includes(`https://hawkinshollowbooks.com/${book.publicPagePath}`));assert.ok(sitemap.includes(`/`+book.publicPagePath+'</loc>'));assert.match(page,/Book availability/);if(book.readerUrl)assert.ok(page.includes(book.readerUrl));for(const e of book.printEditions)for(const l of e.links)if(l.verified)assert.ok(page.includes(l.url));}
   for(const book of report.excluded)assert.ok(!report.records.some(b=>b.id===book.id));
 });
 test('all twelve newly public holidays have full metadata and resources; only verified theme recordings are linked',()=>{
-  const books=json('data/books.json').books.filter(b=>b.sourceMetadata);
+  const books=json('data/books.json').books.filter(b=>b.sourceMetadata && b.identity.canonicalId.startsWith("HH-F-"));
   assert.equal(books.length,12);
   for (const book of books) {
     const id=book.identity.canonicalId;
@@ -72,4 +72,19 @@ test('verified release age guidance remains discoverable without workstation pro
 test('all pre-candidate sitemap URLs remain and public metadata excludes release evidence and customer data',()=>{
   const baseline=fs.readFileSync(path.join(__dirname,'fixtures/unified-public-catalog-baseline.xml'),'utf8');const current=html('sitemap.xml');const old=[...baseline.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);for(const url of old)assert.ok(current.includes(`<loc>${url}</loc>`),url);
   const discovery=html('generated/public-discovery-index.json');assert.doesNotMatch(discovery,/"(?:evidence|sourceDocument|sourceSha256|releaseSha256|accountId|customerId)"\s*:/);
+});
+
+test('First Readers 6–10 use verified titles in search, discovery and the shelf',()=>{
+  const models=json('data/books.json').books;
+  for(const id of ['HH-B-0006','HH-B-0007','HH-B-0008','HH-B-0009','HH-B-0010']){
+    const model=models.find(b=>b.identity?.canonicalId===id);
+    assert.ok(model.title && model.title!==id);
+    for(const name of ['search-index','public-discovery-index']){
+      const records=json('generated/'+name+'.json').records.filter(x=>x.type==='book'&&(x.id===id||x.href===model.publicPagePath));
+      assert.equal(records.length,1,id);assert.equal(records[0].title,model.title);
+    }
+    const page=html(model.publicPagePath);
+    assert.ok(page.includes(model.availability.subscription.readerUrl));
+    for(const resource of model.publicResources)assert.ok(page.includes(resource.url));
+  }
 });

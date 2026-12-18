@@ -47,10 +47,10 @@ test('public generated output contains only visitor-facing allowlisted indexes',
   const entities = JSON.parse(fs.readFileSync(path.join(generatedDir, 'entity-index.json'), 'utf8'));
   const graph = JSON.parse(fs.readFileSync(path.join(generatedDir, 'entity-graph.json'), 'utf8'));
   const discovery = JSON.parse(fs.readFileSync(path.join(generatedDir, 'public-discovery-index.json'), 'utf8'));
-  assert.equal(search.summary.byType.books, 91);
+  assert.equal(search.summary.byType.books, 96);
   assert.equal(search.summary.byType.songs, 500);
   assert.equal(search.summary.byType.nurseryRhymes, 500);
-  assert.equal(search.records.filter((record) => record.type === 'book').length, 91);
+  assert.equal(search.records.filter((record) => record.type === 'book').length, 96);
   assert.equal(search.records.filter((record) => record.type === 'song').length, 500);
   assert.equal(search.records.filter((record) => record.type === 'rhyme').length, 500);
   assert.ok(entities.byType.environments.length > 0);
@@ -94,5 +94,13 @@ test('visitor pages fetch only generated artifacts included in the public allowl
   assert.ok(fetchedArtifacts.size > 0, 'visitor pages still load their search artifacts');
   for (const artifact of fetchedArtifacts) {
     assert.ok(expectedGeneratedFiles.includes(artifact), `${artifact} must be included in the public allowlist`);
+  }
+});
+
+test('First Reader PDF exceptions apply only to exact download anchors', () => {
+  for (const url of require('./helpers/first-reader-verified-pdfs.json')) {
+    assert.ok(!withoutVerifiedCompanionHrefs('<a href="'+url+'">').includes(url));
+    for (const value of ['<a href="'+url+'?x">','<a data-href="'+url+'">','<img src="'+url+'">',url,'Books/private.pdf'])
+      assert.equal(withoutVerifiedCompanionHrefs(value), value);
   }
 });

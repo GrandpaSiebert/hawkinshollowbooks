@@ -9,10 +9,13 @@ const verified = new Set(publication.resources.filter(r => {
     url.pathname.includes('/companion-resources/') && url.pathname.endsWith('.pdf');
 }).map(r => r.publicUrl));
 
+// Exact HTTP 200 PDF receipts from the Dec 14 First Readers checkpoint.
+for (const url of require('./first-reader-verified-pdfs.json')) verified.add(url);
+
 // Exempt only exact, verified free download destinations in anchor hrefs.
 // Source paths, unknown assets, scripts, images and metadata retain every check.
 function withoutVerifiedCompanionHrefs(html) {
-  return html.replace(/<a\b[^>]*>/gi, tag => tag.replace(/\bhref="([^"]*)"/gi,
-    (attribute, url) => verified.has(url) ? 'href="#verified-free-resource"' : attribute));
+  return html.replace(/<a\b[^>]*>/gi, tag => tag.replace(/\shref="([^"]*)"/gi,
+    (attribute, url) => verified.has(url) ? attribute[0] + 'href="#verified-free-resource"' : attribute));
 }
 module.exports = { withoutVerifiedCompanionHrefs };

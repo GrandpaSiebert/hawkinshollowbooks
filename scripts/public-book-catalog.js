@@ -32,7 +32,7 @@ function reconcileCatalog(models, libraryBooks, publicationRecords) {
   }
   const indexedBooks = libraryBooks.filter(b => b.contentType === 'book' && releasedIds.has(b.id)).map(b=>{
     const model = byId.get(b.id);
-    return {...b,seriesSlug:model.seriesSlug,publicPagePath:model.publicPagePath,publicAvailability:model.publicAvailability};
+    return {...b,title:b.title || model.title,seriesSlug:model.seriesSlug,publicPagePath:model.publicPagePath,publicAvailability:model.publicAvailability};
   });
   const indexedIds = new Set(indexedBooks.map(b=>b.id));
   for (const book of libraryBooks) if (book.contentType === 'book' && !byId.has(book.id)) excluded.push({id:book.id,title:book.title,series:book.series,state:'neither',reason:'No verified print edition or released-library record'});

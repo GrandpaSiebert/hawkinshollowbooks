@@ -817,7 +817,129 @@
           }
         }
       },
-      "publicPagePath": "books/HH-B-0001-spencer-s-sound-trail.html"
+      "publicPagePath": "books/HH-B-0001-spencer-s-sound-trail.html",
+      "publicResources": [
+        {
+          "title": "CARDS First Reader Vocabulary",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-cards-first-reader-vocabulary-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "CHOOSE Lll Rrr Fff",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-choose-lll-rrr-fff-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "CHOOSE One More Sss Word",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-choose-one-more-sss-word-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "CHOOSE Which Clue Starts Sss",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-choose-which-clue-starts-sss-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Flower Clue",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-flower-clue-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Four Clues Ahead",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-four-clues-ahead-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Leaf Clue",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-leaf-clue-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Reading Feels Close",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-reading-feels-close-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Review Four Clues",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-review-four-clues-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Rock Clue",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-rock-clue-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Sss Starts Stick",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-sss-starts-stick-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Stem Extension",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-stem-extension-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Stick Clue",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-stick-clue-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Trail Beginning",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-color-trail-beginning-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Picture to First Sound",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-match-picture-to-first-sound-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Same Sound Pairs",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-match-same-sound-pairs-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MAZE Sound Trail Route",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-maze-sound-trail-route-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "RECOGNITION Spencer Callen Sound Trail",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-recognition-spencer-callen-sound-trail-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE Look Listen Try",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-sequence-look-listen-try-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE Sound Trail Clues",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0001-spencer-s-sound-trail/companion-resources/hh-b-0001-act-sequence-sound-trail-clues-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ]
     },
     {
       "slug": "the-vowel-mystery",
@@ -848,7 +970,135 @@
           }
         }
       },
-      "publicPagePath": "books/HH-B-0002-the-vowel-mystery.html"
+      "publicPagePath": "books/HH-B-0002-the-vowel-mystery.html",
+      "publicResources": [
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-educator-and-librarian-notes.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-family-guide.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-reading-support.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "CHOOSE Short O Short U",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-choose-short-o-short-u-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "CHOOSE Which Word Fits",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-choose-which-word-fits-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Alice Solves the Mystery",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-color-alice-solves-the-mystery-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Apple Clue",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-color-apple-clue-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Basket Mystery Begins",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-color-basket-mystery-begins-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Clues Feel Full",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-color-clues-feel-full-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR One Sound at a Time",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-color-one-sound-at-a-time-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Reading Stump Sorting",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-color-reading-stump-sorting-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "LISTEN COLOR Picture Grid",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-listen-color-picture-grid-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "LISTEN Nearby Objects",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-listen-nearby-objects-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Same Middle Sound",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-match-same-middle-sound-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MEMORY Clue Picture Pairs",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-memory-clue-picture-pairs-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "PRACTICE Short Vowel Pictures",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-practice-short-vowel-pictures-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE One Sound at a Time",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-sequence-one-sound-at-a-time-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SORT Middle Sound Groups",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-sort-middle-sound-groups-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SORT Short A Pictures",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-sort-short-a-pictures-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SORT Short E Pictures",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-sort-short-e-pictures-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SORT Short I Pictures",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0002-the-vowel-mystery/companion-resources/hh-b-0002-act-sort-short-i-pictures-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ]
     },
     {
       "slug": "austin-turtle-and-the-sight-word-challenge",
@@ -879,7 +1129,267 @@
           }
         }
       },
-      "publicPagePath": "books/HH-B-0003-austin-turtle-and-the-sight-word-challenge.html"
+      "publicPagePath": "books/HH-B-0003-austin-turtle-and-the-sight-word-challenge.html",
+      "publicResources": [
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-educator-and-librarian-notes.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-family-guide.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-reading-support.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "CHOOSE Known Word",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-choose-known-word-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "CHOOSE Known Word",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-choose-known-word-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Austin Chooses the Words",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-austin-chooses-the-words-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Austin Chooses the Words",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-austin-chooses-the-words-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Carry Words to the Gate",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-carry-words-to-the-gate-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Carry Words to the Gate",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-carry-words-to-the-gate-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Do at the Gate",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-do-at-the-gate-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Do at the Gate",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-do-at-the-gate-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR One Card Reduces Pressure",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-one-card-reduces-pressure-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR One Card Reduces Pressure",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-one-card-reduces-pressure-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Read We Do",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-read-we-do-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Read We Do",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-read-we-do-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Reread the Little Book",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-reread-the-little-book-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Reread the Little Book",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-reread-the-little-book-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Sight Words Travel Outside",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-sight-words-travel-outside-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Sight Words Travel Outside",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-sight-words-travel-outside-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Small Words in the Book",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-small-words-in-the-book-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Small Words in the Book",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-small-words-in-the-book-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Three Cards Feel Wiggly",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-three-cards-feel-wiggly-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR Three Cards Feel Wiggly",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-three-cards-feel-wiggly-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR We in the Garden",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-we-in-the-garden-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "COLOR We in the Garden",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-color-we-in-the-garden-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Card Book Setting",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-match-card-book-setting-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Card Book Setting",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-match-card-book-setting-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Same Word Again",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-match-same-word-again-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Same Word Again",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-match-same-word-again-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Word to Action",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-match-word-to-action-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "MATCH Word to Action",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-match-word-to-action-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "READ Five Sight Words",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-read-five-sight-words-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "READ Five Sight Words",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-read-five-sight-words-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "READ Tiny Lines",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-read-tiny-lines-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "READ Tiny Lines",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-read-tiny-lines-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "RECOGNIZE Characters and Places",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-recognize-characters-and-places-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "RECOGNIZE Characters and Places",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-recognize-characters-and-places-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE One Card at a Time",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-sequence-one-card-at-a-time-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE One Card at a Time",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-sequence-one-card-at-a-time-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE Read It Once More",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-sequence-read-it-once-more-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE Read It Once More",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-sequence-read-it-once-more-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE Sight Word Route",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-sequence-sight-word-route-v001-working.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "SEQUENCE Sight Word Route",
+          "url": "https://library.hawkinshollowbooks.com/books/hh-b-first-readers/hh-b-0001-0010/hh-b-0003-austin-turtle-and-the-sight-word-challenge/companion-resources/hh-b-0003-act-sequence-sight-word-route-v001-working.png",
+          "contentType": "image/png",
+          "permanentlyFree": true
+        }
+      ]
     },
     {
       "slug": "the-hollow-rhyme-day",
@@ -4069,6 +4579,639 @@
         }
       ],
       "publicPagePath": "books/HH-F-0044-the-goal-i-didn-t-pick.html"
+    },
+    {
+      "slug": "brandon-rabbit-s-blend-trail",
+      "identity": {
+        "canonicalId": "HH-B-0006",
+        "legacyAliases": []
+      },
+      "title": "Brandon Rabbit's Blend Trail",
+      "seriesSlug": "first-readers",
+      "coverImage": "/assets/covers/First Readers/HH-B-0006 Brandon Rabbit's Blend Trail Cover.png",
+      "description": "When the breeze blows away his blue cloth, Brandon Rabbit learns to slow down and listen for beginning blends in this gentle first reader.",
+      "summary": "When a north breeze carries off Brandon Rabbit’s blue sitting cloth, he hurries after the first blue thing he sees. Spencer Field Mouse shows him a calmer way to look: say the word slowly and listen for both sounds at the start. Follow Brandon from Willow Circle to the creek trail, Pond Edge, and the red barn gate. Along the way, early readers meet the beginning blends bl, cl, cr, fl, and gr in short lines about clover, crumbs, creek, flat rock, and green grass. Practice pages at the back help families read and talk about the story together.",
+      "themes": [
+        "Slowing down to listen",
+        "beginning blends",
+        "patience"
+      ],
+      "characters": [
+        "HH-CHR-0013",
+        "HH-CHR-0002"
+      ],
+      "sortOrder": 6,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0006 Brandon Rabbit's Blend Trail/HH-B-0006 Story Master.docx",
+        "frontCover": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0006 Brandon Rabbit's Blend Trail/HH-B-0006 Brandon Rabbit's Blend Trail Cover.png",
+        "ageRange": "5–8",
+        "gradeRange": "Kindergarten–Grade 2",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "readingSkills": "Hearing and saying the two sounds at the start of blend words; retelling the trail in order; noticing clues in pictures and text",
+        "characterInformation": [
+          "Brandon Rabbit",
+          "Spencer Field Mouse"
+        ]
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0006/index.html",
+          "evidence": {
+            "releaseSha256": "55eefe2523182c6a655fad1885509cf7c463665d003e69d44bf577bd8762f8b8",
+            "artifactSha256": "e6f35f8c923bf467778a87172f270a7d49b365d3da08f5fd8498c22f5ffcdf95",
+            "backendCommit": "9d08e3c6cef217467949493196e09a7c14678370",
+            "cloudflareVersionId": "9761116d-c3b6-4857-99e0-bfb026313eb3",
+            "manifestSha256": "757c076e6fb8d20ef9b972199ac986ffe00135627b35bf2ae99d74f56a05cc19"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACCESS-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Cloth on the Gate",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-COLOR-Cloth-on-the-Gate-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Cloth on the Split Stump",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-COLOR-Cloth-on-the-Split-Stump-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Flat Rock at Pond Edge",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-COLOR-Flat-Rock-at-Pond-Edge-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Pressed Clover Clue",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-COLOR-Pressed-Clover-Clue-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Rock or Cloth",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-COMPARE-Rock-or-Cloth-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-KEY-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Blend Picture Match",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-MATCH-Blend-Picture-Match-V002-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Four Pictures from the Trail",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-ACT-RETELL-Four-Pictures-from-the-Trail-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-EDU-NOTES-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-FAM-GUIDE-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0006/HH-B-0006-READ-SUPPORT-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-B-0006-brandon-rabbit-s-blend-trail.html"
+    },
+    {
+      "slug": "the-ending-mystery",
+      "identity": {
+        "canonicalId": "HH-B-0007",
+        "legacyAliases": []
+      },
+      "title": "The Ending Mystery",
+      "seriesSlug": "first-readers",
+      "coverImage": "/assets/covers/First Readers/HH-B-0007 The Ending Mystery Cover.png",
+      "description": "Lex Hedgehog follows clues about the last sound in words to find a reading spot in this gentle first reader about listening to the end.",
+      "summary": "Lex Hedgehog is ready to read with his friend Spencer Field Mouse, but Spencer has chosen the spot and is giving only clues. The place ends with the same sound as lap. To solve the mystery, Lex has to slow down and listen to the very end of each word. Follow Lex and Spencer from the Red Barn Gate to the Orchard Path, the Creek Bridge, the Pasture Fence, and the Reading Stump. Early readers hear ending sounds in gate, twig, rail, and post while Lex learns to let a friend finish a thought. Practice pages at the back offer a listening game and conversation questions for families.",
+      "themes": [
+        "Listening to the end",
+        "giving a friend time to finish"
+      ],
+      "characters": [
+        "HH-CHR-0021",
+        "HH-CHR-0002"
+      ],
+      "sortOrder": 7,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0007 The Ending Mystery/HH-B-0007 Story Master.docx",
+        "frontCover": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0007 The Ending Mystery/HH-B-0007 The Ending Mystery Cover.png",
+        "ageRange": "4–7",
+        "gradeRange": "Pre-K–Grade 2",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "readingSkills": "Listen to the whole spoken word, identify its last sound, and compare word endings; retell the clue trail in order",
+        "characterInformation": [
+          "Lex Hedgehog",
+          "Spencer Field Mouse"
+        ]
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0007/index.html",
+          "evidence": {
+            "releaseSha256": "55eefe2523182c6a655fad1885509cf7c463665d003e69d44bf577bd8762f8b8",
+            "artifactSha256": "e6f35f8c923bf467778a87172f270a7d49b365d3da08f5fd8498c22f5ffcdf95",
+            "backendCommit": "9d08e3c6cef217467949493196e09a7c14678370",
+            "cloudflareVersionId": "9761116d-c3b6-4857-99e0-bfb026313eb3",
+            "manifestSha256": "757c076e6fb8d20ef9b972199ac986ffe00135627b35bf2ae99d74f56a05cc19"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Book at the Gate",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-ACT-COLOR-A-Book-at-the-Gate-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Book for Two",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-ACT-COLOR-A-Book-for-Two-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Find the Sound Partners",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-ACT-MATCH-Find-the-Sound-Partners-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Clue Trail So Far",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-ACT-SEQ-The-Clue-Trail-So-Far-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Tap and Listen",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-ACT-SOUND-Tap-and-Listen-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Give a Friend Time",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-ACT-TALK-Give-a-Friend-Time-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-KEY-Caregiver-Answer-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0007/HH-B-0007-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-B-0007-the-ending-mystery.html"
+    },
+    {
+      "slug": "spencer-and-the-left-to-right-challenge",
+      "identity": {
+        "canonicalId": "HH-B-0008",
+        "legacyAliases": []
+      },
+      "title": "Spencer and the Left-to-Right Challenge",
+      "seriesSlug": "first-readers",
+      "coverImage": "/assets/covers/First Readers/HH-B-0008 Spencer and the Left-to-Right Challenge Cover.png",
+      "description": "Spencer Field Mouse follows a clue from the sunny meadow to Old Oak and learns where to start reading: at the left, then on to the right.",
+      "summary": "Spencer Field Mouse knows the last word on Lex Hedgehog’s mystery note, but he does not yet know what it wants him to do. With a patient friend beside him, Spencer finds the left end of the line, puts his finger under the first word, and reads on to the right. His clue leads from a sunny meadow to the shade of Old Oak and back again, where one more line is waiting. A warm first reader with four-line pages and rear pages for practice and conversation, it is ideal for early readers learning to follow print from left to right.",
+      "themes": [
+        "Learning to follow print in order",
+        "friendship that gives a learner room to try"
+      ],
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0021"
+      ],
+      "sortOrder": 8,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0008 Spencer and the Left-to-Right Challenge/HH-B-0008 Story Master.docx",
+        "frontCover": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0008 Spencer and the Left-to-Right Challenge/HH-B-0008 Spencer and the Left-to-Right Challenge Cover.png",
+        "ageRange": "4–7 years",
+        "gradeRange": "Pre-K–Grade 2",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "readingSkills": "Find the left start of one English print line; point under the first word; track successive words to the right; reread for meaning",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Lex Hedgehog"
+        ]
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0008/index.html",
+          "evidence": {
+            "releaseSha256": "55eefe2523182c6a655fad1885509cf7c463665d003e69d44bf577bd8762f8b8",
+            "artifactSha256": "e6f35f8c923bf467778a87172f270a7d49b365d3da08f5fd8498c22f5ffcdf95",
+            "backendCommit": "9d08e3c6cef217467949493196e09a7c14678370",
+            "cloudflareVersionId": "9761116d-c3b6-4857-99e0-bfb026313eb3",
+            "manifestSha256": "757c076e6fb8d20ef9b972199ac986ffe00135627b35bf2ae99d74f56a05cc19"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ACCESS-AccessibilityPackage-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Folded Note",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ACT-COLOR-NoteHandoff-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "By the Oak Root",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ACT-COLOR-QuiltDiscovery-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Room for Two",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ACT-COLOR-QuiltForTwo-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Two Ways Lex Helps",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ACT-DISCUSS-HowLexHelps-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "From Note to Quilt",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ACT-SEQ-NoteThenQuilt-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Start with Spencer",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ACT-TRACK-StartWithSpencer-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-ANS-KEY-CaregiverKey-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-EDU-NOTES-EducatorLibrarianNotes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-FAM-GUIDE-FamilyGuide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0008/HH-B-0008-READ-SUPPORT-ReadingSupport-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-B-0008-spencer-and-the-left-to-right-challenge.html"
+    },
+    {
+      "slug": "the-hollow-story-steps-day",
+      "identity": {
+        "canonicalId": "HH-B-0009",
+        "legacyAliases": []
+      },
+      "title": "The Hollow Story Steps Day",
+      "seriesSlug": "first-readers",
+      "coverImage": "/assets/covers/First Readers/HH-B-0009 The Hollow Story Steps Day Cover.png",
+      "description": "A breeze shuffles three picture cards. Follow Alice Mole and Spencer Field Mouse as they put a gold leaf’s story back in order using first, next, and last.",
+      "summary": "Alice Mole has a story for Spencer Field Mouse, but it’s on three picture cards, not in a book. When a porch breeze shuffles the cards, the ending comes first. Alice gives Spencer time to look for clues, and together they follow the gold leaf’s trail from the porch step to Willow Circle. This illustrated First Reader gives children a chance to put events in order and retell them using first , next , and last . Four short support pages help readers revisit the clues and try the same three steps with an everyday routine.",
+      "themes": [
+        "Story order and retelling",
+        "giving a friend time to discover an answer"
+      ],
+      "characters": [
+        "HH-CHR-0001",
+        "HH-CHR-0002"
+      ],
+      "sortOrder": 9,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0009 The Hollow Story Steps Day/HH-B-0009 Story Master.docx",
+        "frontCover": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0009 The Hollow Story Steps Day/HH-B-0009 The Hollow Story Steps Day Cover.png",
+        "ageRange": "5–7",
+        "gradeRange": "Kindergarten–Grade 2",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "readingSkills": "Put events in order, compare picture clues with the setting, and retell using first, next, and last",
+        "characterInformation": [
+          "Alice Mole",
+          "Spencer Field Mouse"
+        ]
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0009/index.html",
+          "evidence": {
+            "releaseSha256": "55eefe2523182c6a655fad1885509cf7c463665d003e69d44bf577bd8762f8b8",
+            "artifactSha256": "e6f35f8c923bf467778a87172f270a7d49b365d3da08f5fd8498c22f5ffcdf95",
+            "backendCommit": "9d08e3c6cef217467949493196e09a7c14678370",
+            "cloudflareVersionId": "9761116d-c3b6-4857-99e0-bfb026313eb3",
+            "manifestSha256": "757c076e6fb8d20ef9b972199ac986ffe00135627b35bf2ae99d74f56a05cc19"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACCESS-Accessibility-Package-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Seat for Spencer",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-COLOR-A-Seat-for-Spencer-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Story in the Pouch",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-COLOR-A-Story-in-the-Pouch-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Along the Dry Path",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-COLOR-Along-the-Dry-Path-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "At Willow Circle",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-COLOR-At-Willow-Circle-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Breeze on the Porch",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-COLOR-Breeze-on-the-Porch-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Ready for Another Story",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-COLOR-Ready-for-Another-Story-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Match the Bend",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-MATCH-Match-the-Bend-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Alice Puts the Cards Away",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-SEQ-Alice-Puts-the-Cards-Away-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Leaf Story Cards",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-SEQ-Leaf-Story-Cards-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Give Spencer Time",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ACT-TALK-Give-Spencer-Time-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-ANS-KEY-Caregiver-Key-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-EDU-NOTES-Educator-and-Librarian-Notes-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-FAM-GUIDE-Family-Guide-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0009/HH-B-0009-READ-SUPPORT-Reading-Support-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-B-0009-the-hollow-story-steps-day.html"
+    },
+    {
+      "slug": "austin-turtle-s-picture-clue-discovery",
+      "identity": {
+        "canonicalId": "HH-B-0010",
+        "legacyAliases": []
+      },
+      "title": "Austin Turtle's Picture Clue Discovery",
+      "seriesSlug": "first-readers",
+      "coverImage": "/assets/covers/First Readers/HH-B-0010 Austin Turtle's Picture Clue Discovery Cover.png",
+      "description": "Austin Turtle spots a paw patting an empty seat. Can the words in his blue book help him figure out what the picture means?",
+      "summary": "Under the willow, Austin Turtle and Spencer Field Mouse study a picture of an empty bench seat. Austin notices a paw patting the spot, and Spencer reads a short line that helps Austin check his guess. At the welcome gate, Austin tries the skill on his own and makes room for Zylar Squirrel to read with them. This illustrated First Reader shows children how to notice a detail in a picture, make a guess about what’s happening, and check it against the words. Four short support pages revisit the bench clue and help readers try the same steps with another book.",
+      "themes": [
+        "Looking again",
+        "checking what a picture suggests",
+        "making room for a friend"
+      ],
+      "characters": [
+        "HH-CHR-0007",
+        "HH-CHR-0002",
+        "HH-CHR-0027"
+      ],
+      "sortOrder": 10,
+      "sourceMetadata": {
+        "storyMaster": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0010 Austin Turtle's Picture Clue Discovery/HH-B-0010 Story Master.docx",
+        "frontCover": "Books/HH-B First Readers/HH-B-0001-0010/HH-B-0010 Austin Turtle's Picture Clue Discovery/HH-B-0010 Austin Turtle's Picture Clue Discovery Cover.png",
+        "ageRange": "5–7",
+        "gradeRange": "Kindergarten–Grade 2",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "readingSkills": "Notice picture details; infer what is happening; check the inference against the written line; look again and revise if needed; transfer the approach to a different book",
+        "characterInformation": [
+          "Austin Turtle",
+          "Spencer Field Mouse",
+          "Zylar Squirrel"
+        ]
+      },
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-B-0010/index.html",
+          "evidence": {
+            "releaseSha256": "55eefe2523182c6a655fad1885509cf7c463665d003e69d44bf577bd8762f8b8",
+            "artifactSha256": "e6f35f8c923bf467778a87172f270a7d49b365d3da08f5fd8498c22f5ffcdf95",
+            "backendCommit": "9d08e3c6cef217467949493196e09a7c14678370",
+            "cloudflareVersionId": "9761116d-c3b6-4857-99e0-bfb026313eb3",
+            "manifestSha256": "757c076e6fb8d20ef9b972199ac986ffe00135627b35bf2ae99d74f56a05cc19"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACCESS-Accessibility-Package-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Check the Mat Clue",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-CHECK-Check-the-Mat-Clue-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Book for the Walk",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-COLOR-A-Book-for-the-Walk-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Breeze Lifts the Page",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-COLOR-A-Breeze-Lifts-the-Page-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Place Beside the Gate",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-COLOR-A-Place-Beside-the-Gate-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Under the Willow",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-COLOR-Reading-Under-the-Willow-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Book Stays Open",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-COLOR-The-Book-Stays-Open-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Quiet Bench Comes Into View",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-COLOR-The-Quiet-Bench-Comes-Into-View-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Same Kind of Welcome",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-COMPARE-Same-Kind-of-Welcome-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Find the Patting Paw",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-NOTICE-Find-the-Patting-Paw-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Room for Zylar",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ACT-TALK-Room-for-Zylar-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-ANS-KEY-Caregiver-Key-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-EDU-NOTES-Educator-and-Librarian-Notes-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-FAM-GUIDE-Family-Guide-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-B-0010/HH-B-0010-READ-SUPPORT-Reading-Support-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-B-0010-austin-turtle-s-picture-clue-discovery.html"
     }
   ]
 }

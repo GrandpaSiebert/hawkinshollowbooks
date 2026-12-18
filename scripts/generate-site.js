@@ -426,6 +426,9 @@ function getBookPublicTitle(book) {
 
 function createBookPagePresentationModel(book, bookModel, storyMasterRecord, characterByCanonicalId, companionResourceRegistry) {
   const canonicalId = getCanonicalBookId(book);
+  // A legacy master for the same ID must not override a verified edition.
+  const editionMaster = bookModel?.sourceMetadata?.storyMaster;
+  if (editionMaster && storyMasterRecord && storyMasterRecord.sourceDocument !== editionMaster) storyMasterRecord = null;
   const curatedDescription = String(bookModel && bookModel.description || '').trim();
   const websiteDescription = storyMasterRecord && storyMasterRecord.fields && storyMasterRecord.fields.websiteDescription;
   const readingAge = storyMasterRecord && storyMasterRecord.fields && (storyMasterRecord.fields.readingAge || storyMasterRecord.fields.ageRange);
