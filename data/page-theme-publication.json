@@ -3980,6 +3980,46 @@
       "objectKey": "themes/full/e66a4ca93b7d1129cb8d8c0682ff00f74037090e4c65301b2fb1fdd2e035a0a0.mp3",
       "publicUrl": "https://library.hawkinshollowbooks.com/themes/full/e66a4ca93b7d1129cb8d8c0682ff00f74037090e4c65301b2fb1fdd2e035a0a0.mp3",
       "rangeVerified": true
+    },
+    {
+      "id": "theme-hh-c-0007-c0eec663939f02dbd16c37bcb4c0a72dfa6cf0bf9237c49301514399ad9d2ed8",
+      "status": "verified",
+      "ownerApproved": true,
+      "sha256": "c0eec663939f02dbd16c37bcb4c0a72dfa6cf0bf9237c49301514399ad9d2ed8",
+      "sizeBytes": 9444046,
+      "objectKey": "themes/full/c0eec663939f02dbd16c37bcb4c0a72dfa6cf0bf9237c49301514399ad9d2ed8.mp3",
+      "publicUrl": "https://library.hawkinshollowbooks.com/themes/full/c0eec663939f02dbd16c37bcb4c0a72dfa6cf0bf9237c49301514399ad9d2ed8.mp3",
+      "rangeVerified": true
+    },
+    {
+      "id": "theme-hh-c-0008-14c84f67c922bd73b4407976f23e832bd1d27bd07becb6b2f5712939b8a87297",
+      "status": "verified",
+      "ownerApproved": true,
+      "sha256": "14c84f67c922bd73b4407976f23e832bd1d27bd07becb6b2f5712939b8a87297",
+      "sizeBytes": 10161211,
+      "objectKey": "themes/full/14c84f67c922bd73b4407976f23e832bd1d27bd07becb6b2f5712939b8a87297.mp3",
+      "publicUrl": "https://library.hawkinshollowbooks.com/themes/full/14c84f67c922bd73b4407976f23e832bd1d27bd07becb6b2f5712939b8a87297.mp3",
+      "rangeVerified": true
+    },
+    {
+      "id": "theme-hh-c-0009-84ac68f861d3cfa2e8208dabf0bf455e64d130d115d0b675bd492d41c39a373c",
+      "status": "verified",
+      "ownerApproved": true,
+      "sha256": "84ac68f861d3cfa2e8208dabf0bf455e64d130d115d0b675bd492d41c39a373c",
+      "sizeBytes": 10068777,
+      "objectKey": "themes/full/84ac68f861d3cfa2e8208dabf0bf455e64d130d115d0b675bd492d41c39a373c.mp3",
+      "publicUrl": "https://library.hawkinshollowbooks.com/themes/full/84ac68f861d3cfa2e8208dabf0bf455e64d130d115d0b675bd492d41c39a373c.mp3",
+      "rangeVerified": true
+    },
+    {
+      "id": "theme-hh-c-0010-8e3c24282f16cf9662b001b126951886b0e8d320f9f5ae8663fa3c8bf502e8f4",
+      "status": "verified",
+      "ownerApproved": true,
+      "sha256": "8e3c24282f16cf9662b001b126951886b0e8d320f9f5ae8663fa3c8bf502e8f4",
+      "sizeBytes": 9154472,
+      "objectKey": "themes/full/8e3c24282f16cf9662b001b126951886b0e8d320f9f5ae8663fa3c8bf502e8f4.mp3",
+      "publicUrl": "https://library.hawkinshollowbooks.com/themes/full/8e3c24282f16cf9662b001b126951886b0e8d320f9f5ae8663fa3c8bf502e8f4.mp3",
+      "rangeVerified": true
     }
   ]
 }

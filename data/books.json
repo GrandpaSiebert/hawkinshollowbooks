@@ -5212,6 +5212,500 @@
         }
       ],
       "publicPagePath": "books/HH-B-0010-austin-turtle-s-picture-clue-discovery.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-C-0007",
+        "legacyAliases": []
+      },
+      "title": "Alice Mole's Graph Trail",
+      "seriesSlug": "second-readers",
+      "description": "Before Alice Mole and her friends can get back to their book, they count windblown leaves and make a graph to choose where to read.",
+      "summary": "Who knocked at the rabbit’s door? Alice Mole, Kaydence Chipmunk, and Asher Chipmunk want to find out, but the wind has scattered leaves across their three outdoor reading cloths. When the first count doesn’t add up, the friends look again and use a divided basket to keep the leaves from each stop separate. Leaves come in different sizes, so Alice uses one wooden square per leaf and lines up the rows to compare the counts. Three short chapters give young readers a story to follow as they move into chapter books. Four learning pages invite them to read the rows, compare quantities, and make a leaf graph of their own.",
+      "slug": "alice-mole-s-graph-trail",
+      "coverImage": "/assets/covers/Second Readers/HH-C-0007 Alice Mole's Graph Trail Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0007 Alice Mole's Graph Trail/HH-C-0007 Alice Mole's Graph Trail Cover.png",
+        "storyMaster": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0007 Alice Mole's Graph Trail/HH-C-0007 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "6–9",
+        "gradeRange": "Grade 1–Grade 3",
+        "characterInformation": [
+          "Alice Mole",
+          "Kaydence Chipmunk",
+          "Asher Chipmunk"
+        ],
+        "readingSkills": "Follow a three-chapter investigation, track the tap-at-the-door setup and payoff, and use later evidence to revise an earlier interpretation."
+      },
+      "sortOrder": 7,
+      "characters": [
+        "HH-CHR-0001",
+        "HH-CHR-0004",
+        "HH-CHR-0003"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0007/index.html",
+          "evidence": {
+            "releaseSha256": "6cb7de0550124c556f8ad0e5966d75234952259fe63c79c66cd47746c874034f",
+            "artifactSha256": "20278e4186156aba94692de2baec0a88e639b6a3e7c9cb03ce75e08a9b60d776",
+            "backendCommit": "92435164a1a94536272f814c8016eada98e2f00d",
+            "cloudflareVersionId": "14b37b21-e623-49ed-ab63-a18d068c9f6c",
+            "manifestSha256": "382706e4f9e7e6f8979884c9b77804436d4b8cb1b3c904cc740c113813d8ffed"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "A Page Together",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-COLOR-A-Page-Together-tagged.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Alice Finds the Shortest Row",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-COLOR-Alice-Finds-the-Shortest-Row-V002-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Fold Opens",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-COLOR-The-Fold-Opens-V002-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "How Many More",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-COMPARE-How-Many-More-tagged.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Three Cloths",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-COMPARE-Three-Cloths-tagged.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-KEY-Caregiver-Key-V002-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Same Size Squares",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-MATCH-Same-Size-Squares-tagged.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Start Together",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-NOTICE-Start-Together-tagged.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Two Tips One Leaf",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-NOTICE-Two-Tips-One-Leaf-V002-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Leaf Arrives Later",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-SEQUENCE-A-Leaf-Arrives-Later-tagged.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Good View of the Book",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-ACT-TALK-A-Good-View-of-the-Book-tagged.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-Accessibility-Package.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-FAM-GUIDE-Family-Guide-V002-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-READ-SUPPORT-Reading-Support-V002-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0007/HH-C-0007-educator-notes.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-C-0007-alice-mole-s-graph-trail.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-C-0008",
+        "legacyAliases": []
+      },
+      "title": "The Hollow Contraction Day",
+      "seriesSlug": "second-readers",
+      "description": "A folded trail note sends Lex Hedgehog in search of a second sky. When one small word changes the clue, Lex discovers what contractions can do.",
+      "summary": "Lillian’s folded note sends Lex Hedgehog and Spencer Field Mouse looking for a second sky. They follow the trail from the orchard to the pasture fence, where one overlooked word makes Lex stop and read the clue again.",
+      "slug": "the-hollow-contraction-day",
+      "coverImage": "/assets/covers/Second Readers/HH-C-0008 The Hollow Contraction Day Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0008 The Hollow Contraction Day/HH-C-0008 The Hollow Contraction Day Cover.png",
+        "storyMaster": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0008 The Hollow Contraction Day/HH-C-0008 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "6–9",
+        "gradeRange": "Grade 1–Grade 3",
+        "characterInformation": [
+          "Lex Hedgehog",
+          "Spencer Field Mouse",
+          "Lillian Squirrel",
+          "Zylar Squirrel"
+        ],
+        "readingSkills": "Compare word-pair meanings, track from the start of a line, reread the whole clue, and check an interpretation against what happens."
+      },
+      "sortOrder": 8,
+      "characters": [
+        "HH-CHR-0021",
+        "HH-CHR-0002",
+        "HH-CHR-0022",
+        "HH-CHR-0027"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0008/index.html",
+          "evidence": {
+            "releaseSha256": "6cb7de0550124c556f8ad0e5966d75234952259fe63c79c66cd47746c874034f",
+            "artifactSha256": "20278e4186156aba94692de2baec0a88e639b6a3e7c9cb03ce75e08a9b60d776",
+            "backendCommit": "92435164a1a94536272f814c8016eada98e2f00d",
+            "cloudflareVersionId": "14b37b21-e623-49ed-ab63-a18d068c9f6c",
+            "manifestSha256": "382706e4f9e7e6f8979884c9b77804436d4b8cb1b3c904cc740c113813d8ffed"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "At the Creek Bridge",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-ACT-COLOR-At-the-Creek-Bridge-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Orchard Handoff",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-ACT-COLOR-Orchard-Handoff-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Zylar Takes the Lead",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-ACT-COLOR-Zylar-Takes-the-Lead-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Whole Clue",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-ACT-COMPARE-The-Whole-Clue-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "When the Water Moves",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-ACT-COMPARE-When-the-Water-Moves-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Little Note of Your Own",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-ACT-NOTE-A-Little-Note-of-Your-Own-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "From Note to Hint",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-ACT-SEQ-From-Note-to-Hint-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-Accessibility-Package.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-caregiver-key.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0008/HH-C-0008-educator-notes.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-C-0008-the-hollow-contraction-day.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-C-0009",
+        "legacyAliases": []
+      },
+      "title": "Austin Turtle's Dependable Discovery",
+      "seriesSlug": "second-readers",
+      "description": "Austin Turtle follows two little thumps and a pair of marks in the dust to find out how two friends missed each other at the same mailbox.",
+      "summary": "Austin Turtle and Brandon Rabbit plan to meet at the mailbox before they go cloud watching. Both friends say they waited there, so how did they miss each other? Austin listens to Brandon, looks for clues, and puts his idea to the test. With three short chapters and four learning pages, this illustrated story gives children moving into chapter books a chance to solve the mystery alongside Austin. Readers can explain what the clues showed, practice making a clearer plan, and try a simple teamwork activity with a grown-up.",
+      "slug": "austin-turtle-s-dependable-discovery",
+      "coverImage": "/assets/covers/Second Readers/HH-C-0009 Austin Turtle's Dependable Discovery Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0009 Austin Turtle's Dependable Discovery/HH-C-0009 Austin Turtle's Dependable Discovery Cover.png",
+        "storyMaster": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0009 Austin Turtle's Dependable Discovery/HH-C-0009 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "6–9 years",
+        "gradeRange": "Grades 1–3",
+        "characterInformation": [
+          "Austin Turtle",
+          "Brandon Rabbit"
+        ],
+        "readingSkills": "Infer from sound and sight; distinguish a guess from evidence; explain the test; sequence and retell the three chapters — Story Info / learning page 32."
+      },
+      "sortOrder": 9,
+      "characters": [
+        "HH-CHR-0007",
+        "HH-CHR-0013"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0009/index.html",
+          "evidence": {
+            "releaseSha256": "6cb7de0550124c556f8ad0e5966d75234952259fe63c79c66cd47746c874034f",
+            "artifactSha256": "20278e4186156aba94692de2baec0a88e639b6a3e7c9cb03ce75e08a9b60d776",
+            "backendCommit": "92435164a1a94536272f814c8016eada98e2f00d",
+            "cloudflareVersionId": "14b37b21-e623-49ed-ab63-a18d068c9f6c",
+            "manifestSha256": "382706e4f9e7e6f8979884c9b77804436d4b8cb1b3c904cc740c113813d8ffed"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "A Cloud Like a Shell",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-ACT-COLOR-A-Cloud-Like-a-Shell-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Two Little Hops",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-ACT-COLOR-Two-Little-Hops-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Two Views One Mailbox",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-ACT-COMPARE-Two-Views-One-Mailbox-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Where the Paths Meet",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-ACT-NOTICE-Where-the-Paths-Meet-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Lower It Together",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-ACT-SEQUENCE-Lower-It-Together-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Before I Move",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-ACT-TALK-Before-I-Move-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-Accessibility-Package.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-CAREGIVER-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-FAMILY-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0009/HH-C-0009-educator-notes.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-C-0009-austin-turtle-s-dependable-discovery.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-C-0010",
+        "legacyAliases": []
+      },
+      "title": "Spencer's Rights Trail",
+      "seriesSlug": "second-readers",
+      "description": "A crooked bench sends Spencer Field Mouse on a trail of clues about speaking up, listening to others, and making room in shared places.",
+      "summary": "At Old Stump School, Aralynn Fox likes the breeze by the door. Spencer Field Mouse likes it too, but the bench leaves him barely enough room to get inside. Once he speaks up, the two set out to see how other places make room for everyone. A wide patch by the barn gate looks promising, until Zylar Squirrel shows Spencer what he missed at Cobb Pond. This illustrated Second Reader explores freedom of speech through an everyday disagreement and a trail full of clues. Three short chapters invite readers to see what changes when Spencer looks from another side. Four learning pages give children a chance to talk through the clues, practice listening, and try an observation of their own.",
+      "slug": "spencer-s-rights-trail",
+      "coverImage": "/assets/covers/Second Readers/HH-C-0010 Spencer's Rights Trail Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0010 Spencer's Rights Trail/HH-C-0010 Spencer's Rights Trail Cover.png",
+        "storyMaster": "Books/HH-C Second Readers/HH-C-0001-0010/HH-C-0010 Spencer's Rights Trail/HH-C-0010  Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "6–9",
+        "gradeRange": "Grade 1–Grade 3",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Aralynn Fox",
+          "Zylar Squirrel"
+        ],
+        "readingSkills": "Sequence trail clues; compare viewpoints; connect cause and effect; use the pond and bridge scenes as evidence for the doorway solution."
+      },
+      "sortOrder": 10,
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0010",
+        "HH-CHR-0027"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C-0010/index.html",
+          "evidence": {
+            "releaseSha256": "6cb7de0550124c556f8ad0e5966d75234952259fe63c79c66cd47746c874034f",
+            "artifactSha256": "20278e4186156aba94692de2baec0a88e639b6a3e7c9cb03ce75e08a9b60d776",
+            "backendCommit": "92435164a1a94536272f814c8016eada98e2f00d",
+            "cloudflareVersionId": "14b37b21-e623-49ed-ab63-a18d068c9f6c",
+            "manifestSha256": "382706e4f9e7e6f8979884c9b77804436d4b8cb1b3c904cc740c113813d8ffed"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Breeze on the Bench",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-COLOR-Breeze-on-the-Bench-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Gate Has Room",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-COLOR-Gate-Has-Room-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Way Past the Rock",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-COLOR-Way-Past-the-Rock-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Which Doorway Has Room",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-COMPARE-Which-Doorway-Has-Room-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "See Across the Bridge",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-NOTICE-See-Across-the-Bridge-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Zylars Next Step",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-NOTICE-Zylars-Next-Step-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Three Trail Clues",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-SEQ-Three-Trail-Clues-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "My Turn Your Turn",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-ACT-TALK-My-Turn-Your-Turn-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-Accessibility-Package.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-caregiver-key.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-educator-notes.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-family-guide.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C-0010/HH-C-0010-reading-support.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-C-0010-spencer-s-rights-trail.html"
     }
   ]
 }
