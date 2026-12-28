@@ -12,19 +12,19 @@ const first=manifest.recordings.find(t=>t.primary);
 const previewBase='http://127.0.0.1:8094/audio';
 
 test('all recordings retain a canonical page association and their explicit designation',()=>{
-  assert.equal(manifest.recordings.length,412);
-  assert.equal(new Set(manifest.recordings.map(t=>t.id)).size,412);
-  assert.equal(new Set(manifest.recordings.map(t=>t.page)).size,215);
-  assert.deepEqual(['confirmed-primary','confirmed-alternate','unresolved'].map(c=>manifest.recordings.filter(t=>t.classification===c).length),[215,187,10]);
+  assert.equal(manifest.recordings.length,419);
+  assert.equal(new Set(manifest.recordings.map(t=>t.id)).size,419);
+  assert.equal(new Set(manifest.recordings.map(t=>t.page)).size,222);
+  assert.deepEqual(['confirmed-primary','confirmed-alternate','unresolved'].map(c=>manifest.recordings.filter(t=>t.classification===c).length),[222,187,10]);
   for(const track of manifest.recordings){assert.equal(track.filenameDesignation,designation(track.originalFilename));assert.ok(track.sourcePath.startsWith('Library/Theme Songs/'));assert.equal(path.posix.basename(track.sourcePath),track.originalFilename);assert.ok(!track.sourcePath.includes('\\'));assert.ok(track.durationSeconds>0);}
   assert.equal(validateManifest(manifest),true);
   assert.equal(validateDestinations(manifest,require('../generated/entity-index.json'),require('../generated/public-discovery-index.json')),true);
 });
 test('every recording is reconciled to its lyric document or has an explicit review status',()=>{
-  assert.equal(manifest.supportingFiles.filter(file=>/\.docx?$/i.test(file.sourcePath)).length,215);
+  assert.equal(manifest.supportingFiles.filter(file=>/\.docx?$/i.test(file.sourcePath)).length,222);
   assert.deepEqual(manifest.lyricReconciliation,{
-    documentCount:215,
-    matchedRecordingCount:411,
+    documentCount:222,
+    matchedRecordingCount:418,
     missingRecordingCount:0,
     ambiguousRecordingCount:0,
     categoryMismatchRecordingCount:0,
@@ -130,7 +130,7 @@ test('native players have individual names, normal transport controls, and no au
   assert.equal(renderThemeSection(first.page,{publication:{records:[]}}),'');
 });
 test('upload plan preserves all confirmed associations, deduplicates objects, and refuses conflicting objects or absent approval',async()=>{
-  const plan=createPlan(manifest);assert.equal(plan.tracks.length,402);assert.equal(plan.withheld.length,10);assert.equal(new Set(plan.objects.map(a=>a.key)).size,plan.objects.length);
+  const plan=createPlan(manifest);assert.equal(plan.tracks.length,409);assert.equal(plan.withheld.length,10);assert.equal(new Set(plan.objects.map(a=>a.key)).size,plan.objects.length);
   const asset=plan.objects[0];assert.equal(classifyRemote(asset,null),'new-object');
   assert.equal(classifyRemote(asset,{Metadata:{sha256:asset.sha256},ContentLength:asset.sizeBytes,ContentType:'audio/mpeg'}),'reuse-verified-identical');
   assert.throws(()=>classifyRemote(asset,{Metadata:{sha256:'wrong'},ContentLength:asset.sizeBytes,ContentType:'audio/mpeg'}),/no overwrite/);

@@ -14,6 +14,8 @@ for (const url of require('./first-reader-verified-pdfs.json')) verified.add(url
 
 for (const url of require('./second-reader-verified-pdfs.json')) verified.add(url);
 
+for (const url of require('./growing-bedtime-verified-pdfs.json')) verified.add(url);
+
 // Exempt only exact, verified free download destinations in anchor hrefs.
 // Source paths, unknown assets, scripts, images and metadata retain every check.
 function withoutVerifiedCompanionHrefs(html) {

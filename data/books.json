@@ -5706,6 +5706,798 @@
         }
       ],
       "publicPagePath": "books/HH-C-0010-spencer-s-rights-trail.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-C+-0008",
+        "legacyAliases": []
+      },
+      "title": "Spencer's Interrupting Problem",
+      "seriesSlug": "growing-together",
+      "description": "When Spencer Field Mouse interrupts Lex at Garden Row, two bean seedlings and a crowded bench show him how much of a friend’s idea he can miss.",
+      "summary": "Spencer Field Mouse wants the smallest bean to go where he can see it every day. When Lex Hedgehog pauses to think, Spencer fills in the rest and digs in the wrong spot. With the watering can crowding the bench and Lex still waiting to be heard, Spencer gets a chance to stop, ask, and listen. This illustrated, three-chapter Hawkins Hollow Growing Together story follows two friends as they plant beans and learn to make room for each other’s ideas. Four short Conversation Support pages give children and grown-ups a chance to talk about waiting for a turn, letting someone finish, and what to say when you’ve jumped in too soon.",
+      "slug": "spencer-s-interrupting-problem",
+      "coverImage": "/assets/covers/Growing Together/HH-C+-0008 Spencer's Interrupting Problem Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-C+ Growing Together/HH-C+-0001-0010/HH-C+-0008 Spencer's Interrupting Problem/HH-C+-0008 Spencer's Interrupting Problem Cover.png",
+        "storyMaster": "Books/HH-C+ Growing Together/HH-C+-0001-0010/HH-C+-0008 Spencer's Interrupting Problem/HH-C+-0008 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "6–10 years",
+        "gradeRange": "Grade 1–Grade 4",
+        "characterInformation": [
+          "Spencer Field Mouse",
+          "Emmitt Armadillo",
+          "Lex Hedgehog"
+        ]
+      },
+      "sortOrder": 8,
+      "characters": [
+        "HH-CHR-0002",
+        "HH-CHR-0015",
+        "HH-CHR-0021"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0008/index.html",
+          "evidence": {
+            "releaseSha256": "0e29ca40d13d030072f49016e74fcff493550ccd10c5173aa14e0631b205d166",
+            "artifactSha256": "a4eaf7fc9cdf53a47f775174e3e60f63a0e8597e50de543198b73443b012c382",
+            "backendCommit": "2959dbe3700d8ce6f3dd3d042210ae9d5d31e22d",
+            "cloudflareVersionId": "eb83d769-ce50-4f53-92d9-50626295c6f0",
+            "manifestSha256": "0a5102956896203a35433a768aa82c92f7126ccf353e40b22b6673cac0c08c17"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008---Accessibility-Package.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008---Caregiver-Key.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008---Educator-and-Librarian-Notes.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008---Family-Guide.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008---Reading-Support.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Carrying the Beans",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008-ACT-COLOR-Carrying-the-Beans-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Room on the Porch",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008-ACT-COLOR-Room-on-the-Porch-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Through the Front Gate",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008-ACT-COLOR-Through-the-Front-Gate-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Watering at Garden Row",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008-ACT-COLOR-Watering-at-Garden-Row-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Find the Can",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008-ACT-COMPARE-Find-the-Can-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Room for the Can",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008-ACT-SEQ-Room-for-the-Can-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Turn to Finish",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0008/HH-C-0008-ACT-TALK-A-Turn-to-Finish-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-C+-0008-spencer-s-interrupting-problem.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-C+-0009",
+        "legacyAliases": []
+      },
+      "title": "Aralynn Fox’s Too-Hard Puzzle",
+      "seriesSlug": "growing-together",
+      "description": "When a too-hard puzzle leaves Aralynn Fox stuck, she learns that asking for help is part of trying, and Brandon Rabbit learns to ask first.",
+      "summary": "Aralynn Fox is sure she can finish her wooden farm puzzle all by herself. When the middle pieces will not fit and Brandon Rabbit grabs one without asking, her sharp words leave them both hurting. With a broken pile of pieces and a quiet pond ahead, Aralynn gets a chance to say sorry, say what she has tried, and ask for a second look. This illustrated, three-chapter Hawkins Hollow Growing Together story follows two friends from the Reading Stump to Creek Bridge as they practice asking for help and offering it kindly. Four short Conversation Support pages give children and grown-ups a chance to talk about feeling stuck, how to ask, and what to do when a friend asks you.",
+      "slug": "aralynn-fox-s-too-hard-puzzle",
+      "coverImage": "/assets/covers/Growing Together/HH-C+-0009 Aralynn Fox’s Too-Hard Puzzle Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-C+ Growing Together/HH-C+-0001-0010/HH-C+-0009 Aralynn Fox’s Too-Hard/HH-C+-0009 Aralynn Fox’s Too-Hard Puzzle Cover.png",
+        "storyMaster": "Books/HH-C+ Growing Together/HH-C+-0001-0010/HH-C+-0009 Aralynn Fox’s Too-Hard/HH-C+-0009 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "6–10 years",
+        "gradeRange": "Grade 1–Grade 4",
+        "characterInformation": [
+          "Aralynn Fox",
+          "Brandon Rabbit"
+        ]
+      },
+      "sortOrder": 9,
+      "characters": [
+        "HH-CHR-0010",
+        "HH-CHR-0013"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0009/index.html",
+          "evidence": {
+            "releaseSha256": "0e29ca40d13d030072f49016e74fcff493550ccd10c5173aa14e0631b205d166",
+            "artifactSha256": "a4eaf7fc9cdf53a47f775174e3e60f63a0e8597e50de543198b73443b012c382",
+            "backendCommit": "2959dbe3700d8ce6f3dd3d042210ae9d5d31e22d",
+            "cloudflareVersionId": "eb83d769-ce50-4f53-92d9-50626295c6f0",
+            "manifestSha256": "0a5102956896203a35433a768aa82c92f7126ccf353e40b22b6673cac0c08c17"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Caregiver Key and Access Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACCESS-Caregiver-Key-and-Access-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Look or Hint",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-CHOICE-Look-or-Hint-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Puzzle in the Basket",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-COLOR-A-Puzzle-in-the-Basket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Along the Orchard Path",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-COLOR-Along-the-Orchard-Path-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Steady Together",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-COLOR-Steady-Together-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Finished Farm Puzzle",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-COLOR-The-Finished-Farm-Puzzle-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Match the Ripples",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-MATCH-Match-the-Ripples-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "From Porch to Porch",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-SEQUENCE-From-Porch-to-Porch-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Find the Straight Edge",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-ACT-SHAPE-Find-the-Straight-Edge-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0009/HH-C--0009-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-C+-0009-aralynn-fox-s-too-hard-puzzle.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-C+-0010",
+        "legacyAliases": []
+      },
+      "title": "The Hollow Festival",
+      "seriesSlug": "growing-together",
+      "description": "Haylee Prairie Dog hands out festival jobs by assumption until she notices Zylar at the edge and learns that a real place is found by asking and listening.",
+      "summary": "Haylee Prairie Dog has made a ribbon-job for everyone she knows before the Hollow Festival begins. When Zylar Squirrel is left standing at the edge, Haylee slows down, walks the Hollow again, and learns to ask what people would like to do and then wait for the answer. A warm Hawkins Hollow Growing Together story about belonging, shared responsibility, and making room for everyone, with four Conversation Support pages for families and classrooms.",
+      "slug": "the-hollow-festival",
+      "coverImage": "/assets/covers/Growing Together/HH-C+-0010 The Hollow Festival Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-C+ Growing Together/HH-C+-0001-0010/HH-C+-0010 The Hollow Festival/HH-C+-0010 The Hollow Festival Cover.png",
+        "storyMaster": "Books/HH-C+ Growing Together/HH-C+-0001-0010/HH-C+-0010 The Hollow Festival/HH-C+-0010 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "6–10",
+        "gradeRange": "Grade 1–Grade 4",
+        "characterInformation": [
+          "Alice Mole",
+          "Spencer Field Mouse",
+          "Austin Turtle",
+          "Brandon Rabbit",
+          "Callen Crow",
+          "Emmitt Armadillo",
+          "Haylee Prairie Dog",
+          "Mimi Hawkins",
+          "Zylar Squirrel"
+        ]
+      },
+      "sortOrder": 10,
+      "characters": [
+        "HH-CHR-0001",
+        "HH-CHR-0002",
+        "HH-CHR-0007",
+        "HH-CHR-0013",
+        "HH-CHR-0014",
+        "HH-CHR-0015",
+        "HH-CHR-0019",
+        "HH-CHR-0023",
+        "HH-CHR-0027"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-C+-0010/index.html",
+          "evidence": {
+            "releaseSha256": "0e29ca40d13d030072f49016e74fcff493550ccd10c5173aa14e0631b205d166",
+            "artifactSha256": "a4eaf7fc9cdf53a47f775174e3e60f63a0e8597e50de543198b73443b012c382",
+            "backendCommit": "2959dbe3700d8ce6f3dd3d042210ae9d5d31e22d",
+            "cloudflareVersionId": "eb83d769-ce50-4f53-92d9-50626295c6f0",
+            "manifestSha256": "0a5102956896203a35433a768aa82c92f7126ccf353e40b22b6673cac0c08c17"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACCESS-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Haylees Basket at the Gate",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-COLOR-Haylees-Basket-at-the-Gate-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Haylees Brown Bow",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-COLOR-Haylees-Brown-Bow-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Room on the Quilt",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-COLOR-Room-on-the-Quilt-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Scraps for the Basket",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-COLOR-Scraps-for-the-Basket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "What Changed at the Quilt",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-COMPARE-What-Changed-at-the-Quilt-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Who Offers to Help",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-DISCUSS-Who-Offers-to-Help-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-KEY-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "From the Garden to the Gate",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-ACT-SEQ-From-the-Garden-to-the-Gate-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-EDU-NOTES-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-FAM-GUIDE-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-C+-0010/HH-C--0010-READ-SUPPORT-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-C+-0010-the-hollow-festival.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-D-0007",
+        "legacyAliases": []
+      },
+      "title": "Brandon Rabbit’s Returning Things to Their Place",
+      "seriesSlug": "bedtime-library",
+      "description": "A calming bedtime read-aloud in which Brandon Rabbit and Austin Turtle carry a bucket, rake, jump rope, seed scoop and glowing barn lantern back to their places as the evening slows toward sleep.",
+      "summary": "The day is almost over, but Brandon Rabbit’s bounce is not done yet. Along the barn path he has left a bucket, a little rake, a jump rope and a seed scoop, and he is not ready to stop playing. When Austin Turtle comes down the path with a soft barn lantern, nobody scolds and nobody hurries. Brandon takes a slow breath, and the two friends carry each thing back to its own place. With every step the rhythm slows, the sky turns from golden dusk to blue to moonlight, and Brandon’s ears settle lower and lower until he is ready for sleep. A warm, traditional read-aloud from the Hawkins Hollow Bedtime Library, with four gentle Bedtime Reflection pages and a goodnight from Grandpa on the farmhouse porch. Best for ages 2–5.",
+      "slug": "brandon-rabbit-s-returning-things-to-their-place",
+      "coverImage": "/assets/covers/Bedtime Library/HH-D-0007 Brandon Rabbit’s Returning Things to Their Place Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0007 Brandon Rabbit’s Returning Things to Their Place/HH-D-0007 Brandon Rabbit’s Returning Things to Their Place Cover.png",
+        "storyMaster": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0007 Brandon Rabbit’s Returning Things to Their Place/HH-D-0007 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "2–5 years",
+        "gradeRange": "Preschool–Kindergarten",
+        "characterInformation": [
+          "Austin Turtle",
+          "Brandon Rabbit"
+        ]
+      },
+      "sortOrder": 7,
+      "characters": [
+        "HH-CHR-0007",
+        "HH-CHR-0013"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0007/index.html",
+          "evidence": {
+            "releaseSha256": "0e29ca40d13d030072f49016e74fcff493550ccd10c5173aa14e0631b205d166",
+            "artifactSha256": "a4eaf7fc9cdf53a47f775174e3e60f63a0e8597e50de543198b73443b012c382",
+            "backendCommit": "2959dbe3700d8ce6f3dd3d042210ae9d5d31e22d",
+            "cloudflareVersionId": "eb83d769-ce50-4f53-92d9-50626295c6f0",
+            "manifestSha256": "0a5102956896203a35433a768aa82c92f7126ccf353e40b22b6673cac0c08c17"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Lantern on the Path",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-ACT-COLOR-Lantern-on-the-Path-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Lanterns Own Hook",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-ACT-COLOR-The-Lanterns-Own-Hook-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "What Changed on the Path",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-ACT-NOTICE-What-Changed-on-the-Path-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Lanterns Evening",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-ACT-SEQ-The-Lanterns-Evening-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "One Quiet Thing",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-ACT-TALK-One-Quiet-Thing-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-Caregiver-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0007/HH-D-0007-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-D-0007-brandon-rabbit-s-returning-things-to-their-place.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-D-0008",
+        "legacyAliases": []
+      },
+      "title": "Lex’s Blanket Boat to Morning",
+      "seriesSlug": "bedtime-library",
+      "description": "A hedgehog wants one more minute of today, and a patient turtle friend helps a patchwork blanket become a boat that carries them softly toward morning.",
+      "summary": "Some evenings, one more minute feels like the most important thing in the world. In Lex’s Blanket Boat to Morning, Lex Hedgehog is not ready to let the day go. His friend Austin Turtle does not hurry him or fix anything. He simply walks beside him, slowly, to the willow circle. There, Lex spreads his patchwork blanket and imagines it as a little boat. Fireflies blink slower and slower, a first star peeks through the branches, an owl calls from far away, and the quiet night carries the two friends gently toward morning. Part of the Hawkins Hollow Bedtime Library, this calm read-aloud moves from golden porch light to moonlight and a dim bedroom lamp. It includes four Bedtime Reflection pages with soft, optional questions and a goodnight from Grandpa. Written for ages 2–5.",
+      "slug": "lex-s-blanket-boat-to-morning",
+      "coverImage": "/assets/covers/Bedtime Library/HH-D-0008 Lex’s Blanket Boat to Morning Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0008 Lex’s Blanket Boat to Morning/HH-D-0008 Lex’s Blanket Boat to Morning Cover.png",
+        "storyMaster": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0008 Lex’s Blanket Boat to Morning/HH-D-0008 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "2–5 years",
+        "gradeRange": "Preschool–Kindergarten",
+        "characterInformation": [
+          "Austin Turtle",
+          "Lex Hedgehog"
+        ]
+      },
+      "sortOrder": 8,
+      "characters": [
+        "HH-CHR-0007",
+        "HH-CHR-0021"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0008/index.html",
+          "evidence": {
+            "releaseSha256": "0e29ca40d13d030072f49016e74fcff493550ccd10c5173aa14e0631b205d166",
+            "artifactSha256": "a4eaf7fc9cdf53a47f775174e3e60f63a0e8597e50de543198b73443b012c382",
+            "backendCommit": "2959dbe3700d8ce6f3dd3d042210ae9d5d31e22d",
+            "cloudflareVersionId": "eb83d769-ce50-4f53-92d9-50626295c6f0",
+            "manifestSha256": "0a5102956896203a35433a768aa82c92f7126ccf353e40b22b6673cac0c08c17"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Moon at Lexs Window",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-ACT-COLOR-Moon-at-Lexs-Window-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Spread the Blanket",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-ACT-COLOR-Spread-the-Blanket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Blanket Boat",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-ACT-COLOR-The-Blanket-Boat-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Fireflies by the Blanket",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-ACT-NOTICE-Fireflies-by-the-Blanket-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "One Quiet Thought",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-ACT-REFLECT-One-Quiet-Thought-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "The Blanket Goes Home",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-ACT-SEQUENCE-The-Blanket-Goes-Home-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Accessibility Package",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-Accessibility-Package-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Answer Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-Caregiver-Answer-Key-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-Educator-and-Librarian-Notes-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-Family-Guide-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0008/HH-D-0008-Reading-Support-V001-WORKING.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-D-0008-lex-s-blanket-boat-to-morning.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-D-0009",
+        "legacyAliases": []
+      },
+      "title": "Callen and the Whispering Grass",
+      "seriesSlug": "bedtime-library",
+      "description": "A calming bedtime story about a small worry, a lantern-lit walk, and a friend who listens, as wind in the tall grass softens into a hush.",
+      "summary": "Callen Crow heard part of a spooky story, and now it will not leave him alone. On a quiet evening at Hawkins Hollow, his friend Aralynn Fox sits beside him, listens without hurrying, and invites him on a slow lantern-lit walk. As dusk deepens to twilight and the first stars appear, the wind in the tall grass changes from a worry-sound into a soft hush. Callen learns that a feeling can be real, that stories can visit without staying, and that he can choose gentle stories for his little heart. A calming read-aloud for ages 2–5, this Hawkins Hollow Bedtime Library story lowers the pace page by page and ends on the porch swing, wrapped in a quilt. Four Bedtime Reflection pages invite caregivers and children to talk, choose a gentle story, and notice something calm, with a warm goodnight from Grandpa.",
+      "slug": "callen-and-the-whispering-grass",
+      "coverImage": "/assets/covers/Bedtime Library/HH-D-0009 Callen and the Whispering Grass Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0009 Callen and the Whispering Grass/HH-D-0009 Callen and the Whispering Grass Cover.png",
+        "storyMaster": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0009 Callen and the Whispering Grass/HH-D-0009 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "2–5 years",
+        "gradeRange": "Preschool–Kindergarten",
+        "characterInformation": [
+          "Aralynn Fox",
+          "Callen Crow"
+        ]
+      },
+      "sortOrder": 9,
+      "characters": [
+        "HH-CHR-0010",
+        "HH-CHR-0014"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0009/index.html",
+          "evidence": {
+            "releaseSha256": "0e29ca40d13d030072f49016e74fcff493550ccd10c5173aa14e0631b205d166",
+            "artifactSha256": "a4eaf7fc9cdf53a47f775174e3e60f63a0e8597e50de543198b73443b012c382",
+            "backendCommit": "2959dbe3700d8ce6f3dd3d042210ae9d5d31e22d",
+            "cloudflareVersionId": "eb83d769-ce50-4f53-92d9-50626295c6f0",
+            "manifestSha256": "0a5102956896203a35433a768aa82c92f7126ccf353e40b22b6673cac0c08c17"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "A Gentle Story",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-CHOICE-A-Gentle-Story-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Grass Like Waves",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-COLOR-Grass-Like-Waves-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Lantern on the Porch",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-COLOR-Lantern-on-the-Porch-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Listening Stump",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-COLOR-Listening-Stump-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Porch Swing Goodnight",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-COLOR-Porch-Swing-Goodnight-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "One Quiet Thing",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-NOTICE-One-Quiet-Thing-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Three Quiet Moments",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-SEQ-Three-Quiet-Moments-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Sitting Beside Callen",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-ACT-TALK-Sitting-Beside-Callen-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-EDU-NOTES-Educator-and-Librarian-Notes-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-FAM-GUIDE-Family-Guide-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0009/HH-D-0009-READ-SUPPORT-Reading-Support-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-D-0009-callen-and-the-whispering-grass.html"
+    },
+    {
+      "identity": {
+        "canonicalId": "HH-D-0010",
+        "legacyAliases": []
+      },
+      "title": "Thank You, Brandon",
+      "seriesSlug": "bedtime-library",
+      "description": "A gentle bedtime story about a restless hedgehog, a patient rabbit friend, a firefly walk, and a quiet thank you.",
+      "summary": "Lex Hedgehog can’t quite settle down for bed, so his friend Brandon Rabbit offers one little walk along the firefly path. Brandon makes room, waits for one more blink, and holds the screen door, and Lex notices. Thank You, Brandon is Story #10 in the Hawkins Hollow Bedtime Library, a calming read-aloud for ages 2–5. Each page lowers the energy toward rest, and the Bedtime Reflection pages invite quiet thoughts about being made room for.",
+      "slug": "thank-you-brandon",
+      "coverImage": "/assets/covers/Bedtime Library/HH-D-0010 Thank You, Brandon Cover.png",
+      "sourceMetadata": {
+        "frontCover": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0010 Thank You, Brandon/HH-D-0010 Thank You, Brandon Cover.png",
+        "storyMaster": "Books/HH-D Bedtime Library/HH-D-0001-0010/HH-D-0010 Thank You, Brandon/HH-D-0010 Story Master.docx",
+        "author": "Grandpa Siebert (aka Uncle David)",
+        "ageRange": "2–5 years",
+        "gradeRange": "Preschool–Kindergarten",
+        "characterInformation": [
+          "Brandon Rabbit",
+          "Lex Hedgehog"
+        ]
+      },
+      "sortOrder": 10,
+      "characters": [
+        "HH-CHR-0013",
+        "HH-CHR-0021"
+      ],
+      "availability": {
+        "subscription": {
+          "state": "released",
+          "readerUrl": "https://read.hawkinshollowbooks.com/readers/HH-D-0010/index.html",
+          "evidence": {
+            "releaseSha256": "0e29ca40d13d030072f49016e74fcff493550ccd10c5173aa14e0631b205d166",
+            "artifactSha256": "a4eaf7fc9cdf53a47f775174e3e60f63a0e8597e50de543198b73443b012c382",
+            "backendCommit": "2959dbe3700d8ce6f3dd3d042210ae9d5d31e22d",
+            "cloudflareVersionId": "eb83d769-ce50-4f53-92d9-50626295c6f0",
+            "manifestSha256": "0a5102956896203a35433a768aa82c92f7126ccf353e40b22b6673cac0c08c17"
+          }
+        }
+      },
+      "publicResources": [
+        {
+          "title": "Goodnight Lex",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-ACT-COLOR-Goodnight-Lex-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "One Little Firefly",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-ACT-COLOR-One-Little-Firefly-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Thank You at the Door",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-ACT-COLOR-Thank-You-at-the-Door-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Caregiver Key",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-ACT-KEY-Caregiver-Key-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Making Room",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-ACT-NOTICE-Making-Room-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "From Porch to Pillow",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-ACT-SEQ-From-Porch-to-Pillow-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "A Friend Who Waits",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-ACT-TALK-A-Friend-Who-Waits-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Educator and Librarian Notes",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-EDU-NOTES-Educator-and-Librarian-Notes-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Family Guide",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-FAM-GUIDE-Family-Guide-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        },
+        {
+          "title": "Reading Support",
+          "url": "https://read.hawkinshollowbooks.com/free-resources/HH-D-0010/HH-D-0010-READ-SUPPORT-Reading-Support-V001-REVIEW.pdf",
+          "contentType": "application/pdf",
+          "permanentlyFree": true
+        }
+      ],
+      "publicPagePath": "books/HH-D-0010-thank-you-brandon.html"
     }
   ]
 }
